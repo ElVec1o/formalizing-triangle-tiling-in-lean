@@ -1,6 +1,6 @@
 # Formalizing triangle tiling in Lean
 
-Author: Vico Bonfioli. Version 2.0.
+Author: Vico Bonfioli. Version 2.0. Zenodo: DOI 10.5281/zenodo.23624587 (this version), concept DOI 10.5281/zenodo.23624586 (all versions).
 
 A Lean 4 / Mathlib formalization of results on tilings of polygons and triangles by congruent (and similar)
 triangles, mostly from the work of M. Laczkovich, M. Beeson, Beeson–Roșu, Beeson–Zhang, Zhang and

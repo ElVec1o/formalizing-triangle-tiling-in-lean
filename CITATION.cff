@@ -3,6 +3,7 @@ message: "If you use this work, please cite it as below."
 title: "Formalizing triangle tiling in Lean"
 version: "2.0"
 date-released: "2026-10-25"
+doi: "10.5281/zenodo.23624587"
 authors:
   - family-names: Bonfioli
     given-names: Vico
