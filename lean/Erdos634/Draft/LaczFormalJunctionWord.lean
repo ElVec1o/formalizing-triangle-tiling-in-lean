@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalJunctionRuleI
 /-!
 # Band junction rules: word-level statements
 
-Erdős #634, base-`β` band.  Credit: AI assistant (band lemma / item-3 proposal), Beeson–Roșu, Beeson,
+Erdős #634, base-`β` band.  Credit: the AI assistant (band lemma / item-3 proposal), Beeson–Roșu, Beeson,
 Laczkovich, Paliy.
 
 `band_S_word` and `band_I_word` restate Theorems 1 and 2 with the placement of the first tokens

@@ -4,7 +4,7 @@ import Erdos634.Draft.LaczFormalBand
 /-!
 # Lemma A(j): the thick analogue of `M(j)`, as a theorem about base words of real dissections
 
-Erdős #634, base-`β` row.  Credit: AI assistant (Lemma A(k) proposal, the `aBG^j` run rule, the threshold `j = f`),
+Erdős #634, base-`β` row.  Credit: the AI assistant (Lemma A(k) proposal, the `aBG^j` run rule, the threshold `j = f`),
 Beeson–Roșu (the tile, Lemmas 28–37, the vertex figures), Beeson, Laczkovich (fan and chord covers), Paliy, Zhang.
 UNAUDITED (a fresh-context audit must follow any claim).  Axiom-clean; no `sorry`.
 

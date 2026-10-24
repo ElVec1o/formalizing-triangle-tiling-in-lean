@@ -13,7 +13,7 @@ THE TILING IS NOT OURS.  It is D. Paliy's 240-tile seed (`research/final-closure
 `MACRO_240_PROOF.md`, 8 October 2026, in `github.com/DenisUkranian/erdos-634-tilings`; unrefereed): fifteen convex
 polygons of the triangular lattices of the tile.  The 240 triangles were reconstructed here from his table of
 regions (`data/witnesses/tiling_240_3_5_7_on_60_60_60.exact.txt`), verified exactly by
-(private working notes, not included), and turned into the certificate by (private working notes, not included).
+`code/analysis/verify_tiling_exact.py`, and turned into the certificate by `code/analysis/gen_tiling_lean.py`.
 What this file adds is a check by the Lean kernel.  Our own search for this tiling (lowest uncovered point, 30
 minutes) did not find it.
 

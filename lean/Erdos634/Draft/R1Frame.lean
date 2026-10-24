@@ -1,6 +1,6 @@
 -- Draft/R1Frame.lean — the apex frame of a real congruent dissection of the m = 1 base-β target,
 -- for EVERY coprime member 1 ≤ e < f (in particular the thick line e = f − 1, f ≥ 2, where R1 lives).
--- Imported into All.lean (header updated 2026-10-01).  Part of the R1 formalization (proof_R1_compressed.md, room W2).
+-- Imported into All.lean (header updated 2026-10-01).  Part of the R1 formalization (proof_R1_compressed.md, work item W2).
 --
 -- WHY A PARALLEL FRAME.  `HalfTurnR3R4Glue.HFrame` carries the FIELD `hef : e + 2 ≤ f` (and
 -- `he : 2 ≤ e`), so it cannot be built on R1's line e = f − 1 (nor at e = 1).  Its construction

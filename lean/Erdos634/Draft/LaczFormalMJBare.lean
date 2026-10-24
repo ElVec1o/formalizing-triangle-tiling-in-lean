@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalMJStage2
 /-!
 # A bare lattice and the cell predicates without `BandSetup` (rule `M(j)`; control layer)
 
-Erdős #634, base-`β` band.  Credit: AI assistant (item 3, band program, rule `M(j)`), Beeson–Roșu, Beeson,
+Erdős #634, base-`β` band.  Credit: the AI assistant (item 3, band program, rule `M(j)`), Beeson–Roșu, Beeson,
 Laczkovich, Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 PURPOSE.  The cell predicates `LFrame.UpCell`, `DownCell`, `Ground`, `TRule` are premises of a proof by

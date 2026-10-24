@@ -5,7 +5,7 @@ import Erdos634.Draft.LaczFormalWalkRules
 /-!
 # Rule W2 is a theorem: `W2Rule`, `U2_dims` without hypothesis, the walk windows `W2`, `W2m`
 
-Erdős #634, band program, rule W2 (`PROOF_W2.md`).  Credit: AI assistant (item 3, band program), Beeson–Roșu (the tile, the
+Erdős #634, band program, rule W2 (`PROOF_W2.md`).  Credit: the AI assistant (item 3, band program), Beeson–Roșu (the tile, the
 relation lattice, Lemma 34), Beeson, Laczkovich (fans, chord covers), Paliy, Zhang.  UNAUDITED.
 
 * `W2Rule_holds e f : W2Rule e f` (from `w2_holds`);

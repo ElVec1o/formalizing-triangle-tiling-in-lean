@@ -4,7 +4,7 @@ import Erdos634.Draft.LaczFormalW2Main
 /-!
 # Rule W2: tiles at a boundary point (`{α, β, γ}` figure), first wedge lemma
 
-Erdős #634, band program, rule W2 (`PROOF_W2.md`).  Credit: AI assistant (item 3, band program), Laczkovich (DCG 48
+Erdős #634, band program, rule W2 (`PROOF_W2.md`).  Credit: the AI assistant (item 3, band program), Laczkovich (DCG 48
 (2012), Sect. 4), Beeson–Roșu, Beeson, Paliy.  UNAUDITED.
 -/
 

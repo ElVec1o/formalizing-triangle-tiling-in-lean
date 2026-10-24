@@ -1,6 +1,6 @@
 -- Draft/FluxTurn.lean — layer 2, part 1: edge-direction angles and the TURN LEMMA
 -- (consecutive left-hand edge directions of a tile differ by `π − interior angle` in `ℝ/2πℤ`).
--- Imported into All.lean (All.lean:502; header corrected 2026-10-03); on the theoremP_6 closure (UNAUDITED).  Design: (private working notes, not included) §3.6 (`FluxTurn.lean`).
+-- Imported into All.lean (All.lean:502; header corrected 2026-10-03); on the theoremP_6 closure (UNAUDITED).  Design: internal working notes §3.6 (`FluxTurn.lean`).
 --
 -- Formalization debt (the blocker of `lem:value`); not progress on the three /goal outcomes.
 --

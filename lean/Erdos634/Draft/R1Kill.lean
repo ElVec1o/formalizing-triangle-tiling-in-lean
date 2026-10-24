@@ -1,7 +1,7 @@
 -- Draft/R1Kill.lean — R1 steps 2–4 on the parallel frame `R1Frame`: the tile `L′` across `VP′`, the
 -- corner `Z` against the ray `ρ` (r beyond `V`), the census forcing `Z` to be an `α`-corner, and
 -- the depth exit.  Imported into All.lean (header updated 2026-10-01).  Part of the R1 formalization
--- ((private working notes, not included); reviews review_R1_fresh, review2_R1_fresh).
+-- (internal working notes; reviews review_R1_fresh, review2_R1_fresh).
 --
 -- WHAT IS PROVED (no `sorry`):
 --   `Lprime_exists`  (step 2) — the non-`T₂` side of `VP′` is ONE `a`-edge `[V, P′]` of a tile `L′`,

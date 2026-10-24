@@ -1,6 +1,6 @@
 -- R84Tiling.lean — exact kernel verification of an 84-tile certificate (Erdos #634, base-alpha m=1 N=84).
 -- UNAUDITED. The tile (2,3,4) tiles the target (24,24,42) with 84 congruent copies (found by float search
--- (private working notes, not included), snapped EXACTLY to Z[sqrt15]/8 and certified by (private working notes, not included)). Scaled by 8 into Z[sqrt15]:
+-- rust/basea, snapped EXACTLY to Z[sqrt15]/8 and certified by rust/r84). Scaled by 8 into Z[sqrt15]:
 -- (C1) each tile has squared side multiset {256,576,1024} = (8*(2,3,4))^2;
 -- (C2) CCW + vertices in closed target (half-planes); (C3) explicit separating edge-line per pair
 -- (3486 pairs) => disjoint interiors; (C4) signed 2-areas sum to the target's. No imports, no axioms.

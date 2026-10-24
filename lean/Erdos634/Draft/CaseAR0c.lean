@@ -1,5 +1,5 @@
 -- Draft/CaseAR0c.lean — CASE A, node A8: **Theorem R0c, assembled from Lemma S as a hypothesis (`r0c_of_lemmaS`)**
--- ((private working notes, not included) §3.7; PRIME_CASE_PROOF.md §2 Case A / §3.1 A8).
+-- (internal working notes §3.7; PRIME_CASE_PROOF.md §2 Case A / §3.1 A8).
 --
 --   Theorem R0c.  No prime p ≡ 3 (mod 4), p > 3, is the number of tiles in a congruent tiling of
 --   a triangle whose tile has all angles in ℚπ.

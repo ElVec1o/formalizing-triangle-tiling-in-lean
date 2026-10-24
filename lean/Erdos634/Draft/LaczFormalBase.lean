@@ -1,5 +1,5 @@
 -- Draft/LaczFormalBase.lean -- shared vocabulary for the Laczkovich-classification formalization
--- ((private working notes, not included)): `TileAngles`, irrationality helpers, isosceles-target
+-- (internal working notes): `TileAngles`, irrationality helpers, isosceles-target
 -- bookkeeping.  Statements of atoms L2a, L5, L6 follow Beeson-Rosu (arXiv 2607.23453) Lemma 1,
 -- Thm 3, Thm 7 / Table 3, which quote Laczkovich (1995, DM 140; 2012, DCG 48), Beeson (Iso, Eq), SWW.
 -- UNAUDITED.  No sorry, no native_decide.

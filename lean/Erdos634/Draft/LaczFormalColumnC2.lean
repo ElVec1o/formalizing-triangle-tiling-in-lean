@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalColumnStmt
 /-!
 # C2 in Lean: a straight `β`-wall between an `a`-column and a `c`-column has length `t · e c`
 
-Erdős #634, base-`β` row, Column Lemma (C2).  Credit: AI assistant (Column Lemma proposal, C2 / W1–W2), Beeson–Roșu (the lattice
+Erdős #634, base-`β` row, Column Lemma (C2).  Credit: the AI assistant (Column Lemma proposal, C2 / W1–W2), Beeson–Roșu (the lattice
 `K`), Beeson, Laczkovich.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 `C2_wall_segment`: let `[P,G]` be a straight segment which is a fault segment for BOTH of its sides

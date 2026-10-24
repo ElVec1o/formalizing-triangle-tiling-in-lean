@@ -1,5 +1,5 @@
 -- Draft/NearBaseVertex.lean — R5, the GEOMETRIC near-base vertex lemma NB
--- ((private working notes, not included) §2, (private working notes, not included) steps (a)–(f)).
+-- (internal working notes §2, internal working notes steps (a)–(f)).
 -- Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).
 --
 -- STRUCTURE.

@@ -1,11 +1,11 @@
 -- Draft/FluxValue.lean — layer 2, part 3: the tile value (`lem:value` for a general grid: every
 -- tile contributes `±K`) and `cor:int` (the boundary flux is `K` times a sum of `N` signs).
--- Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).  Design: (private working notes, not included) §3.6 (`FluxValue.lean`).
+-- Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).  Design: internal working notes §3.6 (`FluxValue.lean`).
 --
 -- Formalization debt (`lem:value`, `cor:int`); not progress on the three /goal outcomes.
 --
 -- Reuse (cited): `Tri.Congruent.dist_eq`, `Tri.det_pos_or_neg` (Congruence), `angle_of_sss`,
--- `fin3_cases` (CongruentAngles), `InvariantCore.integrality_parity`, and this room's
+-- `fin3_cases` (CongruentAngles), `InvariantCore.integrality_parity`, and this work item's
 -- `Dissection.flux_cancel`, `Tri.leftUnit_turn_of_pos/neg`, `GridChar.val_add/weight_odd`.
 import Erdos634.Draft.FluxWeight
 import Erdos634.Draft.FluxCancel

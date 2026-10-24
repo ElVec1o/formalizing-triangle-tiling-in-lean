@@ -4,7 +4,7 @@ import Erdos634.Draft.LaczFormalMJCellCtl
 /-!
 # Non-vacuity control for the cell predicates of Lemma A(j): a genuine grid with the standard `a`-lattice cells
 
-Erdős #634, base-`β` row.  Credit: AI assistant (Lemma A(k) proposal), Beeson–Roșu, Beeson, Laczkovich, Paliy.  UNAUDITED.
+Erdős #634, base-`β` row.  Credit: the AI assistant (Lemma A(k) proposal), Beeson–Roșu, Beeson, Laczkovich, Paliy.  UNAUDITED.
 Axiom-clean; no `sorry`.  This file proves NOTHING new about #634.  It is the exchanged-frame counterpart of
 `LaczFormalMJBare`/`MJGrid`/`MJCellCtl` (reusing their coordinate and grid machinery with the roles `a ↔ c` of the two
 lattice vectors swapped).

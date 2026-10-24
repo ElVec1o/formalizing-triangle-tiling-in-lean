@@ -13,7 +13,7 @@ carries triangles to triangles, unions to unions, and interiors to interiors.
 itself, which needs the subdivision of `kT` into `k²` copies of `T` — a construction, not a
 transport."  That construction **exists**: `Subdivision.ladderDissection` (`CellCoord.lean:527`)
 with `ladderDissection_congruent`, and `Ladder.ladder` is `thm:ladder`, **VERIFIED 2026-09-02**;
-`Compose.compose` closed the composition-map blocker at the same time.  Two independent room
+`Compose.compose` closed the composition-map blocker at the same time.  Two independent work item
 `tileplace` sessions (Hilbert, Gonthier), blind to each other, both flagged this header as the
 reason they nearly rebuilt closed work.  **A stale "what is missing" note is a rediscovery trap;
 delete or date them.**

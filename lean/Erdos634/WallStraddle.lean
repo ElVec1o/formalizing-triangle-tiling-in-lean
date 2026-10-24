@@ -128,7 +128,7 @@ predicts a west block of `(fm)² = 16` tiles on the triangle `(0,0),(8,0),(11,3)
 
 Classifying all 44 tiles of the `N44C` certificate by centroid gives west 16, east 4, middle 24,
 none unclassified.  **The classification is by centroid only**: the exact incidence sweep
-((private working notes, not included)) shows the wall lines are *crossed* — three tiles straddle the west
+(`code/interface_census.py`) shows the wall lines are *crossed* — three tiles straddle the west
 wall `(8,0)–(11,3)` and three the east wall `(14,0)–(77/4,3/4)` — so neither corner block is a
 region of the tiling and the skeleton is *not* realised edge-exactly.  What the tiling does
 respect is the **cevian** from the apex to `(14,0)`: no tile crosses it, its west side reads
@@ -263,7 +263,7 @@ exterior of the base is not tiled, so there is no second equation and `S1` never
 boundary wall.  `S1` is a statement about **interior** horizontal walls only.  The trap is blocked by
 an explicit hypothesis rather than by good luck, which is the point of the interface discipline.
 
-**Battery (I7) and negative control (I13).**  (private working notes, not included) runs the prediction
+**Battery (I7) and negative control (I13).**  `code/analysis/a36_battery.py` runs the prediction
 against every maximal interface of all eight certificates: **50 interface equations, 23 asymmetric,
 0 violations, 16 attaining the bound exactly.**  A bound attained 16 times out of 23 is the right
 bound, not a slack one.  The certificates are all `f = 2`, the one regime where asymmetry is
@@ -391,7 +391,7 @@ pass, and `I21` is explicit that passing one's own regression table is not an ev
 * `prefix_b_counts_equal` (`S2''`) -- the same at every common junction.
 * `b_count_le_three` -- at most three `b`-edges on such a wall.
 * `b_on_both_sides_or_neither` and the `f³ - f` length bound.
-* The battery (private working notes, not included): 50 interface equations, 0 violations, 16 attaining the
+* The battery `code/analysis/a36_battery.py`: 50 interface equations, 0 violations, 16 attaining the
   bound exactly.  It is now a regression suite (Rule 9).
 * The too-strong control: `S1` does not apply to a boundary wall, because `residue_mod_f` needs the
   side to *be* a tile-edge decomposition and the target's exterior is not tiled.

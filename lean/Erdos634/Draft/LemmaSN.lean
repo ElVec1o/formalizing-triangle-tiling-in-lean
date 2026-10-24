@@ -1,7 +1,7 @@
 /-
 # Lemma S, Lemma N (parity/kernel invariance in the group ring of (ℤ/p^r)^×)
 
-Source: (private working notes, not included) P2 (as repaired by P1.1 / R-a):
+Source: internal working notes P2 (as repaired by P1.1 / R-a):
 
   **Lemma N** (p odd prime; r ≥ 1; Φ ∈ ℂ[𝒢]; ε ∈ {±1}; ψ(Φ) = 0 for every primitive ψ with
   ψ(−1) = ε). Φ^ε := Φ + ε[−1]Φ is N-invariant. Hence:

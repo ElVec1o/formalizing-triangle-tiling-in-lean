@@ -5,7 +5,7 @@ import Erdos634.MarchStep
 /-!
 # The layer-1 march's kills at `e = 1`, in coordinates: what is a theorem and what is not
 
-Written 2026-09-12, after room `data`'s Target A computation ((private working notes, not included) §5,
+Written 2026-09-12, after work item `data`'s Target A computation (internal working notes §5,
 `report_targetA.md`): 85 orbits traced at `f = 12, 14`, every refutation a layer-1 monomer–dimer
 march with two death sites, the `c`-slot and the second-to-last base letter.  This file records,
 for each of the kills the data names, whether it is a theorem about the geometric configuration,

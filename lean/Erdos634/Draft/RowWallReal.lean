@@ -1,6 +1,6 @@
 -- Draft/RowWallReal.lean — RW(j), the ROW-WALL LEMMA (the b-seeded row line), for REAL dissections
--- in the apex frame.  Statement of record: (private working notes, not included) S1 (RLL withdrawn),
--- proof_H_empty.md §5.5; reviews (private working notes, not included) review2_RW/REVIEW.md.
+-- in the apex frame.  Statement of record: internal working notes S1 (RLL withdrawn),
+-- proof_H_empty.md §5.5; reviews internal working notes, review2_RW/REVIEW.md.
 -- Imported by All.lean (All.lean line 420: import Erdos634.Draft.RowWallReal).
 --
 -- Build (scratch oleans; never .lake): Level2LemmaGReal olean in $S, then

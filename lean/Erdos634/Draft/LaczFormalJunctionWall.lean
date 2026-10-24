@@ -4,7 +4,7 @@ import Erdos634.Draft.LaczFormalJunctionChord
 /-!
 # Band junction rules: the far side of a tile-edge chord (D1, the chord step)
 
-Erdős #634, base-`β` band.  Credit: AI assistant (band lemma / item-3 proposal), Beeson–Roșu, Beeson,
+Erdős #634, base-`β` band.  Credit: the AI assistant (band lemma / item-3 proposal), Beeson–Roșu, Beeson,
 Laczkovich, Paliy.
 
 Let `[P,G]` be an edge of a tile `T₁` of a `Dissection` of a triangle, `P` strictly inside side

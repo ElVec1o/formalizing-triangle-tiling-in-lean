@@ -1,6 +1,6 @@
 -- Draft/FluxPaperCorIntAnchored.lean — `cor:int` (paper/erdos-634.tex, label `cor:int`) in the
 -- paper's own ANCHORED form, closing the two discrepancies D1, D2 of the statement-match audit
--- (private working notes, not included)  Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).
+-- internal working notes.  Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).
 --
 -- * D1 (frame).  The paper fixes the direction grid `G = {θ₀ + jπ/3 + kα}` with the reference `θ₀`
 --   along an edge of one tile, and `f_α = (−1)^j`, `f_β = (−1)^{j+k}` on it.  `fAlpha`/`fBeta`

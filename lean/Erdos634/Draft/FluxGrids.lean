@@ -1,6 +1,6 @@
 -- Draft/FluxGrids.lean — layer 2, part 4: the rank-2 grid characters `L = ℤπ + ℤθ` (θ ∉ ℚπ),
 -- `χ(jπ + kθ) = j + b·k (mod 2)`.  Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).
--- Design: (private working notes, not included) §3.6 (`FluxGrids.lean`), specialised to the generator `π`
+-- Design: internal working notes §3.6 (`FluxGrids.lean`), specialised to the generator `π`
 -- (`n = 1`), which is the grid of rows 11/12 and Beeson III Thm 1 (`θ = α/2 + π/2`, χ₊ = b = 0,
 -- χ₋ = b = 1).  The `π/n` generator (`n = 3`, paper's `f_α`, `f_β`) is NOT built here.
 --

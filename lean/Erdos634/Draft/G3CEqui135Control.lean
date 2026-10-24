@@ -1,4 +1,4 @@
--- Draft/G3CEqui135Control.lean — G3C (room FINISH, seat HILBERT). UNAUDITED. No sorry/native_decide/axioms.
+-- Draft/G3CEqui135Control.lean — G3C (work item FINISH, seat HILBERT). UNAUDITED. No sorry/native_decide/axioms.
 -- Premise-satisfiability + negative control for leaf GapE120 (`Chain15.GapE120`): the certified 1215-tiling
 -- (Zhang/Herdt, m = 9) of the EQUILATERAL triangle of side 135*1890 by the 2pi/3 tile (3,5,7)*1890.
 -- Shows `not (GapE120 1215)` and `not (Pairs120Chk 1215)` (the leaf's arithmetic check fails at the real N).

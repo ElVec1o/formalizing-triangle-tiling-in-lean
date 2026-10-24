@@ -1,5 +1,5 @@
 -- Draft/FluxRow2Witness.lean — NON-VACUITY WITNESS for `Row2.lemmaW` (Draft/FluxRow2.lean).
--- Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).  Design: (private working notes, not included) §5 (row "row 2").
+-- Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).  Design: internal working notes §5 (row "row 2").
 --
 -- `D2`: `Subdivision.ladderDissection` of the doubled `(2,3,4)·8` model tile of the 44-tiling
 -- (`N = 4`, target = `2·model` by the homothety at vertex 0).  `hsim` holds with `μ = 2`

@@ -4,7 +4,7 @@ import Erdos634.Draft.LaczFormalMJControl
 /-!
 # Non-vacuity of the wall frame: `LFrame` is a `WFrame`, and the hypotheses on a genuine dissection
 
-Erdős #634, base-`β` row, Column Lemma.  This file proves NOTHING new about #634.  Credit: AI assistant (Column Lemma
+Erdős #634, base-`β` row, Column Lemma.  This file proves NOTHING new about #634.  Credit: the AI assistant (Column Lemma
 proposal), Beeson–Roșu, Beeson, Laczkovich, Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 * `ofLFrame`: the corner frame of a band target is a wall frame: the leg `{O + y v}` is a side of the target, so every

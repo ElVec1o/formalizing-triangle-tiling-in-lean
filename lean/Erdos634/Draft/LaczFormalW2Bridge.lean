@@ -4,7 +4,7 @@ import Erdos634.Draft.LaczFormalWalkRules
 /-!
 # Rule W2: from `BaseTok` data to coordinates
 
-Erdős #634, band program, rule W2.  Credit: AI assistant (item 3, band program), Beeson–Roșu, Beeson, Laczkovich,
+Erdős #634, band program, rule W2.  Credit: the AI assistant (item 3, band program), Beeson–Roșu, Beeson, Laczkovich,
 Paliy.  UNAUDITED.
 
 `cBA_data`: a base token `c B A` (a tile `i` with vertices `X, Y, Z`, `X, Y` on the base, `c` on the base, `β` at `X`)

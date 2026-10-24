@@ -1,4 +1,4 @@
--- Draft/BrickGridF.lean — L3 of (private working notes, not included) §3: for any tiling R of the brick
+-- Draft/BrickGridF.lean — L3 of internal working notes §3: for any tiling R of the brick
 -- Phi_f[0,A]x[0,B] by n tiles congruent to M, the (k+1)x(l+1) grid of translates tiles
 -- Phi_f[0,A(k+1)]x[0,B(l+1)] by n(k+1)(l+1) tiles.  Also the f-parametric shift/hstack/vstack
 -- (the WPgram versions are tied to the f=2 frame).  Mirrors WGrid.strip/grid.  UNAUDITED.

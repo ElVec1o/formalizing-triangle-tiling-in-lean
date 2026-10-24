@@ -1,5 +1,5 @@
 -- Draft/ConvergingWallsLocal.lean — the LOCAL steps of CW(ℓ_j, m_k), the converging walls
--- ((private working notes, not included) §§0–4, review record R1–R3; proof_H_empty.md §5.9), for REAL
+-- (internal working notes §§0–4, review record R1–R3; proof_H_empty.md §5.9), for REAL
 -- `m = 1` dissections in the apex frame, on the `Λ₂` lattice `iV + tP′`.  Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).
 --
 -- Build (scratch oleans; never .lake): LemmaGCornerReal olean in $S, then

@@ -4,7 +4,7 @@ import Erdos634.Draft.LaczFormalC0
 /-!
 # The corner rules C0, C0m on the base walk
 
-Erdős #634, base-`β` band.  Credit: AI assistant (item 3, band program), Beeson–Roșu, Beeson, Laczkovich, Paliy.
+Erdős #634, base-`β` band.  Credit: the AI assistant (item 3, band program), Beeson–Roșu, Beeson, Laczkovich, Paliy.
 UNAUDITED.  Axiom-clean; no `sorry`.  The word of the base walk avoids the windows `C0`, `C0m`
 (from `band_C0_full`, `band_C0m_full`), with the corner hypotheses derived (`first_apex`, `last_apex`).
 -/

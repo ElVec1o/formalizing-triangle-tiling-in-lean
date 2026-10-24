@@ -1,7 +1,7 @@
--- Draft/FluxRow2.lean — consumer corollary for row 2: LEMMA W ((private working notes, not included)
+-- Draft/FluxRow2.lean — consumer corollary for row 2: LEMMA W (internal working notes
 -- :182, from row3/PROOF.md §3): a target similar to the tile with ratio `μ`, when `π ∉ 2Λ`
 -- (`Λ = ℤθ₀ + ℤθ₁ + ℤπ`, the tile's angle group), has `μ ∈ ℤ` (and `μ ≡ N mod 2`).
--- Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).  Design: (private working notes, not included) §4.2 row 2 (`Row2.lemmaW`).
+-- Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).  Design: internal working notes §4.2 row 2 (`Row2.lemmaW`).
 --
 -- What this does NOT give: `N = μ²` (area scaling, a separate named blocker), nor row 2's theorem
 -- (Lemmas K, Q, E, D, R and the case split remain).  Formalization debt; not progress on the /goal.

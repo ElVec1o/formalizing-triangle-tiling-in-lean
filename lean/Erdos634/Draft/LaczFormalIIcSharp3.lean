@@ -1,4 +1,4 @@
--- Draft/LaczFormalIIcSharp3.lean -- Laczkovich (DCG 48 (2012)), Sect. 6.2-6.3, repair of the hStrn gap (AI assistant plan IIC_STRN.md, S3): at most one edge of Gamma_except arrives at `E` "along a tile side".
+-- Draft/LaczFormalIIcSharp3.lean -- Laczkovich (DCG 48 (2012)), Sect. 6.2-6.3, repair of the hStrn gap (the AI assistant plan IIC_STRN.md, S3): at most one edge of Gamma_except arrives at `E` "along a tile side".
 -- `arrData_or_lineD`: an arrival has either two `gamma` corner sectors (`ArrData`) or `LineD` data: an element of one of the two divisions has `E` in its OPEN side `[A,B]`, the tile is in `Strn E`, and `gamma` is at the head `B` (S1).
 -- `strn_card_le_one`: at an exceptional point `|Strn E| <= 1` (angle count: a straight tile gives `pi`, `r >= 1`).
 -- `lineD_unique`: two `LineD` arrivals coincide (S2 gives the same side; `gamma` at both heads forces the same orientation; `align_same`).

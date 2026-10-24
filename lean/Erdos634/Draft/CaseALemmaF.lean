@@ -1,5 +1,5 @@
 -- Draft/CaseALemmaF.lean — CASE A, node A7: **Lemma F** (shapes left by trivial relations),
--- (private working notes, not included) §3.6 (and proposal a, l.557–565);
+-- internal working notes §3.6 (and proposal a, l.557–565);
 -- PRIME_CASE_PROOF.md §3.1 row A7:
 --   e ∈ R₀(a), F·a = n, three nonzero corner figures, T neither equilateral nor right isosceles
 --   → ABC ~ T, or T is right and ABC is isosceles with base angle an acute angle of T.

@@ -3,7 +3,7 @@ Draft/SideRunGMirror.lean -- written 14 October 2026.  UNAUDITED.  In `AllThresh
 `thm:cornerrun` (see the header of `Draft/SideRunGJChord.lean`; C1, C2 are `Draft/SideRunGCornerA.lean`, `Draft/SideRunGCornerRun.lean`).
 
 **The mirror tile `T`, the shifted lattice, the statement `MG(s', j0)` and its size 1.**  Paper: Theorem `thm:cornerrun`, "Statement
-`M(s', j0)`" and the proof of its size `n = 1`; (private working notes, not included) Section 4.
+`M(s', j0)`" and the proof of its size `n = 1`; internal working notes, Section 4.
 
 CONTENTS.
 1. THE SHIFT (`shiftX f ε x n = x + ε n f²`, the origin `p(n, 0)` of the lattice of origin `x`).  `lpG_shift`

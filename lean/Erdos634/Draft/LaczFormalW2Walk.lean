@@ -4,7 +4,7 @@ import Erdos634.Draft.LaczFormalUDims
 /-!
 # Theorem U2 for real tilings: no `CongruentDissection` of `T_M(e,f)` with `2Me ≤ f + 2`
 
-Erdős #634, band program, rule W2 and Theorem U2 (`PROOF_U.md`, `PROOF_W2.md`).  Credit: AI assistant (item 3, band
+Erdős #634, band program, rule W2 and Theorem U2 (`PROOF_U.md`, `PROOF_W2.md`).  Credit: the AI assistant (item 3, band
 program), Beeson–Roșu (the tile, the relation lattice, Lemma 34), Beeson, Laczkovich (fans, chord covers), Paliy,
 Zhang.  UNAUDITED.
 

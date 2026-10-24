@@ -1,5 +1,5 @@
--- Draft/FluxGRow3LemmaA.lean — row 3 (AUDIT_ROWS scope), Lemma A's case split.
--- Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).  Source: (private working notes, not included) ("row3" below), §2
+-- Draft/FluxGRow3LemmaA.lean — row 3 (internal working notes scope), Lemma A's case split.
+-- Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).  Source: internal working notes ("row3" below), §2
 -- Lemma A, steps 1-6, and P65's own finding about the two solution families.
 --
 -- Formalization debt on an already paper-level-PROVED result (row3 PROOF.md P7: Lemma A,

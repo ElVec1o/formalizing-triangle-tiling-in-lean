@@ -704,7 +704,7 @@ theorem a_side_all_c (e f k na nc : ℕ) (he : 1 ≤ e) (hef : e < f) (hcop : Na
 
 `a_side_all_c` says the branch exists as arithmetic; whether it is geometrically realizable is a
 separate question, and it was **not** covered by the searches behind `thm:inflrigid`, which fixed the
-`a`-side to `a^f` throughout ((private working notes, not included) hard-codes the word `f 0 0`).  Running
+`a`-side to `a^f` throughout (`code/engine/gen_inflation.py` hard-codes the word `f 0 0`).  Running
 the same engine with the `a`-side set to `c^e`, over every admissible `c`-side word, returns
 `EXHAUSTED_NO_TILING` on all 61 instances over the thirteen members
 
@@ -753,7 +753,7 @@ the `c`-side admits `(e, f, 0)` — the `ScaleBreak` word, killed at `k = f` onl
 Verified exhaustively before proving: all 541 members with `f ≤ 42`, every `k < f`, full naive
 enumeration of every word (29 426 side checks, zero violations, both `k = f` witnesses found at
 all 541 members), and the residue-parametrized form on all 48 677 pairs with `f ≤ 400`
-((private working notes, not included)). -/
+(`code/side_words_scale_k.py`). -/
 
 /-- **The `B`-side is `b^k` exactly, for every `k < f`.**  The two ingredients are the mod-`f`
 residue `f ∣ k − n_b` and the inventory `n_b ≤ k`; coprimality does the rest.  This closes the

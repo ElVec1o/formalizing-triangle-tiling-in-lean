@@ -13,7 +13,7 @@
 --  * Gamma_k edge (Sect. 8.1): both tiles at h_i have gamma at V and beta at the far end of the common side.
 -- WHAT THIS IS NOT.  It is NOT linked to a real `CongruentDissection`: turning a geometric vertex of a tiling into such a fan (the
 -- star of V, its cyclic order, the identification of "first sides" with the maximal-segment divisions) is the missing "lines of the
--- tiling" layer (room (private working notes, not included) batch 13).  The theorems below are therefore the
+-- tiling" layer (work item internal working notes, batch 13).  The theorems below are therefore the
 -- LOCAL halves only; no global statement (Lemma 8.1 (i)-(iii), Lemma 4.3 on a side of the polygon, Theorem 2.1) follows from them yet.
 -- Verified by `decide +kernel` over all 6^k fans (k = 3, 6), every hypothesis exhibited by a witness and with negative controls.
 -- UNAUDITED.  Credit: Laczkovich (2012, Lemmas 4.2, 4.3, 8.1; 2020 for the vertex-count conventions), Beeson (graph Gamma_a, 'links';

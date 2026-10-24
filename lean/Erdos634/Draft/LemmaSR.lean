@@ -1,7 +1,7 @@
 /-
 # Lemma S, Lemma R (Lemma S ⟸ Lemma P)
 
-Source: (private working notes, not included) P2 and §3.3:
+Source: internal working notes P2 and §3.3:
 
   **Lemma R** (T1–T3; p a prime dividing n). If Lemma P's conclusion holds for every e ∈ R(a),
   then R(a) = R₀(a).

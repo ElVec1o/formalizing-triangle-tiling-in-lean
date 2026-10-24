@@ -1,6 +1,6 @@
 -- Draft/FluxDRow4AnyLabel.lean — Row 4's R4(ii) for EVERY labelling of the target: if any two
 -- distinct target corners carry α, then N is not prime. Closes discrepancy D1 of the statement-match
--- audit (private working notes, not included) (`Row4.not_prime` fixed the α-corners
+-- audit internal working notes (`Row4.not_prime` fixed the α-corners
 -- at vertices 0, 1). A relabelling wrapper: no new mathematics. Formalization debt, not /goal progress.
 import Erdos634.Draft.FluxDRow4Bk
 import Erdos634.NormalPosition

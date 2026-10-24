@@ -46,7 +46,7 @@ junction types `a|b`, `b|a`, `a|c`, `c|a`, `b|c`, `c|b`.
 * §10 non-vacuity: `ab_config_f4`, `ca_config_f4` (`f = 4`, `N = 47`, prime): the slot tiles,
   caps and overshoots in numbers, every vertex inside the target; `word_b_first_hyps_f4`.
 
-## Novelty ledger ((private working notes, not included), 2026-09-12)
+## Novelty ledger (`code/novelty_check.sh`, 2026-09-12)
 
 `no_two_gamma` **reproduces** `OrientBridge.no_two_gamma_at_boundary_junction` (2026-08-29,
 `RESEARCH_LOG.md:10105`, via `pin_angle_sum`); here it is re-derived from the trichotomy because

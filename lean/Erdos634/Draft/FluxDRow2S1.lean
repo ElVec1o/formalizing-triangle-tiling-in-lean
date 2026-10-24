@@ -1,4 +1,4 @@
--- Draft/FluxDRow2S1.lean — ROW 2, S1 ((private working notes, not included) §4 "S1 (sides are words
+-- Draft/FluxDRow2S1.lean — ROW 2, S1 (internal working notes §4 "S1 (sides are words
 -- of edges)", equation (1) `D v = μ v`) on a REAL `CongruentDissection`, and Lemma D composed with it.
 -- Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).
 --

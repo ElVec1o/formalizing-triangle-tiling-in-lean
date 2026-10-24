@@ -1,7 +1,7 @@
 -- Draft/FluxCRow5N15.lean — Theorem E, π/3 branch (equilateral target) at N = 15: the pin `m₁ = N ∧ m₂ = 3`
 -- (which the prime chain gets from primality) is derived at N = 15 by a finite check on `m₁ m₂ = 45`
 -- plus a real-algebra kill of the (9,5) pair ((a−b)² < 0), and the existing E7b/E8 chain is re-threaded
--- with that pin.  `Row5.theoremE_sixty_full15 : … → N = 15 → False`.  Room ALLN / SCOPE_R8_PI3 §B.
+-- with that pin.  `Row5.theoremE_sixty_full15 : … → N = 15 → False`.  Work item ALLN / SCOPE_R8_PI3 §B.
 -- Copies of FluxCRow5Complete / FluxCRow5Hr0 lemmas with `N.Prime ∧ 3<N` replaced by `N = 15`.  UNAUDITED.
 import Erdos634.Draft.FluxCRow5Hr0
 

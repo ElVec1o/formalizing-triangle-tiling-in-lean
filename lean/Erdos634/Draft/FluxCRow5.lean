@@ -1,5 +1,5 @@
 -- Draft/FluxCRow5.lean — consumer layer, item 4: ROW 5, THEOREM E steps E1–E7
--- ((private working notes, not included) §4 and P2): the EQUILATERAL target's two invariants, the
+-- (internal working notes §4 and P2): the EQUILATERAL target's two invariants, the
 -- area identity `S² = N·ab`, the product `st = 3N` (`m₁m₂ = 3N`), and the prime pinning
 -- `{s, t} = {3, N}` (`m₁ = N`, `m₂ = 3`), for both branches `γ = 2π/3` and `γ = π/3`, `α ∉ ℚπ`,
 -- reflections allowed, NOT necessarily edge-to-edge.  Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).

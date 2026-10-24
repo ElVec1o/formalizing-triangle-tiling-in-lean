@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalL3
 /-!
 # Rule W2: the positions of the two far-side `b`-edges (interface lemma I2)
 
-Erdős #634, base-`β` band.  Credit: AI assistant (item 3, band program), Beeson–Roșu, Beeson, Laczkovich, Paliy.
+Erdős #634, base-`β` band.  Credit: the AI assistant (item 3, band program), Beeson–Roșu, Beeson, Laczkovich, Paliy.
 UNAUDITED.  Axiom-clean; no `sorry`.
 
 `L3_two_b_pos`: strengthens `L3_two_b`: the two far-side edges of a `2B` chord `[P,G]` are exactly

@@ -4,7 +4,7 @@ import Erdos634.WallChain
 /-!
 # Band junction rules: the chord geometry inside a triangle
 
-Erdős #634, base-`β` band; companion of `LaczFormalJunctionAngle.lean`.  Credit: AI assistant (band lemma
+Erdős #634, base-`β` band; companion of `LaczFormalJunctionAngle.lean`.  Credit: the AI assistant (band lemma
 / item-3 proposal), Beeson–Roșu, Beeson, Laczkovich, Paliy.
 
 A chord `[P,G]` of a triangle `T` joining a point `P` strictly inside side `[A₀,A₁]` to a point `G`

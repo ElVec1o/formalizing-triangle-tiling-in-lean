@@ -1,4 +1,4 @@
--- Draft/FluxERow2C.lean — ROW 2, the CORNER CONDITIONS (A), (B) of Lemma D ((private working notes, not included)
+-- Draft/FluxERow2C.lean — ROW 2, the CORNER CONDITIONS (A), (B) of Lemma D (internal working notes
 -- row2/PROOF.md §5 "Lemma D", *Corners*) for the REAL side matrix `CongruentDissection.sideCount` of a
 -- tile-similar tiling.  Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).
 --

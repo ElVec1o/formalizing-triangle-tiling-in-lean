@@ -1,4 +1,4 @@
--- Draft/FluxGRow3Relabel.lean — row 3 (AUDIT_ROWS), Proposition RP, general N: the per-tile
+-- Draft/FluxGRow3Relabel.lean — row 3 (internal working notes), Proposition RP, general N: the per-tile
 -- normal form. Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).
 --
 -- Formalization debt on an already paper-level-PROVED result (row3 PROOF.md, Prop RP). Not /goal

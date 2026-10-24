@@ -1,4 +1,4 @@
--- Draft/WAddF.lean — L6 of (private working notes, not included) §3: W-addition for general f.  With A = F(F²-1),
+-- Draft/WAddF.lean — L6 of internal working notes §3: W-addition for general f.  With A = F(F²-1),
 -- B = 2F²-1 (F = (f:ℝ)) and
 --   Wt m = {p | p1 ≤ A m, p2 ≤ B m, A B m ≤ B p1 + A p2}   (vertices (Am,0),(Am,Bm),(0,Bm)),
 --   Wt (m1+m2) = Sh(A m2,0)(Wt m1) ∪ Rect(A m2..A(m1+m2), B m1..B(m1+m2)) ∪ Sh(0,B m1)(Wt m2).

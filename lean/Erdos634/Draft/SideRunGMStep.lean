@@ -3,7 +3,7 @@ Draft/SideRunGMStep.lean -- written 14 October 2026.  UNAUDITED.  In `AllThresho
 `thm:cornerrun` (see the header of `Draft/SideRunGJChord.lean`; M1 is `Draft/SideRunGMirror.lean`).
 
 **The induction for the statement `M(s', j0)`: the tools and STEP (a).**  Paper: Theorem `thm:cornerrun`, "Proof of `M(s', j0)`, size `n ≥ 2`", step
-(a); (private working notes, not included) Section 4.  Steps (b) and (c), the induction `MG_all` and the corollary are in `Draft/SideRunGMStepB.lean`,
+(a); internal working notes, Section 4.  Steps (b) and (c), the induction `MG_all` and the corollary are in `Draft/SideRunGMStepB.lean`,
 `Draft/SideRunGMStepC.lean`.
 
 CONTENTS.

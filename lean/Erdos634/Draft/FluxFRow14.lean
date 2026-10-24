@@ -17,7 +17,7 @@
 -- ℚ(s) — a coefficient-matching / linear-independence argument plus F4's pigeonhole — and never
 -- touch Theorem 1's colouring integer, the flux functional, GridChar, or fAlpha/fBeta at all (see
 -- §2's proof: it uses only F2's word for a single side, plus (B)'s irrationality of α). There is
--- also no recorded "second flux proof" of row 14 or row 15 anywhere in (private working notes, not included) (grep of
+-- also no recorded "second flux proof" of row 14 or row 15 anywhere in internal working notes (grep of
 -- `../row11/ROW11_RATIONALITY.md`, which supplies the rows-11-13 flux route, covers only rows
 -- 11–13 by its own text: "a second proof of rationality_proofs.md §1"). So there is nothing to
 -- reuse from `GridChar`/`Tri.flux`/`Dissection.flux_cancel` for THIS row's argument; this file

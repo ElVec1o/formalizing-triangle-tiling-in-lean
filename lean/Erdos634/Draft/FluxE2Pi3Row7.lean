@@ -1,4 +1,4 @@
--- Draft/FluxE2Pi3Row7.lean — ROW 7, "Lemma W" ((private working notes, not included),
+-- Draft/FluxE2Pi3Row7.lean — ROW 7, "Lemma W" (internal working notes,
 -- §3 Step 1): the boundary closed forms `Φ_{f_α}(∂ABC) = ±μ(2a+b−c)`, `Φ_{f_β}(∂ABC) = ±μ(2a+b+c)`
 -- on the F₁ target (paper `sub:shapes`), from `Draft/FluxE2Pi3Boundary.lean`'s general grid-boundary
 -- lemma.  Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).

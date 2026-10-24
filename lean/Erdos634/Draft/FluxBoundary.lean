@@ -1,6 +1,6 @@
 -- Draft/FluxBoundary.lean — `lem:cancel`, layer 1, part 3: side edges carry the target's
 -- direction and sum to its side lengths.  Imported into All.lean (All.lean:445).
--- Design: (private working notes, not included) §2.3 step 3, §3.3.
+-- Design: internal working notes §2.3 step 3, §3.3.
 --
 -- Formalization debt on the prime-case VERIFIED path; not progress on the three /goal outcomes.
 --

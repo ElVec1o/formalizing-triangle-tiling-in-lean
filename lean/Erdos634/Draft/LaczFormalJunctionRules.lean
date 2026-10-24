@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalJunctionTok
 /-!
 # Band junction rules S, E, I, Im, stated for tokens
 
-Erdős #634, base-`β` band.  Credit: AI assistant (band lemma / item-3 proposal), Beeson–Roșu, Beeson,
+Erdős #634, base-`β` band.  Credit: the AI assistant (band lemma / item-3 proposal), Beeson–Roșu, Beeson,
 Laczkovich, Paliy.  Token semantics: see `LaczFormalJunctionTok.lean`.
 
 * `band_S_tok`: no tiling has base word beginning `cBA, bGA`.

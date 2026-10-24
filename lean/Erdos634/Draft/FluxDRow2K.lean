@@ -1,4 +1,4 @@
--- Draft/FluxDRow2K.lean — ROW 2, LEMMA K ((private working notes, not included) §5 "Lemma K (the tile
+-- Draft/FluxDRow2K.lean — ROW 2, LEMMA K (internal working notes §5 "Lemma K (the tile
 -- lives in Q(√p))"): from equation (1) `D v = μ v` (`D ∈ M₃(ℤ≥0)`, `μ ∉ ℚ`, `μ² = p ∈ ℤ`), the ratios
 -- `a/c, b/c` and the cosines of the three angles lie in `ℚ(μ)`, and not all of `a/c, b/c` are rational
 -- (so `dim_ℚ (ℚa + ℚb + ℚc) = 2`).  Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).

@@ -1,7 +1,7 @@
 -- Draft/FluxPaper.lean — layer 2, part 5: the paper's own grid `G = {jπ/3 + kα}` and the paper's
 -- statements `lem:value` and `cor:int` (erdos-634.tex:1096, 1123) for a `2π/3` tile, as instances
 -- of the general-grid theorems of Draft/FluxValue.lean.  Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).
--- Design: (private working notes, not included) §3.6 (`FluxGrids.lean`, `rank2 3 α`), §4.2 row "Paper".
+-- Design: internal working notes §3.6 (`FluxGrids.lean`, `rank2 3 α`), §4.2 row "Paper".
 --
 -- Statement-match notes (for a later VERIFIED audit — NOT claimed here):
 -- * The paper's `f_α(jπ/3 + kα) = (−1)^j` is defined on the grid only.  `fAlpha` is the

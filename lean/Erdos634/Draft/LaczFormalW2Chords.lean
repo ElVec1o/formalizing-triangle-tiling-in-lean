@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalW2Lines
 /-!
 # Rule W2: the horizontal chord `[G₁, G₂]` and the chord `[P₂, V₂]`
 
-Erdős #634, band program, rule W2 (`PROOF_W2.md`).  Credit: AI assistant (item 3, band program), Beeson–Roșu, Beeson,
+Erdős #634, band program, rule W2 (`PROOF_W2.md`).  Credit: the AI assistant (item 3, band program), Beeson–Roșu, Beeson,
 Laczkovich (chord covers), Paliy.  UNAUDITED.
 
 `w2_horizontal`: the far side (above) of the tile edge `[G₁, G₂]` of `T'` is a single tile edge `[G₁, G₂]`

@@ -1,7 +1,7 @@
 /-
 Lemma S, node A5: Lemma G′ at a single prime power, and existence of primitive characters.
 
-Source: (private working notes, not included) §3.2 (G′, "Per prime power") and P2.
+Source: internal working notes §3.2 (G′, "Per prime power") and P2.
 
 * `sum_prim` : Σ_{χ primitive mod q^v} χ(g) = φ(q^v)[g = 1] − φ(q^{v−1})[g ≡ 1 mod q^{v−1}].
 * `card_prim` : #primitive characters mod q^v = φ(q^v) − φ(q^{v−1}).

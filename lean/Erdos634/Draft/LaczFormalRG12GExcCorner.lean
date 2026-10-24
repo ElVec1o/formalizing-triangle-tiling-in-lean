@@ -1,4 +1,4 @@
--- Draft/LaczFormalRG12GExcCorner.lean -- Laczkovich (DCG 48 (2012)), Sect. 6.2, Gamma_except, lemma L4 `gexc_start_of_corner` (FABLE_THM21_FINISH blueprint, A.2/A.4, Fig. 6): EVERY corner `V_i` of the polygon (all corners of
+-- Draft/LaczFormalRG12GExcCorner.lean -- Laczkovich (DCG 48 (2012)), Sect. 6.2, Gamma_except, lemma L4 `gexc_start_of_corner` (internal working notes blueprint, A.2/A.4, Fig. 6): EVERY corner `V_i` of the polygon (all corners of
 -- type `alpha + beta`, the case `P = N` of Subcase IIc) starts an edge of Gamma_except.
 -- Route (the printed proof l. 1444-1455, with its hidden step made explicit): by Lemma 4.7 (`corner_c_status`, `walk_status_chain`) the `c`-status of the first tile is the SAME on all sides.  If it were `not c` on all sides, a side without
 -- exceptional boundary point exists (at most two exceptional vertices, `caseII_exc_count`, `sideBad2_card_b`, and `M >= 3`), it has normal interior vertices (`normSide_of_good`), the first tile there has `gamma` at its head (a step between two

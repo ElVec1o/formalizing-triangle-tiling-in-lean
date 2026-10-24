@@ -523,7 +523,7 @@ theorem gap_2b_minus_a {f x y z : ℕ} (hf : 3 ≤ f)
     have heq : f * f - (x * f + z * (f * f) + f) = 1 := by omega
     have hd : f ∣ 1 := by have h6 := Nat.dvd_sub hf2 hsum; rwa [heq] at h6
     exact absurd (Nat.le_of_dvd (by norm_num) hd) (by omega)
-  · -- `y = 2`: `2b = 2f² − 2` already overshoots the target by `f`, so there is no room at all.
+  · -- `y = 2`: `2b = 2f² − 2` already overshoots the target by `f`, so there is no space at all.
     omega
 
 /-- **The `jb` chord gap, uniform in the block length.**

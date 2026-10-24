@@ -1,5 +1,5 @@
 -- Draft/CaseALemmaVDissection.lean — CASE A, node A2 (Lemma V) on a REAL `CongruentDissection`.
--- Source: (private working notes, not included) §3.2 and P2 row "V".
+-- Source: internal working notes §3.2 and P2 row "V".
 --   `lemmaV`:        model angles a_k·π/n (a_k ∈ ℕ) ⇒ v_ℓ(N) even for every prime ℓ ∤ 2n.
 --   `lemmaV_prime`:  N prime, N ≠ 2 ⇒ N ∣ n.
 -- Assembly: target angles in (π/n)ℕ (angle sum at a target corner, `sum_localAngle_eq` +

@@ -1,5 +1,5 @@
 -- Draft/LaczFormalBZDefects.lean -- the DEFECT INEQUALITY for Cases IIIa/IIIb of Laczkovich's Theorem 2.1 (polygon targets, gamma = 2 pi/3), replacing the false printed Lemma 7.1 (i)-(iii).
--- Proposal: (private working notes, not included) Sect. 2 (audited SOUND WITH GAPS, (private working notes, not included)).  This file is the `bz_count_poly` proof with the slack KEPT:
+-- Proposal: internal working notes Sect. 2 (audited SOUND WITH GAPS, internal working notes).  This file is the `bz_count_poly` proof with the slack KEPT:
 --   f(v) = 6 out(v) - 6 in(v) + 2 #alpha(v) - 2 #gamma(v) is >= 0 at every non-corner vertex, >= 6 at a non-corner boundary vertex that is a star (3,3,0) or has out >= 1 (in = 0 there by `ga_head_interior`),
 --   >= 12 at a double star (6,6,0), >= 6 at a gamma-star (4,4,1); at a corner f >= 2p - 2r + 6 out.  Sum f = 0 then gives
 --   `caseIII_defects`:  s_b + 2 S2 + G + B  <=  R - (M - 2)      (= (R - P)/3 since P + 2R = 3 (M - 2)),

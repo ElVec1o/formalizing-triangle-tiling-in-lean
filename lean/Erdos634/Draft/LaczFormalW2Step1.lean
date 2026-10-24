@@ -4,7 +4,7 @@ import Erdos634.Draft.LaczFormalL3
 /-!
 # Rule W2, step 1: the tile `T' = (P₁, G₁, G₂)` (interface lemma I1)
 
-Erdős #634, base-`β` band.  Credit: AI assistant (item 3, band program, `PROOF_W2.md` Step 1), Beeson–Roșu, Beeson,
+Erdős #634, base-`β` band.  Credit: the AI assistant (item 3, band program, `PROOF_W2.md` Step 1), Beeson–Roșu, Beeson,
 Laczkovich, Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.  New file; depends on the walk layer, does not modify it.
 
 * `apex_dir` (I0): the apex of a walk tile with `β` at its left vertex and `c` on the base lies at

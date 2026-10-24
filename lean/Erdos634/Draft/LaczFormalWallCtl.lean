@@ -4,7 +4,7 @@ import Erdos634.Draft.LaczFormalWall
 /-!
 # Non-vacuity control for the wall layer: a genuine interior straight wall in a real dissection
 
-Erdős #634, base-`β` band, Wall Lemma layer.  This file proves NOTHING new about #634.  Credit: AI assistant (Wall Lemma
+Erdős #634, base-`β` band, Wall Lemma layer.  This file proves NOTHING new about #634.  Credit: the AI assistant (Wall Lemma
 proposal), Beeson–Roșu, Beeson, Laczkovich, Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 In the grid dissection `gridD` (`k²` copies of the tile of `(e,f)` in the triangle `kT`, a real `CongruentDissection`)

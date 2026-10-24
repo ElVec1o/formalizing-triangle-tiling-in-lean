@@ -2,9 +2,9 @@ import Erdos634.Draft.LaczFormalMJGrid
 
 /-!
 # Non-vacuity control for the cell predicates `UpCell`, `DownCell`, `Ground`, `Std`, `TRule`, `ARule`
-(audit room `LEAN_CTRL2_2026-10-21`, gap (a) of `band_gaps_2026-10-21`)
+(audit work item `LEAN_CTRL2_2026-10-21`, gap (a) of `band_gaps_2026-10-21`)
 
-Erdős #634, base-`β` band.  This file proves NOTHING new about #634.  Credit: AI assistant (band program, rule `M(j)`),
+Erdős #634, base-`β` band.  This file proves NOTHING new about #634.  Credit: the AI assistant (band program, rule `M(j)`),
 Beeson–Roșu, Beeson, Laczkovich, Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 The grid `gridD he hef k hk` (file `LaczFormalMJGrid`) is a genuine `CongruentDissection` of the triangle `kT` by

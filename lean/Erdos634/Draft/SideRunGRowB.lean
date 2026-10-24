@@ -5,7 +5,7 @@ Draft/SideRunGRowB.lean -- written 14 October 2026.  UNAUDITED.  In `AllThreshol
 
 The general-member counterpart of the first half of `Draft/SideRunK.lean`: the tile across an `a`-edge is `D`, the five
 tiles at a vertex with `N`, and **Lemma N**: the mirror image `N_i(j)` of `U(i,j)` in its `a`-edge is not a tile.  Paper:
-Theorem `thm:siderunall`, "Lemma N" and items (2)-(2d); (private working notes, not included)
+Theorem `thm:siderunall`, "Lemma N" and items (2)-(2d); internal working notes.
 
 CONTENTS.
 * `CtxG.m_clamp_natG`: the clamp of `p(i+1, j)` from below (by the side, `j = 0`, or by the `a`-edge of `D(i+1, j−1)`).

@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalALLat
 /-!
 # Standard cells of the exchanged (a-)lattice frame and their angles (Lemma A(j), general `j`)
 
-Erdős #634, base-`β` row, thick analogue of `M(j)`.  Credit: AI assistant (Lemma A(k) proposal), Beeson–Roșu, Beeson,
+Erdős #634, base-`β` row, thick analogue of `M(j)`.  Credit: the AI assistant (Lemma A(k) proposal), Beeson–Roșu, Beeson,
 Laczkovich, Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.  Port of `LaczFormalMJCell` with `e0` of length `a` (along
 the base) and `v` of length `c` (along the left leg).
 

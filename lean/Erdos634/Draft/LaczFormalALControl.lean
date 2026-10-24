@@ -4,7 +4,7 @@ import Erdos634.Draft.LaczFormalMJControl
 /-!
 # Non-vacuity control for Lemma A(j): the hypothesis package on GENUINE dissections
 
-Erdős #634, base-`β` row.  Credit: AI assistant (Lemma A(k) proposal), Beeson–Roșu, Beeson, Laczkovich, Paliy.  UNAUDITED.
+Erdős #634, base-`β` row.  Credit: the AI assistant (Lemma A(k) proposal), Beeson–Roșu, Beeson, Laczkovich, Paliy.  UNAUDITED.
 Axiom-clean; no `sorry`.  This file proves NOTHING new about #634: it exercises the hypothesis package of `walk_noA`,
 `walk_noAm` (band setting `S`, exchanged lattice frame `AF`, base walk with its step data, lattice points
 of the frame in the target) on every genuine tiling of `T_M(e,f)` (`betaTilable_self`, e.g. the kernel-checked 207-tiling

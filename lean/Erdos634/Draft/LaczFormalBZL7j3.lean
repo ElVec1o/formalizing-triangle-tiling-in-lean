@@ -8,7 +8,7 @@ import Erdos634.Draft.LaczFormal51Gen2
 -- What the project's classification of rational-angle tiles (Laczkovich 1995 Thm 5.1/5.3 route: `classify_commensurable_final3`, `Covered3 n`) gives for this family:
 --   `bz_rational_classify` : n, a' with D.model.angleAt k = a'_k pi / n, gcd(a') = 1, `Covered3 n`, target not similar  ==>  alpha = pi/6 and the target is EQUILATERAL (the tile is (pi/6, pi/6, 2pi/3));
 --   `bz_rational_exists`   : for alpha in Q pi the reduced common denominator n exists, hence: for every reduced denominator n with `Covered3 n` the above holds.
--- NOT covered: reduced denominators n (3 | n) with prime factors only in {2,3,5} and not in the certified lists (`Covered3`), see (private working notes, not included).  NOTE, UNAUDITED.
+-- NOT covered: reduced denominators n (3 | n) with prime factors only in {2,3,5} and not in the certified lists (`Covered3`), see PROGRESS.  NOTE, UNAUDITED.
 -- Credit: Laczkovich (Discrete Math. 140 (1995) Thm 5.1, 5.3; Combinatorica 10 (1990); DCG 48 (2012)), Beeson-Zhang (arXiv 2604.01314), Beeson, Paliy.
 
 open scoped BigOperators Classical

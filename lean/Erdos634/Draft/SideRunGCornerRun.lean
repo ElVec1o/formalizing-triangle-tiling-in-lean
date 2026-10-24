@@ -28,7 +28,7 @@ CHECKS.  (i) `corner_run_mirror` is `kill_C1G` (`Draft/SideRunGSourcesB.lean`) w
 "`T` lays `a`/`c`, or `MirrorAt`": the old statement assumed (K1) (`hK1`), here (K1) is derived (`corner_K1J_or_b`) unless the mirror
 case holds.  The right ends are the same as in `kill_C1G` (corner `β`: `K3G_out_right`; before a non-`B1`/`C1` tile: `bad_nb`), plus the
 corner `α + β` which `CornersG` has not (`bad_corner_right` is the right-hand counterpart of `bad_corner`).  (ii) At `e = 1` the
-mirror vertex is `p(−1, (2f² − 1)/(f² − 1))` and there is no Lean counterpart; the note of the coordinator is right: for the members
+mirror vertex is `p(−1, (2f² − 1)/(f² − 1))` and there is no Lean counterpart; the note of the project is right: for the members
 `(f − 1, f)`, which include `(1, 2)`, alternative (ii) of the theorem needs `e + 1 ≤ k ≤ f − 1` with `e + 1 = f`, which is empty;
 that deduction belongs to the final case analysis of the theorem (module M1/R2), not to this module.  (iii) The first tile `B1`
 (a corner tile that shows `α` and `γ`) is NOT treated here: `first_tile_alpha` of C1 says only that the first tile is `B1` or

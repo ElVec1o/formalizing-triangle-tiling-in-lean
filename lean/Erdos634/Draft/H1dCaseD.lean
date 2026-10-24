@@ -1,5 +1,5 @@
 /-
-Draft/H1dCaseD.lean — atom H1.d of (private working notes, not included) §2 "Case D" algebra D1–D3.
+Draft/H1dCaseD.lean — atom H1.d of internal working notes §2 "Case D" algebra D1–D3.
 Setting (all real numbers, no geometry): right-tile sides `a, b, c > 0` with `c² = a² + b²`; `a/b ∉ ℚ`
 (`Irrational (a/b)`); `c = r a + s b` with `r, s ∈ ℚ` (Case D); `lam > 0`, `lam² = M ∈ ℕ`, `lam ∉ ℚ`; side words
 `lam c = u_a a + u_b b + u_c c` and `2 lam b = w_a a + w_b b + w_c c` (`u_•, w_• ∈ ℕ`).

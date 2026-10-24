@@ -1,4 +1,4 @@
--- Draft/FluxERow2R.lean — ROW 2, LEMMA R ((private working notes, not included) §5 "Lemma R (the
+-- Draft/FluxERow2R.lean — ROW 2, LEMMA R (internal working notes §5 "Lemma R (the
 -- longest side; BeesonI Lemma 11)") on a REAL `CongruentDissection`.  Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).
 --
 -- Statement (file): `T` with `α < β < γ`, the side `AB` of a tile-similar target carrying no `c`-edge

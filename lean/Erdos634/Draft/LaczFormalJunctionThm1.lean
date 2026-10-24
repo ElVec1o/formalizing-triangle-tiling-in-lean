@@ -8,8 +8,8 @@ import Erdos634.CertCoord
 /-!
 # Band junction rule S (Theorem 1), proved for a real `CongruentDissection`
 
-Erdős #634, base-`β` band.  Formalizes (private working notes, not included) Theorem 1 from
-real geometry.  Credit: AI assistant (band lemma / item-3 proposal, C1/C2/C3 observations), Beeson–Roșu
+Erdős #634, base-`β` band.  Formalizes internal working notes Theorem 1 from
+real geometry.  Credit: the AI assistant (band lemma / item-3 proposal, C1/C2/C3 observations), Beeson–Roșu
 (tiles, band grammar), Beeson, Laczkovich, Paliy.
 
 ## What is proved

@@ -7,7 +7,7 @@ import Erdos634.EdgeChain
 /-!
 # The ℕ-length-word conversion (outcome-2 debt)
 
-Erdős #634. Room `tileplace`'s moderator verdict (2026-09-07) named this the single highest-value
+Erdős #634. Work item `tileplace`'s moderator verdict (2026-09-07) named this the single highest-value
 target left standing: the shared node of `prop:cornerpara`, `DoubleC.hcov`, `rem:pingaps` bridge
 (c), and `prop:chorddecomp`. `TP_erdos.chain_edge_lengths_sum` gives the length equation as a real
 `ENNReal` sum over the chain; every dissection's tiles are congruent to one model, so each chain

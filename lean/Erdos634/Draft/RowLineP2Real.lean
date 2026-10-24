@@ -1,5 +1,5 @@
 -- Draft/RowLineP2Real.lean — P2(j), THE Λ₂ ROW-LINE LEMMA, for REAL `m = 1` dissections in the apex
--- frame: the statement of (private working notes, not included) §1.2 (review record R1–R3;
+-- frame: the statement of internal working notes §1.2 (review record R1–R3;
 -- proof_H_empty.md §5.10), proved by its induction (strong induction on `j`; the march over the
 -- levels `N ≥ n_X` between the pierced ray `r` and `ℓ_j`), from Draft/ConvergingWallsLocal.lean and
 -- CW (Draft/ConvergingWallsReal.lean).  Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).

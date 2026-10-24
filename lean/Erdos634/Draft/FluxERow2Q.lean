@@ -1,4 +1,4 @@
--- Draft/FluxERow2Q.lean — ROW 2, LEMMA Q ((private working notes, not included) §5 "Lemma Q (rational
+-- Draft/FluxERow2Q.lean — ROW 2, LEMMA Q (internal working notes §5 "Lemma Q (rational
 -- angles)"): for a prime `p ≡ 3 (mod 4)`, `p ≥ 7`, an angle `θ ∈ (0, π)` that is a rational multiple
 -- of `π` and has `cos θ ∈ ℚ(√p)` is one of `π/3`, `π/2`, `2π/3`.  Pure number theory; NOT imported
 -- into All.lean.

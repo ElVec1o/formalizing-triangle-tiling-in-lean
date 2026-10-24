@@ -5,7 +5,7 @@ Draft/SideRunGChordB.lean -- written 14 October 2026.  UNAUDITED.  In `AllThresh
 
 The two chord principles and the clamp given by (K3), for EVERY member `(e, f)`: the generalization of the second half of
 `Draft/SideRunChord.lean`.  Paper: Theorem `thm:siderunall`, "The `ℓ`-chord principle" and "The `m`-chord principle";
-(private working notes, not included)
+internal working notes.
 
 CONTENTS.
 * `exists_bR`, `rep_nat_a`, `rep_nat_b`, `first_len_jbG`: the bridge from the real equations of a partition to the natural

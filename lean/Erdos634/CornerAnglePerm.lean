@@ -411,7 +411,7 @@ theorem congruentDissection_march_junction_real {N : ℕ} (D : CongruentDissecti
 
 /-- **The interior figure at a tile vertex.**  At an interior point that is a vertex of some tile,
 two of the four branches of `congruentDissection_interior_figure_cases` are impossible: no tile can
-cover the point (`u = 1`), and two straight angles would exhaust the `2π` and leave no room for the
+cover the point (`u = 1`), and two straight angles would exhaust the `2π` and leave no space for the
 tile owning the vertex (`s = 2`).  What remains is exactly the census's classification — a straight
 figure `{3α,2β}` or `{α,β,γ}`, or one of the four interior figures. -/
 theorem congruentDissection_interior_figure_at_corner {N : ℕ} (D : CongruentDissection N)
@@ -476,7 +476,7 @@ theorem congruentDissection_interior_figure_at_corner {N : ℕ} (D : CongruentDi
     · exact hγ2π h.symm
     · exact hπ2π h.symm
     · exact h2π0 h
-  · -- `s = 2`: two straight angles leave no room for the tile owning the vertex
+  · -- `s = 2`: two straight angles leave no space for the tile owning the vertex
     exfalso
     have hlt : 1 < ({i | (D.tile i).localAngle v = Real.pi} : Finset (Fin N)).card := by
       rw [hs2]; norm_num

@@ -15,7 +15,7 @@ Lemma P, the 45-lemma hitting set) rests on the constructor's branching rule, wr
 > clockwise boundary ray; this leaves at most six placements.
 
 Until this file that argument had **no Lean** (blocker (iv) of `PAPER_MAP.md`, F-4 in the
-`e2b3` room).  This file proves it as a theorem about an arbitrary `Dissection`, in the corpus's
+`e2b3` work item).  This file proves it as a theorem about an arbitrary `Dissection`, in the corpus's
 own language, with the constructor's conventions read off `build23.py` (`pick_point`: candidates
 sorted by `y` then `x`; the ray `d₀` is the *start* of a free angular sector, i.e. the tile to be
 placed lies **counter-clockwise** of `d₀`).

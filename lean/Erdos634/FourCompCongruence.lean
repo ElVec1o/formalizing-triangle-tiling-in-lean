@@ -4,7 +4,7 @@ import Mathlib.Data.ZMod.Basic
 /-!
 # The `(2α,α,2β)` scalene target: an unconditional congruence proof
 
-Erdős #634, Beeson III Theorem 12's arithmetic core.  Room `advance`, Ramanujan seat, 2026-09-06;
+Erdős #634, Beeson III Theorem 12's arithmetic core.  Work item `advance`, Ramanujan seat, 2026-09-06;
 verified and formalized here.
 
 ## What was already there, and why this is different
@@ -15,7 +15,7 @@ reached only through Beeson III Theorem 11, whose statement says `ℓ = lcm(a,c)
 `lcm(a,b,c)` — and only `lcm(a,c)` reproduces Beeson's own Figures 12/13/14.  So the existing route
 to that shape passes through a garbled recap sentence in Theorem 11's proof.
 
-**Corrected 2026-09-06 by the room's adversarial audit.**  An earlier version of this header said
+**Corrected 2026-09-06 by the work item's adversarial audit.**  An earlier version of this header said
 the existing route "rests on a misprinted theorem".  That inference is **wrong** and is withdrawn.
 The misprints are real — `b1206.txt:3514` writes `M = ℓ(s − s² − 2)` with `ℓ = lcm(a,b,c)`, against
 the statement's `M = ℓ(2 − s² − s)` with `ℓ = lcm(a,c)` at `:3500`, so that one sentence carries

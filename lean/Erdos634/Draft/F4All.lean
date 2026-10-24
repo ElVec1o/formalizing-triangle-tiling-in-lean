@@ -5,7 +5,7 @@ tile `(a, b, c)`, hence `(2a+b)(a+b)` is a tile count (and `(2a+b)(a+b) k²` for
 
 The construction is due to **D. Paliy** (`github.com/DenisUkranian/erdos-634-tilings`, "Unit multiplier in one orientation of
 the 120-degree F4 family", 2 Oct 2026; a generalisation of J. P. Harries's concrete 88-tiling of `(3,5,7)`); decoded in
-(private working notes, not included), (private working notes, not included) (`F4_small`).  What is added here is the symbolic proof
+internal working notes (`F4_small`).  What is added here is the symbolic proof
 (all `a, b, c`) in Lean.
 
 Paliy's trapezoid `AECB` (the `b`-triangle `FAE` minus its `(b-a)`-corner `FBC`) is cut, here, along the line through `C`

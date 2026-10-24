@@ -1,4 +1,4 @@
--- Draft/FluxE2Pi3Row8F2.lean — ROW 8, "Lemma W for F2" ((private working notes, not included),
+-- Draft/FluxE2Pi3Row8F2.lean — ROW 8, "Lemma W for F2" (internal working notes,
 -- §3): the boundary closed forms `Φ_{f_α}(∂F2) = ±ν(c²−a(a+2b)−b(2a+b))`,
 -- `Φ_{f_β}(∂F2) = ±ν(c²−a(a+2b)−b(2a+b))` (same expression for both characters) on the F2
 -- target (shape (2α, 2β, π/3), paper `sub:shapes`), from `Draft/FluxE2Pi3Boundary.lean`.

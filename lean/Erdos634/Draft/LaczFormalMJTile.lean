@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalMJFig
 /-!
 # Tile labels and third vertices at the lattice cells (rule `M(j)`)
 
-Erdős #634, base-`β` band, rule `M(j)`.  Credit: AI assistant (item 3, band program), Beeson–Roșu, Beeson,
+Erdős #634, base-`β` band, rule `M(j)`.  Credit: the AI assistant (item 3, band program), Beeson–Roșu, Beeson,
 Laczkovich, Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 * `tv_ms`: for a tile with vertices `X,Y,Z` the three distances are `{c,b,a}`.

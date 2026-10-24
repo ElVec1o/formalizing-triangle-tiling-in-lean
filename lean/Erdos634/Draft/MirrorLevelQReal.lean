@@ -1,6 +1,6 @@
 -- Draft/MirrorLevelQReal.lean — PK·a (the level-q mirror `N_q` is impossible given the column
 -- `T₂ + jP′`, `j < q`), for REAL `m = 1` dissections in the apex frame.  Statement of record:
--- (private working notes, not included) S2, proof_H_empty.md §5.7; reviews review_S1/REVIEW.md,
+-- internal working notes S2, proof_H_empty.md §5.7; reviews review_S1/REVIEW.md,
 -- review2_RW/REVIEW.md.  Generalizes R2 (`q = 1`, Draft/MirrorStripR2Real.lean).
 -- Imported into All.lean (Erdos634/All.lean:423), Draft/LemmaGRowReal.lean:10, Draft/IntegrationTest.lean:30.
 --

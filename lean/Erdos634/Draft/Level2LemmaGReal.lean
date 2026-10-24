@@ -1,4 +1,4 @@
--- Draft/Level2LemmaGReal.lean — R4 (d) ((private working notes, not included) Step 6): Lemma G at level 2 in
+-- Draft/Level2LemmaGReal.lean — R4 (d) (internal working notes Step 6): Lemma G at level 2 in
 -- branch (H) after an `L_c` step, `HalfTurnR3R4Glue.level2_lemmaG`, for real dissections via the
 -- apex frame.  Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).
 --

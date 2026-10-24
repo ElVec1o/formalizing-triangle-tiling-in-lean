@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalW2Chords
 /-!
 # Rule W2: the junction `P₂` cannot present `γ` on a tile with a `b`-edge `[P₂, G₂]`
 
-Erdős #634, band program, rule W2 (`PROOF_W2.md`).  Credit: AI assistant (item 3, band program), Beeson–Roșu, Beeson,
+Erdős #634, band program, rule W2 (`PROOF_W2.md`).  Credit: the AI assistant (item 3, band program), Beeson–Roșu, Beeson,
 Laczkovich, Paliy.  UNAUDITED.
 
 `w2_P2_clash`: with `T₁` presenting `α` at `P₂` and the third token `bAG`, `cAB` or `bGA` starting at `P₂`, no tile `W`

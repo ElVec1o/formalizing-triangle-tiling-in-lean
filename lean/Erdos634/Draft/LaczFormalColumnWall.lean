@@ -4,7 +4,7 @@ import Erdos634.Draft.LaczFormalColumnGrid
 /-!
 # C1 at an interior `β`-wall, stated without frames (the interface of the Column Lemma)
 
-Erdős #634, base-`β` row, Column Lemma.  Credit: AI assistant (Column Lemma proposal, the Wall Lemma proposal), Beeson–Roșu,
+Erdős #634, base-`β` row, Column Lemma.  Credit: the AI assistant (Column Lemma proposal, the Wall Lemma proposal), Beeson–Roșu,
 Beeson, Laczkovich.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 `BetaWall D O e0 v λ μ` is the GEOMETRIC hypothesis package of an interior `β`-wall `{O + y v}` with the lattice frame

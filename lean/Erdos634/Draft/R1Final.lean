@@ -1,4 +1,4 @@
--- Draft/R1Final.lean — R1 (proof_R1_compressed.md, room W2) for the paper's class of tilings:
+-- Draft/R1Final.lean — R1 (proof_R1_compressed.md, work item W2) for the paper's class of tilings:
 -- for every f ≥ 2 and e = f − 1, no congruent dissection of (a congruent copy of) the m = 1 base-β
 -- target Δ₁(e, f) into copies of the tile (ef, f² − e², f²) exists.  Imported into All.lean (header updated 2026-10-01).
 --

@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalALBridge
 /-!
 # From the base walk to `aBG` token sequences, and Lemma A(j) for the walk
 
-Erdős #634, base-`β` row, thick analogue of `M(j)`.  Credit: AI assistant (Lemma A(k) proposal), Beeson–Roșu, Beeson,
+Erdős #634, base-`β` row, thick analogue of `M(j)`.  Credit: the AI assistant (Lemma A(k) proposal), Beeson–Roșu, Beeson,
 Laczkovich, Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.  Port of `LaczFormalMJWalk` (`cBA`/`cAB`) to `aBG`/`aGB`.
 
 * `walk_prefixA`: a walk whose token word begins `aBG^j X` gives `BaseTok` data for the first `j` entries and for `X`.

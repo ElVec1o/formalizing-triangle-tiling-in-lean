@@ -13,7 +13,7 @@ placed at the forced corner"*.  This file supplies two such lemmas, with witness
 ## Provenance, and what is *not* claimed
 
 The two corners and rays below come from the canonical refutation certificate for `N = 23`
-(room `e2b3`: the `σ : x ↦ 46−x` canonicalisation and **Lemma P**, `report_ramanujan.md` §5).
+(work item `e2b3`: the `σ : x ↦ 46−x` canonicalisation and **Lemma P**, `report_ramanujan.md` §5).
 They are nodes `2` and `9`/`11` of Lemma P's thirteen-node tree.
 
 **The covering claim is NOT formalised and is NOT proved here.**  "These lemmas close all jams,
@@ -40,7 +40,7 @@ placement rule.
   exhibited as actual coordinate triangles: two tiles for B1, six for B2, each proved congruent to
   `(6,5,9)` (`sides_*`), each proved inside the target (`inside_*`), with pairwise disjoint
   interiors (`disj_*`).  Without these the blocking lemmas would be statements about a
-  configuration that might not exist — the vacuity trap (private working notes, not included) names.
+  configuration that might not exist — the vacuity trap the project notes names.
 
 Every coordinate is exact in `ℚ(√32)`; `rr = √32 = 4√2`.  No `sorry`; axioms are the standard three.
 -/

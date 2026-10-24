@@ -5,7 +5,7 @@ import Erdos634.CertCoord
 /-!
 # A genuine `CongruentDissection` with standard cells: the `k`-fold grid of the explicit tile (control layer)
 
-Erdős #634, base-`β` band.  Credit: AI assistant (item 3, band program, rule `M(j)`), Beeson–Roșu, Beeson,
+Erdős #634, base-`β` band.  Credit: the AI assistant (item 3, band program, rule `M(j)`), Beeson–Roșu, Beeson,
 Laczkovich, Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 Explicit coordinates.  For the tile with sides `a = ta e f`, `b = tb e f`, `c = tc e f` put

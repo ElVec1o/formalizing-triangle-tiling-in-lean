@@ -4,7 +4,7 @@ import Erdos634.Draft.LaczFormalW2Arith
 /-!
 # Lemma L3 (covering of the far side of a wall), for a chord of any length
 
-Erdős #634, base-`β` band.  Credit: AI assistant (item 3, band program, the lemma L3 of PROOF_C1), Beeson–Roșu,
+Erdős #634, base-`β` band.  Credit: the AI assistant (item 3, band program, the lemma L3 of PROOF_C1), Beeson–Roșu,
 Beeson, Laczkovich (fan/chord covers), Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 `far_edge_gen` (LaczFormalJunctionWall) is L3 for a chord whose length is one side `B`: the far side is

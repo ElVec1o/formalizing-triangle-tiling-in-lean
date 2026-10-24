@@ -1,4 +1,4 @@
--- Draft/MirrorStripR2Glue.lean — R2 ((private working notes, not included)), part (B): the geometric
+-- Draft/MirrorStripR2Glue.lean — R2 (internal working notes), part (B): the geometric
 -- NOTE 2026-09-30 (audit): the `sorry`s in this file (see below) are NOT in the dependency cone of
 -- `theorem_H_real`/`theoremP_6`; the chain uses the `*Real` re-proofs (kernel-checked: no sorryAx).
 -- Statements below that say 'inherits sorryAx' refer to the glue-based versions only.

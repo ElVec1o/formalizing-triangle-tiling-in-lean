@@ -2,7 +2,7 @@
 --   G1a / G1b : every centre (counts (0,2,3)) starts an outgoing `GaEdge` of the a-type resp. b-type side (printed Lemma 10.3 + Lemma 10.4, centre part).  OPEN: the bridge from the real fan at a centre to
 --               `ga_edge_of_local` (cyclic fan, parity `centre_ab_or_ac_bc`).
 --   G5c       : some boundary vertex starts a `Gamma_c` edge (printed Lemmas 10.5-10.6: c-run / non-c transition on a side; `side_has_c_step` (BZL7h1) is the pigeonhole; `half_fan_edge` is the half-plane fan).  OPEN.
--- Everything else of Lemmas 10.4/10.6 (in-degree, heads, interior, parity, stars, boundary) is PROVED in BZL7h2-h4; the printed treatment of stars is replaced by weights (printed gap, see (private working notes, not included)).
+-- Everything else of Lemmas 10.4/10.6 (in-degree, heads, interior, parity, stars, boundary) is PROVED in BZL7h2-h4; the printed treatment of stars is replaced by weights (printed gap, see PROGRESS).
 -- NOTE, UNAUDITED.  Credit: Beeson (arXiv 1206.1974v7), Laczkovich (DCG 48 (2012)), Herdt, Zhang, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalBZL7h4
 

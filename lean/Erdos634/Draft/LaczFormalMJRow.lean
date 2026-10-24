@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalMJGround
 /-!
 # The rows of the standard triangle and the horizontal / hypotenuse covers (rule `M(j)`)
 
-Erdős #634, base-`β` band, rule `M(j)`.  Credit: AI assistant (item 3, band program), Beeson–Roșu, Beeson,
+Erdős #634, base-`β` band, rule `M(j)`.  Credit: the AI assistant (item 3, band program), Beeson–Roșu, Beeson,
 Laczkovich (chord covers), Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 Notation (all lattice reals): the corner triangle has `m+1` up tiles on level `r`; `D_s = (m+1−s, r+s)` is the point

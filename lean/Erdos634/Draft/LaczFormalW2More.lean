@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalW2Vec
 /-!
 # Rule W2: small tile lemmas (the `c`-edge with `β` at one end, distinct edge lengths)
 
-Erdős #634, band program, rule W2.  Credit: AI assistant (item 3, band program), Beeson–Roșu, Beeson, Laczkovich,
+Erdős #634, band program, rule W2.  Credit: the AI assistant (item 3, band program), Beeson–Roșu, Beeson, Laczkovich,
 Paliy.  UNAUDITED.
 -/
 

@@ -1,4 +1,4 @@
--- Draft/FluxCRow2.lean — consumer layer, item 2: ROW 2 LEMMA W COMPLETE ((private working notes, not included)
+-- Draft/FluxCRow2.lean — consumer layer, item 2: ROW 2 LEMMA W COMPLETE (internal working notes
 -- row2/PROOF.md §Lemma W: "If π ∉ 2Λ, then N is a perfect square").  Adds the AREA HALF
 -- (`N·area(tile) = area(target)`, `target = μ·tile` ⇒ `N = μ²`) to `Row2.lemmaW`'s `μ ∈ ℤ`,
 -- `μ ≡ N (mod 2)`.  Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).

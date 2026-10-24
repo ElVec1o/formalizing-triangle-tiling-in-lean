@@ -1,5 +1,5 @@
 -- Draft/LaczFormalWireData4.lean -- WIRING DATA: n = 30
--- Table-checked by `decide +kernel` (certificates found by exact LP, (private working notes, not included)).  UNAUDITED.
+-- Table-checked by `decide +kernel` (certificates found by exact LP, internal working notes).  UNAUDITED.
 import Erdos634.Draft.LaczFormalWire
 
 set_option maxHeartbeats 16000000

@@ -43,7 +43,7 @@ R not similar to ABC, not a right triangle, angles not all in Q pi => sides comm
 | equilateral | alpha=pi/3 | Laczkovich 2012 Lemma 3.2, Thm 3.3 | DONE `E60Irr.sixty_commensurable`; Thm 3.3 iff: Draft/LaczFormalThm33if* (AllLaczThm33) |
 | equilateral | gamma=2pi/3 | BZ Thm 1.1 | DONE (row 1) |
 | (2alpha,2beta,pi/3) | gamma=2pi/3 | BZ Thm 1.1 | DONE (row 2) |
-| (alpha,alpha,pi-2alpha) | gamma=2alpha | Beeson arXiv:1206.1974 Thm 10.5 | MISSING; source not in the room (B3 of (project working notes, not included)) |
+| (alpha,alpha,pi-2alpha) | gamma=2alpha | Beeson arXiv:1206.1974 Thm 10.5 | MISSING; source not available to us (B3 of (project working notes, not included)) |
 | (2alpha,beta,alpha+beta) | 3alpha+2beta=pi | Beeson III (1206.2229) Thm 3 | DONE: Row11-Row15 (FluxDRow11, FluxFRow15AnyLabel, PAPER_MAP rows D2-row15, D3/D5) |
 | (2alpha,alpha,2beta) | 3alpha+2beta=pi | same | DONE (Row15) |
 | isosceles | 3alpha+2beta=pi | same | DONE (Row11/12/13) |
@@ -74,7 +74,7 @@ Note: Table 1 rows (alpha,alpha,pi-2alpha),(alpha,2alpha,pi-3alpha),(alpha,2beta
 5. Honest limits: rows 3-6 are hypothetically empty (no tiling known); witness only at rows 1, 2.
 
 ### D4. Thm 1.2 rows without Lean: (alpha,alpha,pi-2alpha) with gamma=2alpha
-Cited proof Beeson arXiv:1206.1974 Thm 10.5 (not in the room). Cannot design from the available sources; needs the source (blocker B3).
+Cited proof Beeson arXiv:1206.1974 Thm 10.5 (not available to us). Cannot design from the available sources; needs the source (blocker B3).
 
 ### D5. alpha in Q pi (commensurable angles)  - outside BZ. Laczkovich 1995 Thms 5.1, 5.3; blocker as in (project working notes, not included) (Combinatorica 1990 lemmas); Lean has a conjugate-tiling theory (H1hCT) per (project working notes, not included) batch 6 correction; not designed here.
 

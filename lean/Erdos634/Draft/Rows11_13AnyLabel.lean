@@ -5,7 +5,7 @@
 -- and the written consequence `b = (1 − s²)c` is exported with `s = a/c ∈ ℚ`.
 -- Relabelling wrapper (target via `CongruentDissection.relabelTarget'`, lemmas of Row14AnyLabel) plus
 -- one tile-only law-of-sines identity `b·c = c² − a²`.  No new mathematics.
--- Statement-match audit: (private working notes, not included)
+-- Statement-match audit: internal working notes.
 -- Formalization debt, not /goal progress.
 import Erdos634.Draft.FluxDRow11Prime
 import Erdos634.Draft.FluxDRow12a

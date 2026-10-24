@@ -1,7 +1,7 @@
 -- Draft/FluxCRow5Hr0.lean — Theorem E, π/3 branch, E7b at edge level: discharges the `hr0`
 -- hypothesis of `Row5.sixty_forces_not_gt_three` (FluxCRow5Complete.lean) for a REAL
 -- `CongruentDissection`, and assembles the π/3 half of Theorem E end to end.  NOT imported into
--- All.lean.  Formalization debt on a paper-level PROVED result ((private working notes, not included)
+-- All.lean.  Formalization debt on a paper-level PROVED result (internal working notes
 -- §4); not progress on the three /goal outcomes.
 --
 -- SURVEY / REDISCOVERY NOTE.  Every geometric ingredient already existed before this file:

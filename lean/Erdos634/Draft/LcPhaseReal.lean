@@ -1,4 +1,4 @@
--- Draft/LcPhaseReal.lean — THE L_c PHASE OF THEOREM H, composed ((private working notes, not included) §6,
+-- Draft/LcPhaseReal.lean — THE L_c PHASE OF THEOREM H, composed (internal working notes §6,
 -- "Induction claim I(k)"; steps k with L_c, and the chain end k = n), for REAL `m = 1` dissections:
 -- from the apex patch `Π(1) = {T₂, T₃}` (APX, the frame fields), S4(k) + R9 iterated while the
 -- `α`-tile at `kV` is `L_c`, and S5 + S5-M at `k = n`.  Conclusion: every such dissection turns — some

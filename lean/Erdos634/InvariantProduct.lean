@@ -21,7 +21,7 @@ of the tile count `N` on every shape, the multiplier depending only on the shape
 | iso base-`β`, `F₄`, `F₃'`  | `-b/(2a+b)`                |
 
 This file proves exactly the following, and nothing more (the multiplier table itself is a
-symbolic computation over `ℚ(a,b,c,√3)`, (private working notes, not included), not formalized here):
+symbolic computation over `ℚ(a,b,c,√3)`, `code/verify_shapes.py`, not formalized here):
 
 * `F1_num`, `XY_eq`, `F1_Ma`, `F1_Mb`: the integrality-equation algebra on `F₁`;
 * `F1_product`: on `F₁`, `M_α M_β = N` from the stated hypotheses (120°-relation, area equation,
@@ -125,7 +125,7 @@ theorem disc_not_square (N q : ℤ) (hN : 6 < N) : N ^ 2 + 14 * N + 1 ≠ q ^ 2 
     ⟨|q|, abs_nonneg q, by rw [h, sq_abs]⟩
   -- r < N + 7, since (N+7)^2 = N^2 + 14N + 49 exceeds r^2 = N^2 + 14N + 1
   have hlt : r < N + 7 := by nlinarith
-  -- for N ≥ 18 we would also have r > N + 6, leaving no integer room
+  -- for N ≥ 18 we would also have r > N + 6, leaving no integer space
   have hbig : N ≤ 17 := by
     by_contra hcon
     push_neg at hcon

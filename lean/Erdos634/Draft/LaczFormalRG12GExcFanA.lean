@@ -1,4 +1,4 @@
--- Draft/LaczFormalRG12GExcFanA.lean -- Laczkovich (DCG 48 (2012)), Sect. 6.2, Gamma_except, lemma L3 `gexc_not_arrive_of_straight` (FABLE_THM21_FINISH blueprint, A.4, F4): at a vertex `Y` of Gamma_kite of type (A)
+-- Draft/LaczFormalRG12GExcFanA.lean -- Laczkovich (DCG 48 (2012)), Sect. 6.2, Gamma_except, lemma L3 `gexc_not_arrive_of_straight` (internal working notes blueprint, A.4, F4): at a vertex `Y` of Gamma_kite of type (A)
 -- (a straight line of tile sides through `Y`: `StraightAt D Y`) NO edge of Gamma_except arrives.
 -- Route: an arriving edge gives two ADJACENT `gamma` sectors (`gexc_arrive_sector`); the head kite (`beta beta`) and the tail kite (`alpha alpha`) are the two other adjacent pairs of the six-sector fan, so the three
 -- pairs partition the cyclic order and no three consecutive labels are pairwise distinct (`comb_noStraight`); but a straight line through `Y` along tile sides gives three consecutive distinct labels (`straight_run_labels`).

@@ -1,5 +1,5 @@
 -- Draft/LemmaSB1.lean — CASE A, node A5 (Lemma S), blocker **B1**: B_{1,χ} ≠ 0 for odd primitive χ.
--- ((private working notes, not included) §3.1 "Consequence": "For odd primitive χ*,
+-- (internal working notes §3.1 "Consequence": "For odd primitive χ*,
 --  B_{1,χ̄*} ≠ 0, because it is a nonzero multiple of L(1, χ*) (Dirichlet).")
 --
 -- What is proved here, unconditionally (Mathlib only, no sorry):

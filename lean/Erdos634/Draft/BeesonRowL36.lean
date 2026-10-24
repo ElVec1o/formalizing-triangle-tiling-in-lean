@@ -5,7 +5,7 @@ import Mathlib
 
 NOTE, UNAUDITED.  Credit: Michael Beeson (arXiv 1206.2229 v4, Lemma 36, Theorem 8), Beeson-Zhang, Laczkovich.
 Formalization debt, not progress on the /goal outcomes.  Pure arithmetic: no H1, no tiling.  (This is map row T-L44;
-the printed numbering in the repo text (private working notes, not included) is Lemma 36, the map's "L44" is a renumbering.)
+the printed numbering in the repo text internal working notes is Lemma 36, the map's "L44" is a renumbering.)
 
 Printed Lemma 36: if `N = 2K^2 - M^2` is solvable then `N` is a square times a product of distinct primes, each 2 or
 `8n +- 1`.  Printed proof: "WLOG N squarefree; mod 8"; the proof here is by 2-adic-free descent on `p^2 | M, K` and

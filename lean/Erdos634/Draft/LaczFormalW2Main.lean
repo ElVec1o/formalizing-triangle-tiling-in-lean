@@ -4,7 +4,7 @@ import Erdos634.Draft.LaczFormalW2Step1
 /-!
 # Rule W2, step 1: `T' = (P₁, G₁, G₂)` on the base walk (interface lemma I1)
 
-Erdős #634, base-`β` band.  Credit: AI assistant (item 3, band program; `PROOF_W2.md` Step 1), Beeson–Roșu, Beeson,
+Erdős #634, base-`β` band.  Credit: the AI assistant (item 3, band program; `PROOF_W2.md` Step 1), Beeson–Roșu, Beeson,
 Laczkovich, Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 `w2_step1`: if the first two tokens of the base walk are `cBA, cBA` (tiles `T₀, T₁`, apexes `G₁, G₂`, junction `P₁`),

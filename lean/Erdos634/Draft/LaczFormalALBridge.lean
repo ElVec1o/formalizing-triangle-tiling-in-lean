@@ -5,7 +5,7 @@ import Erdos634.Draft.LaczFormalMJWalk
 /-!
 # From base tokens to the exchanged lattice frame: Lemma A(j) at the level of tokens
 
-Erdős #634, base-`β` row, thick analogue of `M(j)`.  Credit: AI assistant (Lemma A(k) proposal), Beeson–Roșu, Beeson,
+Erdős #634, base-`β` row, thick analogue of `M(j)`.  Credit: the AI assistant (Lemma A(k) proposal), Beeson–Roșu, Beeson,
 Laczkovich, Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.  Port of `LaczFormalMJBridge` (`cBA` tokens) to `aBG` tokens.
 
 * `AF.canon`: the exchanged frame at `A_p`, `e0 = (a/|A_pA_q|)(A_q − A_p)`, `v = (c/|A_pA_r|)(A_r − A_p)`.

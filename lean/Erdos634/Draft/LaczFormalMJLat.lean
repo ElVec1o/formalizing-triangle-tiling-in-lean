@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalM2
 /-!
 # The lattice frame at the left corner of a band target (rule `M(j)`, general `j`)
 
-Erdős #634, base-`β` band.  Credit: AI assistant (item 3, band program, rule `M(j)`), Beeson–Roșu (the tile, Lemmas
+Erdős #634, base-`β` band.  Credit: the AI assistant (item 3, band program, rule `M(j)`), Beeson–Roșu (the tile, Lemmas
 28–37), Beeson, Laczkovich (fan/chord covers), Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 `LFrame` packages the vectors `e0` (length `c`, along the base) and `v` (length `a`, along the left leg) at the

@@ -1,6 +1,6 @@
--- Draft/LaczFormalIIcSharp6.lean -- Laczkovich (DCG 48 (2012)), Sect. 6.2-6.3, repair of the hStrn gap (AI assistant plan IIC_STRN.md, S6): BOUNDARY capacity.  An exceptional point `E` that is not an interior point of the region (so it lies in the open
+-- Draft/LaczFormalIIcSharp6.lean -- Laczkovich (DCG 48 (2012)), Sect. 6.2-6.3, repair of the hStrn gap (the AI assistant plan IIC_STRN.md, S6): BOUNDARY capacity.  An exceptional point `E` that is not an interior point of the region (so it lies in the open
 -- side of the polygon) has `Strn E = empty` (`Asum + pi |Strn| = pi`, `Asum > 0`), `cnt alpha = 0`, and (#arrivals) + cnt alpha + 1 <= cnt gamma: the fan from `fan_open_edge` has the virtual exterior sector, which a predecessor-closed `Gamma` cannot contain (`fan_closed`).
--- So at a boundary exceptional point the capacity is `k - 1` (AI assistant Sect. 2.4 / step 6 of Lemma 6.3: both exceptional points are INTERIOR once each receives `k` arrivals).
+-- So at a boundary exceptional point the capacity is `k - 1` (the AI assistant Sect. 2.4 / step 6 of Lemma 6.3: both exceptional points are INTERIOR once each receives `k` arrivals).
 -- NOTE, UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Sect. 6.2-6.3), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalIIcSharp4
 import Erdos634.Draft.LaczFormalRGBdy2

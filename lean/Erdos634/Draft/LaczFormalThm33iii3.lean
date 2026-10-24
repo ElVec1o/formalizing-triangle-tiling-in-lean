@@ -6,6 +6,8 @@
 --                              gamma = pi/3 or 2pi/3 is NEVER in the class IIc (`Thm21Excluded4` needs gamma < pi/2 and gamma != pi/3), so this is UNCONDITIONAL:
 --                              it does NOT depend on IIcNoKites / IIcClaim.
 --   `thm33_only_if`          : Equilateral D  =>  a permutation (x,y,z) of the tile angles satisfies (i), (ii) or (iii) of the printed Thm 3.3.
+--   DEPENDENCIES (comment-only, 2026-10-24; audit internal working notes C4): `thm33_only_if` depends on the A3 chain (`equilateral_classification` -> `classify_rational` -> `classify_total`, with `comm_of_not_irr`)
+--   for the rational branch AND on the A4 chain (Thm 2.1, `sincomm_irr_family`) for the irrational family.  (Lemma 3.8's `sin_not_ratfn` EXISTS at Draft/LaczFormalCombi3b.lean:14; it is not used by this file.)
 -- NOTE, UNAUDITED.  Existence ("if") direction of Thm 3.3 is NOT in this file.  Credit: Laczkovich (DCG 48 (2012), Thm 2.1, 3.3; Discrete Math 140 (1995)), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalThm33iii2
 import Erdos634.Draft.LaczFormalL56Final

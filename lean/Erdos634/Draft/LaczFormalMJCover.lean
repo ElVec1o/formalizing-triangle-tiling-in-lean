@@ -4,7 +4,7 @@ import Erdos634.Draft.LaczFormalMJArith
 /-!
 # Generic chord covers with non-straddled ends, and positions of equal-length far edges
 
-Erdős #634, base-`β` band, rule `M(j)`.  Credit: AI assistant (item 3, band program, principle E), Beeson–Roșu,
+Erdős #634, base-`β` band, rule `M(j)`.  Credit: the AI assistant (item 3, band program, principle E), Beeson–Roșu,
 Beeson, Laczkovich (chord covers), Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 * `L3_ns`: `wall_sum` for a chord `[P,G]` whose ends are merely not straddled by an edge of the far chain

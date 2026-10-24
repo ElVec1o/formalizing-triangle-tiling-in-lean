@@ -1,6 +1,6 @@
 -- Draft/LaczFormalThm21Final.lean -- Laczkovich (DCG 48 (2012)), Theorem 2.1: UNCONDITIONAL in Lean.
 -- `theorem21_unconditional : Theorem21` = theorem21_of_noKites iicNoKites_proved.  `Theorem21` is `forall N M T, RegularPQ T.C -> Thm21Concl T.C T.P`; no residual hypothesis.
--- NOTE, UNAUDITED (internal; not audited outside the project).  Known deviations from the printed statement: see (private working notes, not included)
+-- NOTE, UNAUDITED (internal; not audited outside the project).  Known deviations from the printed statement: see internal working notes.
 -- Credit: Laczkovich (DCG 48 (2012)), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalIIcWN127
 import Erdos634.Draft.LaczFormalIIcIsoK

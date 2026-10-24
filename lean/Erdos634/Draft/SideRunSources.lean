@@ -1,6 +1,6 @@
 /-
-Draft/SideRunSources.lean -- Stage 4a of the formalization of the side theorem of room GAP3: where the hypotheses
-(K1) and (K3) of the run lemma come from ((private working notes, not included), sections 1 and 3).
+Draft/SideRunSources.lean -- Stage 4a of the formalization of the side theorem of work item GAP3: where the hypotheses
+(K1) and (K3) of the run lemma come from (internal working notes, sections 1 and 3).
 
 Figures: `Setup.gamma_alpha_alpha`, `Setup.four_alpha`, `Setup.three_beta` (an open point of the side),
 `Setup.corner_two_alpha` (a corner of angle `α + β` does not carry two tiles showing `α`: the rest of the corner

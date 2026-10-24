@@ -82,7 +82,7 @@ theorem walk_rules_a (D : CongruentRegionDissection N) [HasFansC D.toRegionDisse
       exact (tyAt_iff hf1 0).mpr (ls.2.2.1 ((tyAt_iff hf2 0).mp hRe2))
 
 
-/-- **The edge is an integer multiple of `a`** (Laczkovich Lemma 4.3 (ii)): if the first tile of the walk along the edge `i` has the type pair `(β,γ)` or `(γ,β)` (tail, head),
+/-- **The edge is an integer multiple of `a`** (Laczkovich Lemma 4.3 (ii)): if the first tile of the walk along the edge `i` has the type pair `(β,γ)` or `(γ,β)` (model types `(1,2)`, `(2,1)`, with `a = slen 0`; tail, head),
 every tile of the walk has that pair and side `a`, so the edge has length `m a`, `m ≥ 1`. -/
 theorem edge_multiple_a (D : CongruentRegionDissection N) [HasFansC D.toRegionDissection] (P : ConvPoly M) (hreg : D.region = P.carrier)
     (idx : Fin N → Equiv.Perm (Fin 3)) (h : CaseA D idx) (i : Fin M) (hnormv : ∀ V : Plane, (∃ j k, (D.tile j).pts k = V) → (∃ t : ℝ, 0 < t ∧ t < 1 ∧ V = (1 - t) • P.v i + t • P.v (i + 1)) → cnt D idx V 0 = 1 ∧ cnt D idx V 1 = 1 ∧ cnt D idx V 2 = 1)

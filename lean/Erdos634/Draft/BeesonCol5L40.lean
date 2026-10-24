@@ -11,8 +11,8 @@ family `N = m^2 (2 f^2 - e^2)`) has `N = 17`; the target is the triangle with an
 allowed) has target congruent to this triangle and model congruent to the tile.  This replaces the conditional skeleton
 `l40_601_contradiction` (gaps A and B) for this instance by a proof that does not use the count at all.
 
-Generation: (private working notes, not included) (f64 search, `3 8 9  24 17 27  17  3 1`, 33-node tree) then (private working notes, not included) (exact replay, `C17 35 "0,0; 24,0; 127/6,17/6" "3 8 9"`),
-artefacts under (private working notes, not included).  The registry already held the engine verdict NO_TILING (191 nodes); this is the formal certificate.
+Generation: `rust/mrv2` (f64 search, `3 8 9  24 17 27  17  3 1`, 33-node tree) then `rust/certgenm` (exact replay, `C17 35 "0,0; 24,0; 127/6,17/6" "3 8 9"`),
+artefacts under internal working notes.  The registry already held the engine verdict NO_TILING (191 nodes); this is the formal certificate.
 NOTE, UNAUDITED.  Credit: Beeson (arXiv 1206.2229 v4, Lemma 40), Beeson-Rosu, Laczkovich, Beeson-Zhang.  Formalization debt, not progress on the /goal outcomes.
 -/
 

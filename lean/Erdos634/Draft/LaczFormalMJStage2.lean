@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalMJStage1
 /-!
 # The induction statements `T(m)`, `A(m)` and the row step (rule `M(j)`)
 
-Erdős #634, base-`β` band, rule `M(j)`.  Credit: AI assistant (item 3, band program, rule `M(j)`, Claims Z and A),
+Erdős #634, base-`β` band, rule `M(j)`.  Credit: the AI assistant (item 3, band program, rule `M(j)`, Claims Z and A),
 Beeson–Roșu, Beeson, Laczkovich, Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 * `TRule H m`  (the *down-tile rule*): at every level `lv` (`lv + m + 1 ≤ H`, `m + 1 ≤ e`) with ground below and

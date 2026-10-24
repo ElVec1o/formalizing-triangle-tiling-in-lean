@@ -1,7 +1,7 @@
 -- Draft/R1Pierce.lean — R1 steps 1–2 on the parallel frame `R1Frame` (every coprime 1 ≤ e < f):
 -- `V` is pierced (thm:pierce(iii)), `T₂` and `T₃` both present `γ` at `P′` (cor:noTP, vertex case),
 -- so no tile edge passes through `P′`; `T₂` presents `β` at `V`; the corner census at `V`.
--- Imported into All.lean (header updated 2026-10-01).  Part of the R1 formalization (proof_R1_compressed.md, room W2).
+-- Imported into All.lean (header updated 2026-10-01).  Part of the R1 formalization (proof_R1_compressed.md, work item W2).
 --
 -- REUSE LEDGER.  `V_pierced` is `HalfTurnR3R4Glue.HFrame.chain_point_pierced` at `k = 1` (COPIED:
 -- the `HFrame` version needs `e + 2 ≤ f`; the only place it enters is `c < f·b`, which holds at every

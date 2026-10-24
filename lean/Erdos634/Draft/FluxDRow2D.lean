@@ -1,4 +1,4 @@
--- Draft/FluxDRow2D.lean — ROW 2, LEMMA D ((private working notes, not included) §5 "Lemma D (the side
+-- Draft/FluxDRow2D.lean — ROW 2, LEMMA D (internal working notes §5 "Lemma D (the side
 -- matrix)", errata 1: six S*-shapes, one survivor) as PURE LINEAR ALGEBRA.  Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).
 --
 -- Statement (file): `D ∈ M₃(ℤ≥0)` (rows BC, CA, AB; columns a, b, c) with `D v = μ v`, `v > 0`,

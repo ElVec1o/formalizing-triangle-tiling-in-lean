@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalMJRow
 /-!
 # Edge-type labels, tiles above a level, and the figure at a leg point (rule `M(j)`)
 
-Erdős #634, base-`β` band, rule `M(j)`.  Credit: AI assistant (item 3, band program), Beeson–Roșu, Beeson,
+Erdős #634, base-`β` band, rule `M(j)`.  Credit: the AI assistant (item 3, band program), Beeson–Roșu, Beeson,
 Laczkovich, Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 * `tv_cedge`, `tv_bedge`, `tv_aedge`: a tile with vertices `X,Y,Z` and `|XY| = c` (resp. `b`, `a`) has the two

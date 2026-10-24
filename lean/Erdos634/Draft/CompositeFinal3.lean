@@ -9,7 +9,7 @@ Residual named hypotheses of each `chain_N_final` (everything else is proved fro
   46 : H1Right 46
   66 : H1Right 66, S1Closed 66, GapR8 66
   78 : H1Right 78, GapR8F23 78                       (F4, F4' shapes of GapR8 proved via NoF4 78; F2, F3, F3' need 3 ∤ N)
-Why: see (private working notes, not included)
+Why: see internal working notes.
 -/
 import Erdos634.Draft.CompositeFinal2
 import Erdos634.Draft.CompositeS1Arith

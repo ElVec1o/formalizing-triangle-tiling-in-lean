@@ -1,5 +1,5 @@
 /-
-Draft/H1eCLCaseD.lean — atoms H1.e/H1.j: the Case D argument D5–D9 of (private working notes, not included) §2, from
+Draft/H1eCLCaseD.lean — atoms H1.e/H1.j: the Case D argument D5–D9 of internal working notes §2, from
   * the corner facts `cornerB_fact`, `cornerA_fact` (H1eCLFacts, PROVED there from `corner_aligned`, the counts, `leg_tile`),
   * the sign lemma (`H1iSLMain.side_sign_lemma`, PROVED), via the typed form `side_full` below,
   * `H1dCaseD.caseD_algebra` (the field `K = ℚ(λ)` and its nontrivial embedding `σ`, PROVED),

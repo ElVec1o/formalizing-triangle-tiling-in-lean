@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalMJBits
 /-!
 # Junction facts for the stages of `M(j)`: nothing passes through `J`
 
-Erdős #634, base-`β` band, rule `M(j)`.  Credit: AI assistant (item 3, band program), Beeson–Roșu, Beeson,
+Erdős #634, base-`β` band, rule `M(j)`.  Credit: the AI assistant (item 3, band program), Beeson–Roșu, Beeson,
 Laczkovich, Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 `ns_J`: with ground below level `lv` and the up tile `UpCell m lv` (which presents `α` at `J = (m+1, lv)`), no

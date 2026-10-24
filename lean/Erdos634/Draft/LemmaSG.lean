@@ -1,5 +1,5 @@
 -- Draft/LemmaSG.lean — CASE A, node A5 (Lemma S), **Lemma G** in the case r = 1
--- ((private working notes, not included) §3.2):
+-- (internal working notes §3.2):
 --   p ≥ 7 prime, ε = ±1, g ∈ (Z/p)^×: if ψ(g) is constant over X_ε, then g = ±1,
 -- where for r = 1, X_− = all odd characters mod p and X_+ = all nontrivial even characters mod p
 -- (every nontrivial character mod a prime is primitive).

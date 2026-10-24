@@ -1,8 +1,8 @@
--- Draft/FluxGRow3RP.lean — row 3 (AUDIT_ROWS), Proposition RP for GENERAL N, on a real
+-- Draft/FluxGRow3RP.lean — row 3 (internal working notes), Proposition RP for GENERAL N, on a real
 -- CongruentDissection. Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).
 --
 -- Formalization debt on an already paper-level-PROVED result (row3 PROOF.md, Prop RP; two hostile
--- reviews HOLD). Not /goal progress; no target of (private working notes, not included) moves.
+-- reviews HOLD). Not /goal progress; no target of internal working notes moves.
 --
 -- `row3_RP_even`: a real `CongruentDissection N` whose model is a right tile in normal form
 -- (angle `α` at vertex 0, `π/2` at vertex 2, `α/π ∉ ℚ`, `0 < α < π/2`) and whose target has angles

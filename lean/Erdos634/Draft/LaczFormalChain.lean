@@ -5,9 +5,9 @@ import Erdos634.Draft.LaczFormalW2Arith
 /-!
 # Base chains of a real dissection and the theorems U, U2 for real tilings
 
-Erdős #634, base-`β` band.  Credit: AI assistant (item 3, band program), Beeson–Roșu (tiles, Lemma 34, the
+Erdős #634, base-`β` band.  Credit: the AI assistant (item 3, band program), Beeson–Roșu (tiles, Lemma 34, the
 template for runs), Beeson, Laczkovich, Paliy, Zhang.  Hand proofs:
-(private working notes, not included), `PROOF_C0.md`, `PROOF_W2.md`.
+internal working notes, `PROOF_C0.md`, `PROOF_W2.md`.
 STATUS: UNAUDITED.  Axiom-clean; no `sorry`.
 
 ## What is here
@@ -17,7 +17,7 @@ STATUS: UNAUDITED.  Axiom-clean; no `sorry`.
   apex of the first (resp. last) tile on the left (resp. right) side of the target.
 * `chain_noC0`, `chain_noC0m`: from the Lean theorems `band_C0_full`, `band_C0m_full` the word of a chain
   avoids the windows `C0`, `C0m`.
-* `W2Rule`: the token-level statement of rule W2, as a `Prop`.  NOTE (2026-10-21, room LEAN_W2): it is now a THEOREM,
+* `W2Rule`: the token-level statement of rule W2, as a `Prop`.  NOTE (2026-10-21, work item LEAN_W2): it is now a THEOREM,
   `W2Rule_holds` (LaczFormalW2Final, by `w2_holds`); the conditionality below on `W2Rule e f` can be discharged.
   `chain_noW2`, `chain_noW2m` derive the two window exclusions from it (the mirror by `BaseTok.reflect`).
 * `U_real` (`d ≤ 1`): **no hypothesis on W2.**  `U2_real` (`d ≤ 2`): conditional on `W2Rule e f`.
@@ -211,7 +211,7 @@ theorem BandSetup.swap {D : CongruentDissection N} {e f : ℕ} {α β γ : ℝ} 
   haR := S.haL
 
 /-- **Rule W2 at the level of tokens (HAND RULE, geometry NOT formalized).**  `PROOF_W2.md`
-(audited, `AUDIT_W2.md`: sound with gaps; the gaps are L3 for the chord `P₂V₂`, "the points `P, G₁, G₂`
+(audited, internal working notes: sound with gaps; the gaps are L3 for the chord `P₂V₂`, "the points `P, G₁, G₂`
 are vertices of every incident tile", and `a < b` in two subcases that is harmless): in the band
 setting with `e ≥ 2`, `f ≥ 3` and left leg `> 2a`, a base word cannot begin `cBA, cBA, X` with
 `X ∈ {bAG, cAB, bGA}`.  Stated here as a `Prop` so that the theorems below are *conditional on it*,

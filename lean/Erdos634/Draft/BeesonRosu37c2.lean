@@ -8,7 +8,7 @@ import Erdos634.Draft.SideRunGCornerMainB
 NOTE, UNAUDITED.  Credit: Michael Beeson and Rosu (arXiv 2607.23453 v2, Lemma 34, Theorem 37), Beeson, Laczkovich.
 Formalization debt, not progress on the /goal outcomes.
 
-AUDIT WARNING 2026-10-22 (automated audit AUDIT_UNAUDITED_2026-10-22L): the existential conclusions of base_edges, leg_counts_thick (as used in thm37_no_a_edges_thick) are witnessed by (0,m,2m) / (0,0,k) by arithmetic alone, so the 'no a edge' claim is NOT in those statements; the tie to the chain's letters is only in the proofs. Do not cite them as geometry. The tied statement (counts = explicit sums of cA over the chain) is in BeesonRosu37c4a.counts_sums and the final theorem to come. base_counts (k<=z with the equation) is non-hollow; its (3,8,9)-(27,27,26) case agrees with the registry row NO_TILING (N=26).
+AUDIT WARNING 2026-10-22 (internal audit internal working notes): the existential conclusions of base_edges, leg_counts_thick (as used in thm37_no_a_edges_thick) are witnessed by (0,m,2m) / (0,0,k) by arithmetic alone, so the 'no a edge' claim is NOT in those statements; the tie to the chain's letters is only in the proofs. Do not cite them as geometry. The tied statement (counts = explicit sums of cA over the chain) is in BeesonRosu37c4a.counts_sums and the final theorem to come. base_counts (k<=z with the equation) is non-hollow; its (3,8,9)-(27,27,26) case agrees with the registry row NO_TILING (N=26).
 
 Printed hypothesis of Lemma 34 on a side `S` at an end `V`: "whenever a tile `R` has its `alpha` angle at `V` and its `c` edge on `S`, some other tile
 has a vertex at `V` and its `a` or `c` edge on the ray from `V` along the `b` edge of `R`".  The project's `corner_run_mirror` shows the

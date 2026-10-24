@@ -8,11 +8,11 @@
 --   * `atomTiles_four`: atomTiles 4   (from G3CAtomTilingBridge.dissection, 1/8 homothety)
 --   * `atomTiles_four_mul`: atomTiles (4k) for every k >= 1   (the main paper's ladder, `Realizable.cut_scale`)
 --   * `count_4k`: the counting identity m^2 N_1 = 2 (f m)^2 + b m^2 at (1,2), m = 4k
--- NOT here (and why): see (private working notes, not included) section 13.  The geometric cevian/wall cut
+-- NOT here (and why): see internal working notes section 13.  The geometric cevian/wall cut
 -- Delta_m = fm.T u fm.T u A_m (hence "Delta_4 has a second 176-tiling") needs a union dissection
 -- with full straight interfaces and is not built; "A_1 does not tile" has no Lean statement about a
 -- CongruentDissection (Primitives.atom_base_forced / corner_fill_unique are arithmetic residue facts).
--- STATEMENT MATCH recorded in (private working notes, not included)  UNAUDITED; promotes no label.
+-- STATEMENT MATCH recorded in internal working notes.  UNAUDITED; promotes no label.
 -- Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).  No sorry, no native_decide.
 import Erdos634.Draft.G3CAtomTilingBridge
 import Erdos634.Draft.FDBBaseBetaE1

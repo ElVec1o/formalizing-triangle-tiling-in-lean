@@ -1,7 +1,7 @@
 -- Draft/LaczFormalCondE4.lean -- Condition (E) applied at n = 60: the four exceptional primitive triples (1,10,49), (7,10,43), (10,13,37), (10,19,31)
 -- (the n = 60 members of the census of triples with R(a) != R0(a)) admit no congruent dissection of a triangle with angle triple
 -- (10,10,40), (10,20,30) or (20,20,20) (x pi/60).  The only other K1/K2-admissible target is the tile's own shape (similar case, `reptile_SWW`).
--- Farkas certificates Y as in `E_kill`; found by exact LP ((private working notes, not included)), checked by omega.  UNAUDITED.
+-- Farkas certificates Y as in `E_kill`; found by exact LP (internal working notes), checked by omega.  UNAUDITED.
 -- Credit: Laczkovich (Condition (E), classification); Beeson-Rosu.
 import Erdos634.Draft.LaczFormalCondE3
 

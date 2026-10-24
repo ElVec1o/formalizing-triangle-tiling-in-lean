@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalWalkCorner
 /-!
 # A tile laid on the base is an entry of the base walk
 
-Erdős #634, base-`β` band.  Credit: Laczkovich (DCG 48 (2012), Sect. 4), AI assistant (item 3), Beeson–Roșu,
+Erdős #634, base-`β` band.  Credit: Laczkovich (DCG 48 (2012), Sect. 4), the AI assistant (item 3), Beeson–Roșu,
 Beeson, Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 `entry_of_laid`: if a tile `i` of `D` has two vertices at the parameters `s₁ < s₂` of the base `[P, Q]`

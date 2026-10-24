@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalFanVertex
 /-!
 # Filling a side fan with three tiles
 
-Erdős #634, rule W2.  Credit: AI assistant (item 3, band program), Laczkovich (DCG 48 (2012), Sect. 4), Beeson–Roșu,
+Erdős #634, rule W2.  Credit: the AI assistant (item 3, band program), Laczkovich (DCG 48 (2012), Sect. 4), Beeson–Roșu,
 Beeson, Paliy.  UNAUDITED.
 
 `fill_side`: at a vertex `V` of a side of the target whose tiles are exactly `s0, s1, u`, and whose cyclic fan is

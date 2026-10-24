@@ -1,7 +1,7 @@
 -- Draft/LaczFormalIIcWN116.lean -- Laczkovich (DCG 48 (2012), Sect. 6.3, p. 360-361, Fig. 8), R4 PROVED: the quadrilaterals `R_i = V_{i-1} V_i W_i W_{i-1}` of the ring have the shapes of Fig. 8.
 -- `r4_fig8`: for the chords of R3 (ends `W_i = q (w i)` convex vertices of the corner polygon, `w` monotone) there are `d, L, mm : ZMod M -> R` with `RingQuadA/B alpha beta gamma (L i) (d i) (mm i) (d (i-1))` for all `i`
 -- (or the same with `alpha`, `beta` swapped, if the spokes make the angle beta with the OUTGOING side of every corner of `A`).
--- Route: R4 sketch of (private working notes, not included): unsigned angles at the corners of `A` (`spokes_angle`), oriented rotations (`v_rot_of_angles` WN114), the turns at the ends (`vertex_turn_pred/succ`, WN115), and the closure of
+-- Route: R4 sketch of PROGRESS: unsigned angles at the corners of `A` (`spokes_angle`), oriented rotations (`v_rot_of_angles` WN114), the turns at the ends (`vertex_turn_pred/succ`, WN115), and the closure of
 -- the quadrilateral (`ringA_of_rot`, `ringB_of_rot`, WN111); the two combinations (sigma, direction of `w`) with right turns at `W` are excluded by the closure (`quad_turns_contra`: total turning `2 gamma`).
 -- NOTE, UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Sect. 6.3, Fig. 8), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalIIcWN115

@@ -5,7 +5,7 @@ import Erdos634.Draft.LaczFormalJunctionWall
 /-!
 # Rule W2: chord lemmas in the form used by the proof
 
-Erdős #634, band program, rule W2 (`PROOF_W2.md`).  Credit: AI assistant (item 3, band program), Beeson–Roșu, Beeson,
+Erdős #634, band program, rule W2 (`PROOF_W2.md`).  Credit: the AI assistant (item 3, band program), Beeson–Roșu, Beeson,
 Laczkovich (fan/chord covers), Paliy.  UNAUDITED.
 
 * `L3_sum_g`, `L3_one_g`, `L3_two_g`: L3 with the far-side chain written `lineChain g c` (tiles with `g ≤ c` on

@@ -1,5 +1,5 @@
 -- Draft/FluxCancel.lean — `lem:cancel` for arbitrary (not edge-to-edge) dissections.
--- Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).  Design: (private working notes, not included) §3.4.
+-- Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).  Design: internal working notes §3.4.
 import Erdos634.Draft.FluxInterior
 import Erdos634.Draft.FluxBoundary
 import Erdos634.Congruence

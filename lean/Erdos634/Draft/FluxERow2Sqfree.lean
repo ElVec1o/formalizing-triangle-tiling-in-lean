@@ -1,5 +1,5 @@
 -- Draft/FluxERow2Sqfree.lean — Case B (row 2: target similar to the tile) with `N.Prime` replaced by
--- `Squarefree N ∧ 7 ≤ N` (room ALLN, SCOPE_N15_L1 leaf B).  Ports of lemmaQ, lemmaE, theoremS_sorted,
+-- `Squarefree N ∧ 7 ≤ N` (work item ALLN, SCOPE_N15_L1 leaf B).  Ports of lemmaQ, lemmaE, theoremS_sorted,
 -- theoremS, theoremS_perm: primality was used only for `¬ IsSquare N`, `p ∣ m² → p ∣ m` and `p ≠ 0`.
 -- Conclusion `N % 4 ≠ 3` (so N = 15, N ≡ 3 mod 4, squarefree, is excluded).  UNAUDITED.
 import Erdos634.Draft.FluxERow2S

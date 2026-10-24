@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalWalkTok
 /-!
 # The base walk of a band dissection, as `BaseTok` entries
 
-Erdős #634, base-`β` band.  Credit: Laczkovich (DCG 48 (2012), Sect. 4), AI assistant (item 3, band program),
+Erdős #634, base-`β` band.  Credit: Laczkovich (DCG 48 (2012), Sect. 4), the AI assistant (item 3, band program),
 Beeson–Roșu, Beeson, Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 `base_walk`: for a `BandSetup` whose target is positively oriented on `p → q` there is a walk `L` of tile steps

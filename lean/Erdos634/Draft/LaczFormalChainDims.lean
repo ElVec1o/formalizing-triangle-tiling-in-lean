@@ -4,7 +4,7 @@ import Erdos634.Draft.LaczFormalJunctionTarget
 /-!
 # `BandSetup` from the dimensions: the theorems U, U2 for a dissection of `T_M(e,f)`
 
-Erdős #634, base-`β` band.  Credit: AI assistant (item 3, band program), Beeson–Roșu (the tile and the
+Erdős #634, base-`β` band.  Credit: the AI assistant (item 3, band program), Beeson–Roșu (the tile and the
 isosceles target `T_M(e,f)`), Beeson, Laczkovich, Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 `BandSetup.of_dims`: if `D` is a congruent dissection whose model has the sides `(ef, f²−e², f²)` (side `j`

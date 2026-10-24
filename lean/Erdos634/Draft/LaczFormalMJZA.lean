@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalMJZ
 /-!
 # The stage tiles at `D_s`, and a far edge through `D_s` lies inside `[J, D_{s+1}]` (rule `M(j)`)
 
-Erdős #634, base-`β` band, rule `M(j)`.  Credit: AI assistant (item 3, band program), Beeson–Roșu, Beeson,
+Erdős #634, base-`β` band, rule `M(j)`.  Credit: the AI assistant (item 3, band program), Beeson–Roșu, Beeson,
 Laczkovich, Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.
 -/
 

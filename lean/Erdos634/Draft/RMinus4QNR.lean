@@ -1,7 +1,7 @@
 -- Draft/RMinus4QNR.lean — S2 shape (2α, α, 2β) (R-4) with an odd-valuation / non-residue hypothesis in place of
 -- primality: if a prime ℓ divides N to an odd power and BOTH 2 and 3 are non-residues mod ℓ (ℓ ≡ ±5 mod 24
 -- ... i.e. ℓ = 5, 29, 53, ...), then N R² = S²(2q²−p²)(3q²−p²) with gcd(p,q)=1 is impossible (ℓ ∤ either
--- factor, so valuations have opposite parity).  Room ALLN / SCOPE_N15_L1 leaf S2.  Elementary parity
+-- factor, so valuations have opposite parity).  Work item ALLN / SCOPE_N15_L1 leaf S2.  Elementary parity
 -- device (novelty clear, not claimed as a result).  Conclusion False.  N = 15 via ℓ = 5.  UNAUDITED.
 import Erdos634.Draft.RMinus4Full
 import Erdos634.Draft.ScaleBaseBetaQNR

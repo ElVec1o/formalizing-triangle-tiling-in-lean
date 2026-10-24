@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalJunctionAdj2
 /-!
 # Band junction rule I (and its mirror Im), for a real `CongruentDissection`
 
-Erdős #634, base-`β` band.  `PROOF_C1.md` Theorem 2, from real geometry.  Credit: AI assistant (band lemma
+Erdős #634, base-`β` band.  `PROOF_C1.md` Theorem 2, from real geometry.  Credit: the AI assistant (band lemma
 / item-3 proposal, C1/C2/C3 observations), Beeson–Roșu, Beeson, Laczkovich, Paliy.
 
 `band_rule_I`: no `CongruentDissection` has the configuration `X, cBA, bGA` at consecutive positions

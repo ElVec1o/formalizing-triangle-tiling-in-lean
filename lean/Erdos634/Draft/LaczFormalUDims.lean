@@ -5,7 +5,7 @@ import Erdos634.Draft.LaczFormalChainDims
 /-!
 # Theorem U for a real dissection of `T_M(e,f)`: no tiling for `2Me ≤ f+1`
 
-Erdős #634, base-`β` band.  Credit: AI assistant (item 3, band program; Band Lemma, Prop. B1, rule C0, Theorem U),
+Erdős #634, base-`β` band.  Credit: the AI assistant (item 3, band program; Band Lemma, Prop. B1, rule C0, Theorem U),
 Beeson–Roșu (Lemmas 28–37, tile and `T_M`), Beeson, Laczkovich, Paliy, Zhang.  UNAUDITED.
 Axiom-clean; no `sorry`.  Not imported by `AllLacz` (its closure contains `SideRunGMain`, `AllThreshold`).
 -/

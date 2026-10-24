@@ -3,7 +3,7 @@ Draft/SideRunGMStepB.lean -- written 14 October 2026.  UNAUDITED.  In `AllThresh
 `thm:cornerrun` (M1 `Draft/SideRunGMirror.lean`, M2 `Draft/SideRunGMStep.lean`; step (c), `MG_all` and the corollary are in `Draft/SideRunGMStepC.lean`).
 
 **The induction for `M(s', j0)`: STEP (b), the row `Λ = [p(0, j0+1), p(n−1, j0+1)]` above the tiles `D(i, j0)`.**  Paper: Theorem `thm:cornerrun`, "Proof of `M(s', j0)`,
-size `n ≥ 2`", step (b); (private working notes, not included) Section 4.
+size `n ≥ 2`", step (b); internal working notes, Section 4.
 
 CONTENTS.
 0. `StepCtx`: the standing hypotheses of the induction step for the pair `(s, j0)` of size `n = s − j0 ≥ 2` (the setup, interior chords at the origin, the mirror tile (M1), (K2),

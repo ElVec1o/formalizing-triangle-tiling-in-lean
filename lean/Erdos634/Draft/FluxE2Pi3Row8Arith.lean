@@ -1,5 +1,5 @@
 -- Draft/FluxE2Pi3Row8Arith.lean — Algebraic identities for the Row 8 rationality argument
--- ((private working notes, not included) §3).
+-- (internal working notes §3).
 -- Pure arithmetic: c² = a²+ab+b² and ring/linear_combination only.  Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
 --
 -- These identities connect the cor:int divisors (c+a−b) and (c+b−a) to the flux closed forms

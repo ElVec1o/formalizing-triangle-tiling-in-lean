@@ -1,7 +1,7 @@
 /-
 # Lemma S, Lemma G2 (avoiding two values at 2 and 3)
 
-Source: (private working notes, not included) P2 and `round2/PROOF_round2.md` §4.1:
+Source: internal working notes P2 and `round2/PROOF_round2.md` §4.1:
 
   **Lemma G2** (p ≥ 7 prime; r ≥ 1; a, b ∈ ℂ^×). Some odd primitive ψ mod p^r has ψ(2) ≠ a and
   ψ(3) ≠ b.

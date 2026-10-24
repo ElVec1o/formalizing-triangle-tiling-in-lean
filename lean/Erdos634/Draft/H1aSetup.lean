@@ -1,5 +1,5 @@
 /-
-Draft/H1aSetup.lean — atom H1.a of (private working notes, not included) §1/§6 (right-tile branch, setup).
+Draft/H1aSetup.lean — atom H1.a of internal working notes §1/§6 (right-tile branch, setup).
 Contents:
   * `RightNormal D α` : the paper's WLOG normal form: model angle `α` at vertex 0 (`a = oppLen 0 = c sin α`),
     `π/2` at vertex 2 (hypotenuse `c = oppLen 2`), `π/2 - α` at vertex 1 (`b = oppLen 1 = c cos α`); target base angles

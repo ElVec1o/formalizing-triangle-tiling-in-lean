@@ -6,7 +6,7 @@ Draft/SideRunGSources.lean -- written 14 October 2026.  UNAUDITED.  In `AllThres
 
 The general-member counterpart of `Draft/SideRunSources.lean`: where the hypotheses (K1) and (K3) of the run lemma come from,
 for every coprime `1 ≤ e < f` with the tile `(e f, f² − e², f²)`.  Paper: Theorem `thm:siderunall`, "Run lemma `L_k`" and its
-conditions (i), (ii), (i'), (ii'), fact (F); (private working notes, not included)  Every statement is under `SetupG` (a hypothesis;
+conditions (i), (ii), (i'), (ii'), fact (F); internal working notes.  Every statement is under `SetupG` (a hypothesis;
 `setup_of_sides` for general `e` is the next piece) and, where it is about a run, `CtxG`.
 
 CONTENTS.

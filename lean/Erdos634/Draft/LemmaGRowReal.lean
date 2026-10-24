@@ -1,4 +1,4 @@
--- Draft/LemmaGRowReal.lean — R8 (Lemma G at level `k`, (private working notes, not included) §5.8,
+-- Draft/LemmaGRowReal.lean — R8 (Lemma G at level `k`, internal working notes §5.8,
 -- review_S2B, review2_R8S4) ON THE ROW SIDE, for real `m = 1` dissections in the apex frame: row `k`
 -- of the `Λ₃` triangle, with rigid end `kP′`, has far side `a^k`; the tile across each of its `a`-edges
 -- is the half-turn (`Z₀`-translate) or the mirror; and any mirror forces the mirror `G_k` at `kP′`
@@ -208,7 +208,7 @@ def MirUp (F : HFrame D e f α β γ) (i t : ℕ) : Prop :=
     Present D {Lam F ((i : ℝ) + 1) t, Lam F i ((t : ℝ) + 1), M}
 
 include F in
-/-- Two distinct `γ`'s at an interior point leave no room for a straight tile. -/
+/-- Two distinct `γ`'s at an interior point leave no space for a straight tile. -/
 theorem count_gg {x : Plane} (hx : x ∈ interior D.target.carrier) {i1 i2 : Fin N} (h12 : i1 ≠ i2)
     (g1 : (D.tile i1).localAngle x = γ) (g2 : (D.tile i2).localAngle x = γ) :
     ∀ z, (D.tile z).localAngle x ≠ Real.pi ∧ (D.tile z).localAngle x ≠ 2 * Real.pi := by

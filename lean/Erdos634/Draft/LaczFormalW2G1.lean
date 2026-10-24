@@ -4,7 +4,7 @@ import Erdos634.Draft.LaczFormalJunctionChord
 /-!
 # Rule W2, interface lemma I4: the wedge at `G₁`
 
-Erdős #634, band program, rule W2 (`PROOF_W2.md`).  Credit: AI assistant (item 3, band program), Laczkovich (DCG 48
+Erdős #634, band program, rule W2 (`PROOF_W2.md`).  Credit: the AI assistant (item 3, band program), Laczkovich (DCG 48
 (2012), Sect. 4: the fan of angular domains at a vertex), Beeson–Roșu, Beeson, Paliy.  UNAUDITED.
 
 `w2_wedge_G1`: `G₁` is a point of the open left leg `(A_p, A_r)` of the target, `T₀ = (A_p, P₁, G₁)` presents `γ`

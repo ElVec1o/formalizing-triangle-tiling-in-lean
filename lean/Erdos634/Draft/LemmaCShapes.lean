@@ -1,5 +1,5 @@
 -- Draft/LemmaCShapes.lean — Corollary C′ (target shapes), geometry-free arithmetic.
--- GENERATED case analysis (script /tmp/gen/gen.py, checked by Lean; not trusted): given the corner
+-- GENERATED case analysis (script a generation script, checked by Lean; not trusted): given the corner
 -- splits of a label-count vector, the multiset of corner angles is one of the listed shapes.
 -- Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
 import Mathlib

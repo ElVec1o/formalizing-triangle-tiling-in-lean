@@ -1,5 +1,5 @@
 -- Draft/LaczFormalIVcRatHint1.lean -- WITNESS FOR THE `hint` BRANCH of `ivc_rat_final` (Laczkovich DCG 48 (2012), Sect. 8.3, Concl9 / Thm 2.1 (ix)).
---   Audit gap G1 (AUDIT_UNAUDITED_2026-10-22b/item1): "the hint branch has no witness at M >= 5".  Resolution: the hint branch is NONEMPTY, and `rhexT`
+--   Audit gap G1 (internal working notes/item1): "the hint branch has no witness at M >= 5".  Resolution: the hint branch is NONEMPTY, and `rhexT`
 --   (Wit3) is already in it.  In `rhexT` the tile is (1, 2, sqrt 3) with c = slen 2 = sqrt 3, while all six hexagon sides have length 2 (hypotenuse), NOT c.
 --   So the all-c branch of `hint_or_allc` is impossible (a side of length 2 cannot be a sum of k edges of length sqrt 3), hence `hint_or_allc` returns `hint`
 --   (every c-length tile step has an interior open-segment point), and `ivc_rat_final` runs through the branch `hint` -> BrHyp -> no pi/3 corner -> M = 6.

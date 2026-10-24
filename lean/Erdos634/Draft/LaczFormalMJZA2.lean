@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalMJZA
 /-!
 # Claims Z and A of the induction `M(j)`: definitions and wrappers
 
-Erdős #634, base-`β` band, rule `M(j)`.  Credit: AI assistant (item 3, band program, Claims Z and A), Beeson–Roșu,
+Erdős #634, base-`β` band, rule `M(j)`.  Credit: the AI assistant (item 3, band program, Claims Z and A), Beeson–Roșu,
 Beeson, Laczkovich, Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.
 -/
 

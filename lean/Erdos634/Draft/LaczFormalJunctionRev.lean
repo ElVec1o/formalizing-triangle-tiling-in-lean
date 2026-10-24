@@ -4,7 +4,7 @@ import Erdos634.AngleSumDissection
 /-!
 # Reversing the vertex labelling of one tile of a `CongruentDissection`
 
-Erdős #634, base-`β` band.  Credit: AI assistant (band lemma / item-3 proposal), Beeson–Roșu, Beeson,
+Erdős #634, base-`β` band.  Credit: the AI assistant (band lemma / item-3 proposal), Beeson–Roșu, Beeson,
 Laczkovich, Paliy.
 
 The tiles of a `CongruentDissection` come with an arbitrary vertex labelling (`Tri.Congruent` allows

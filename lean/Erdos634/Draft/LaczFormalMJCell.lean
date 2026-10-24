@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalMJLat
 /-!
 # Standard cells of the lattice frame and their angles (rule `M(j)`, general `j`)
 
-Erdős #634, base-`β` band.  Credit: AI assistant (item 3, band program, rule `M(j)`), Beeson–Roșu, Beeson,
+Erdős #634, base-`β` band.  Credit: the AI assistant (item 3, band program, rule `M(j)`), Beeson–Roșu, Beeson,
 Laczkovich, Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 * `dist_pt_*`: the lattice distances `c` (along `e0`), `a` (along `v`), `b` (along `v − e0`).

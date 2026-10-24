@@ -1,5 +1,5 @@
--- Draft/NearBase.lean — R5 ((private working notes, not included) R5; (private working notes, not included) §2–4 and
--- (private working notes, not included)): the arithmetic / trigonometric core of the near-base vertex
+-- Draft/NearBase.lean — R5 (internal working notes R5; internal working notes §2–4 and
+-- internal working notes): the arithmetic / trigonometric core of the near-base vertex
 -- lemma NB, its (4,7) instance, the tile (2,3,4) threshold, and the named infinite family
 -- `(f+1) ∣ e²` (with the reviewer's repaired thin / thick inequalities).  Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).
 -- Everything here is proved (no `sorry`).  NB's geometric statement is in Draft/NearBaseVertex.lean.
@@ -13,7 +13,7 @@
 -- so `h₁² = ℓ²(2f−e)/(4f)` and `h₂² = H²ℓ²/((ℓ+L)² + H²)` are rational in `e, f` (with
 -- `H² = e²b²(4f²−e²)/(4f⁴)`).
 --
--- NOVELTY ((private working notes, not included) 2026-09-23, "cos (γ / 2)", "least altitude", "h₀", "2 * (f + 1) ≤";
+-- NOVELTY (code/novelty_check.sh 2026-09-23, "cos (γ / 2)", "least altitude", "h₀", "2 * (f + 1) ≤";
 -- grep "below the base"): no statement of NB or of the family in the corpus.  Technique-level
 -- neighbours only: ThickEFminus1Probe.alpha_corner_below / beta_corner_below (a flank reaching below
 -- the base), ThickBlockingLemmas "below the base" escape lemmas, CertNode §7 `hblocked` below the base.

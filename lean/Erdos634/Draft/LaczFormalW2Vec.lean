@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalW2P2
 /-!
 # Rule W2: the two common vectors of the first two `cBA` tokens
 
-Erdős #634, band program, rule W2.  Credit: AI assistant (item 3, band program), Beeson–Roșu, Beeson, Laczkovich,
+Erdős #634, band program, rule W2.  Credit: the AI assistant (item 3, band program), Beeson–Roșu, Beeson, Laczkovich,
 Paliy.  UNAUDITED.
 
 `w2_vectors`: two `cBA` tokens `X→Y` with apex `Z`, `P₁→P₂` with apex `G₂`, in an oriented target, have

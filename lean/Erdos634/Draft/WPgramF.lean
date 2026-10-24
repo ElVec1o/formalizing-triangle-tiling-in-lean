@@ -1,4 +1,4 @@
--- Draft/WPgramF.lean — L4 of (private working notes, not included) §3: the unit W-parallelogram for general f.
+-- Draft/WPgramF.lean — L4 of internal working notes §3: the unit W-parallelogram for general f.
 -- f : ℕ, f ≥ 2, F = (f:ℝ), a = F²-1, b = F.  Bricks: A-brick (a wide, f tall), B-brick (f wide, a tall).
 -- DIMENSIONS (checked by hand; the scope-plan wording "f slabs of height a / one slab of height b"
 -- has the heights swapped): the parallelogram is Phi_F[0, F·(F²-1)] × [0, 2F²-1] (f=2: 6×7 ✓.).

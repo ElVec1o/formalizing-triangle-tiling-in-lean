@@ -50,7 +50,7 @@ and implies "the first tile is chart-unreflected" also implies, through the mirr
 is chart-reflected" — so it holds **only on mixed runs**.  Establishing such a criterion for a given
 run would prove that run *is* the bad configuration, not that it is not.  In particular it is false
 on every rigid run (`mirror_invariant_fails_on_constant`) and vacuous on a one-tile run
-(`mirror_invariant_empty_at_zero`).  This is the circularity audit (private working notes, not included) requires, run against a
+(`mirror_invariant_empty_at_zero`).  This is the circularity audit the project notes requires, run against a
 whole class of proposed arguments at once rather than one at a time.
 
 So the honest statement of what remains is unchanged in content but sharpened in form: the

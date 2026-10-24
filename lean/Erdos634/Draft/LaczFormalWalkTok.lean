@@ -4,7 +4,7 @@ import Erdos634.Draft.LaczFormalChain
 /-!
 # Tokens of the steps of a walk
 
-Erdős #634, base-`β` band.  Credit: AI assistant (item 3, band program), Beeson–Roșu, Beeson, Laczkovich, Paliy.
+Erdős #634, base-`β` band.  Credit: the AI assistant (item 3, band program), Beeson–Roșu, Beeson, Laczkovich, Paliy.
 UNAUDITED.  Axiom-clean; no `sorry`.
 
 Every step `(i, U, U')` of the walk along the base is a tile `i` with an edge `UU'`.  `elemTok` reads its token

@@ -4,7 +4,7 @@ import Erdos634.Draft.LaczFormalWallCtl
 /-!
 # An INTERIOR wall of a real dissection satisfies the wall hypotheses (control for `WFrame`)
 
-Erdős #634, base-`β` row, Column Lemma.  This file proves NOTHING new about #634.  Credit: AI assistant (Column Lemma proposal),
+Erdős #634, base-`β` row, Column Lemma.  This file proves NOTHING new about #634.  Credit: the AI assistant (Column Lemma proposal),
 Beeson–Roșu, Beeson, Laczkovich, Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 `WallHyps D O e0 v λ μ` is the part of the data of `WFrame` that is not the band setting `S`: the arena, the wall

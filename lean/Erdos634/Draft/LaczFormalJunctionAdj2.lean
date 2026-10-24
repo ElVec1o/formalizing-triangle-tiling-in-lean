@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalJunctionAdj
 /-!
 # Band junction rules: the adjacent `α`-tile (derivation of `hU`)
 
-Erdős #634, base-`β` band.  Credit: AI assistant (band lemma / item-3 proposal), Beeson–Roșu, Beeson,
+Erdős #634, base-`β` band.  Credit: the AI assistant (band lemma / item-3 proposal), Beeson–Roșu, Beeson,
 Laczkovich, Paliy.
 
 `exists_alpha_edge`: in the interior-pair configuration `X, cBA` at an interior base point `Q`

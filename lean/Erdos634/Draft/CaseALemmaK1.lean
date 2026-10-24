@@ -1,5 +1,5 @@
 -- Draft/CaseALemmaK1.lean — CASE A, node A3 (Lemma K), the K1 half, on a REAL `CongruentDissection`.
--- Source: (private working notes, not included) §3.3 (K1 = "s_T(k) = s_ABC(k)"), with K1
+-- Source: internal working notes §3.3 (K1 = "s_T(k) = s_ABC(k)"), with K1
 -- exactly the predicate `LemmaKStar.K1` of Draft/CaseALemmaKStar.lean (VERIFIED Lemma K*).
 --
 -- ROUTE (no conjugate dissection, no winding numbers — blocker B-K is NOT needed for K1):

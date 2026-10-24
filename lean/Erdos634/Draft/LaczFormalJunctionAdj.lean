@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalJunctionInt
 /-!
 # Band junction rules: the tile adjacent to `cBA`'s `a`-edge (the input `hU` of Theorem 2)
 
-Erdős #634, base-`β` band.  Credit: AI assistant (band lemma / item-3 proposal), Beeson–Roșu, Beeson,
+Erdős #634, base-`β` band.  Credit: the AI assistant (band lemma / item-3 proposal), Beeson–Roșu, Beeson,
 Laczkovich, Paliy.
 
 For the tile `T₁ = cBA` at an interior base point `Q`, with `a`-edge `[Q,G]`, the far side of the

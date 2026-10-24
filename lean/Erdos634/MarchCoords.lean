@@ -421,7 +421,7 @@ Applied to a `b`-block (`L = b = f²−e²`, flanking sides `a = ef` and `c = f�
 sides), the two possible orientations give offsets `d = −e²/2` and `d = b + e²/2 = f² − e²/2`, and
 BOTH give the same apex height² `= e²(4f²−e²)/4` — the spike height of `SYNTHESIS_2026-09-13.md`
 §8, `e√D/2` with `D = 4f²−e²` (checked numerically at `N=83`, `(e,f)=(5,6)`: `d₁ = −12.5`,
-`h² = 743.75 = 25·119/4`, `D=119=4·36−25` ✓, matching room `e2b8`'s Ramanujan seat exactly). -/
+`h² = 743.75 = 25·119/4`, `D=119=4·36−25` ✓, matching work item `e2b8`'s Ramanujan seat exactly). -/
 
 /-- The `b`-block's apex offset from its own left end, orientation 1 (`a` on the left, `c` on the
 right): `d = (a² − c² + b²)/(2b) = −e²/2`. This is an **overhang**: the apex sits strictly to the
@@ -467,7 +467,7 @@ theorem b_apex_height_common (e f : ℝ) :
   have h2 := b2_left e f
   linarith
 
-/-- **Reproduces the `N=83`, `(e,f)=(5,6)` numbers exactly**, as an executable check against room
+/-- **Reproduces the `N=83`, `(e,f)=(5,6)` numbers exactly**, as an executable check against work item
 `e2b8`'s independently-derived numbers (`report_ramanujan.md`): `dB1 = -12.5`,
 `hB2 = 743.75 = 25·119/4`, and the implied discriminant `D = 4f²-e² = 119`. -/
 theorem model_matches_e2b8_N83 :

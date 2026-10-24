@@ -1,5 +1,5 @@
 -- Draft/CaseALemmaH.lean — CASE A, node A9: row 1's **Lemma H** (the half tile),
--- (private working notes, not included) §1–§2.  PARTIAL.
+-- internal working notes §1–§2.  PARTIAL.
 --
 -- Lemma H: isosceles target, base angle θ ∈ ℚπ, tiled by N congruent right tiles with an acute
 -- angle θ  ⇒  N is not an odd prime ≥ 5.

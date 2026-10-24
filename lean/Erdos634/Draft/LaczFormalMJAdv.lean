@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalMJStage2
 /-!
 # The row step `adv` (rule `M(j)`)
 
-Erdős #634, base-`β` band, rule `M(j)`.  Credit: AI assistant (item 3, band program, rule `M(j)`), Beeson–Roșu, Beeson,
+Erdős #634, base-`β` band, rule `M(j)`.  Credit: the AI assistant (item 3, band program, rule `M(j)`), Beeson–Roșu, Beeson,
 Laczkovich, Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 `adv`: rows `lv, …, lv+s-1` of the triangle are standard, no upper edge of `Λ_{lv+s}` passes through

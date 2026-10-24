@@ -8,7 +8,7 @@
 --   `CongruentDissection 4` (edge-to-edge; the only `2π/3` dissection with a Lean witness in the
 --   corpus).  All hypotheses of `Paper.cor_int` hold.  The corpus has NO non-edge-to-edge `2π/3`
 --   tiling in Lean (the certified 28/44/77/99 tilings are `3α+2β = π` tiles).
--- `cos_cornerAngle'`/`cornerAngle_mem'` duplicate this room's `FluxGridWitness.cos_cornerAngle`
+-- `cos_cornerAngle'`/`cornerAngle_mem'` duplicate this work item's `FluxGridWitness.cos_cornerAngle`
 -- /`cornerAngle_mem` (to avoid importing the 44-tiling here).
 import Erdos634.Draft.FluxPaper
 import Erdos634.CellCoord

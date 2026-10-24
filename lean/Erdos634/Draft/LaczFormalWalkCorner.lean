@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalWalkCount
 /-!
 # The corner tiles of the base walk
 
-Erdős #634, base-`β` band.  Credit: AI assistant (item 3, band program), Beeson–Roșu (Lemma 23: the corner tile has
+Erdős #634, base-`β` band.  Credit: the AI assistant (item 3, band program), Beeson–Roșu (Lemma 23: the corner tile has
 angle `β`), Beeson, Laczkovich, Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 * `dir_eq_of_angle`: two vectors on the same side of `u` forming the same angle with `u` are positive multiples

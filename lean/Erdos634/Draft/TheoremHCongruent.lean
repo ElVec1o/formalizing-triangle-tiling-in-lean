@@ -17,7 +17,7 @@
 -- below reuses it via `tileTri`'s own `sideOpp` facts, proved inline (`tileTri_sides`).
 --
 -- Build (scratch oleans; never .lake), from `lean/`:
---   bash /(private working notes, not included) \
+--   bash internal working notes \
 --     Erdos634/Draft/TheoremHCongruent.lean Erdos634/Draft/TheoremHCongruent.olean
 -- Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).
 import Erdos634.Draft.ApexNormal

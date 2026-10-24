@@ -1,4 +1,4 @@
--- Draft/LaczFormalIIcSharp4.lean -- Laczkovich (DCG 48 (2012)), Sect. 6.2-6.3, repair of the hStrn gap (AI assistant plan IIC_STRN.md, S4): the SHARP capacity `exc_capacity_sharp`, with or without straight tiles:
+-- Draft/LaczFormalIIcSharp4.lean -- Laczkovich (DCG 48 (2012)), Sect. 6.2-6.3, repair of the hStrn gap (the AI assistant plan IIC_STRN.md, S4): the SHARP capacity `exc_capacity_sharp`, with or without straight tiles:
 --     (#edges of Gamma_except arriving at an exceptional point E) + cnt alpha <= cnt gamma.
 -- Route: `Strn E = empty`: `exc_capacity`.  Else `cnt alpha = 0` and `|Strn E| <= 1`; arrivals split into `LineD` (at most one, S3) and the others (`ArrData`: injection `aR` into the `gamma` sectors `Gamma`, as in L9);
 -- if the others filled `Gamma`, `Gamma` would be closed under predecessor (`fan_closed`), hence contain the straight sector of the tile in `Strn E`, which is not a `gamma` sector.  So the others number `<= |Gamma| - 1`, total `<= |Gamma| <= cnt gamma`.

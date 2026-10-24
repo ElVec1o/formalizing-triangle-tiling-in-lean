@@ -4,7 +4,7 @@ Labels: every theorem here is NOTE/UNAUDITED by anyone outside the project (see 
 
 
 # Laczkovich papers -- Lean coverage table v3 (2026-10-22, session: DM 140 Thm 2.3 and Thm 2.6 added; v2 is LACZ_COVERAGE_v2.md, v1 LACZ_COVERAGE.md). NOTE/UNAUDITED. Formalization debt, not progress on any open problem.
-Credit: Laczkovich, Beeson, Beeson-Zhang, Snover-Waiveris-Williams, Zhang. Sources: (project working notes, not included) (DCG 48 (2012), DM 140 (1995) `NEW_2026-10-21/..._clean.txt`, DCG 19 (1998), SWW 1991, plus Laczkovich arXiv 2002.12013 (2020) which is also in the room).
+Credit: Laczkovich, Beeson, Beeson-Zhang, Snover-Waiveris-Williams, Zhang. Sources: (project working notes, not included) (DCG 48 (2012), DM 140 (1995) `NEW_2026-10-21/..._clean.txt`, DCG 19 (1998), SWW 1991, plus Laczkovich arXiv 2002.12013 (2020) which we also had).
 Titles (checked from the txt headers): DCG 48 (2012) 330-372 "Tilings of Convex Polygons with Congruent Triangles"; DM 140 (1995) 79-94 "Tilings of triangles"; DCG 19 (1998) 411-425 "Tilings of Polygons with Similar Triangles, II"; SWW, Discrete Math 91 (1991) 193-200 "Rep-tiling for triangles".
 All Lean names live in `lean/Erdos634/Draft/` under `Erdos634.Draft.*` (aggregates `AllLacz*.lean`). Axioms of every cited theorem: propext, Classical.choice, Quot.sound only (axiom gate logs `Ax*(project working notes, not included), (project working notes, not included)); no sorry, no native_decide.
 Match: F faithful (same statement), S stronger, W weaker, D differs (stated), MISSING = no Lean statement. Audit: "internal" = PAPER_MAP VERIFIED after a statement-match audit inside the project; "NOTE" = NOTE/UNAUDITED. Nothing here was audited outside the project.
@@ -23,11 +23,11 @@ Hypotheses are witnessed unless a row says otherwise ("no witness" is stated, ne
 | A-Thm3.3 | regular triangle tiled by congruent (a,b,c) iff a permutation satisfies (i) (pi/6,pi/6,2pi/3), (ii) (pi/6,pi/2,pi/3), (iii) gamma in {pi/3,2pi/3} and sines pairwise commensurable | "only if": `thm33_only_if` (Thm33Iii3; uses `equilateral_classification`, `sincomm_irr_family`, `classify_total`, `no_tiling_12/30a/30b`); "if": `thm33_if`, `thm33_iff` (Thm33if5; clause_i, clause_ii, `thm33_if_iii`) | F (both directions, any N, reflections, not edge-to-edge) | clauses (i),(ii) explicit in Thm33if4; N-formula witnesses `equilateral_tile_i/ii/iii_witness`; irrational family `equilateral_tile_irr_witness_60/_120` (N=1440, 1215) | NOTE |
 | A-Thm3.4(i) | N not in {3,4,6} => c(R_N) < infinity | none (needs Thm 3.1 + spectrum cardinality) | MISSING | -- | -- |
 | A-Thm3.4(ii) | N not in {3,4,6}, regular tiling of R_N => alpha=beta=pi/2-pi/N, gamma=2pi/N | `thm34ii_2012` (LaczFormal9g; from `theorem21_unconditional` + Mathlib `niven` + sine rule; `cos_two_pi_div`, `cos_gamma_rat`, `sin_eq_angle`) | F (R_N = `PolyTiling` with all sides equal and all angles equal; conclusion as `exists sigma, angleAt model (sigma j)`) | `thm34ii_witness`: the real regular octagon `IsoWit.octTiling` (M=8) | NOTE |
-| A-Thm3.4(iii) | N>420 and R_N tiled by congruent triangles => angles in list (6) | none (needs [4] forthcoming paper, not in room) | MISSING (cited result [4] not in room) | -- | -- |
+| A-Thm3.4(iii) | N>420 and R_N tiled by congruent triangles => angles in list (6) | none (needs [4] forthcoming paper, not available to us) | MISSING (cited result [4] not available to us) | -- | -- |
 | A-Lem3.5 | N not in {3,4,6}: R_N has no tiling by (pi/N,pi/N,pi-2pi/N) | none | MISSING | -- | -- |
-| A-Thm3.6 | congruent triangles tile a rectangle => right triangle, side ratio = rational multiple of leg ratio | 'if' half: Draft/LaczFormalCombi1 `thm36_if` (real tilings, witnesses). 'only if' needs [1, Thm 23] (Combinatorica 1990, not in room) | PARTIAL (2026-10-22 Combi1) | -- | -- |
+| A-Thm3.6 | congruent triangles tile a rectangle => right triangle, side ratio = rational multiple of leg ratio | 'if' half: Draft/LaczFormalCombi1 `thm36_if` (real tilings, witnesses). 'only if' needs [1, Thm 23] (Combinatorica 1990, not available to us) | PARTIAL (2026-10-22 Combi1) | -- | -- |
 | A-Cor3.7 | square tiled iff gamma=pi/2 and sin alpha/sin beta rational | 'if': Combi1 `cor37_if`; arithmetic of 'only if': Combi2 `cor37_only_if_arith`; geometric 'only if' needs Thm 3.6 (G2) | PARTIAL | -- | -- |
-| A-Lem3.8 | rectangle tiled by congruent right triangles => leg ratio rational multiple of side ratio | arithmetic cores cases 2/3, 3/4: Combi2 `lem38_case23`, `lem38_case34`; cases 3/5, 4/5, 4/7 (Niven degrees) and the tiling wiring NOT done; needs Laczkovich Combinatorica 10 (1990) Thm 2 (coordinates in the cot field) -- source not in room; project has `KConj`/`H1gPos.L1` conjugate-dissection machinery for similar purposes | PARTIAL (arithmetic only) | -- | -- |
+| A-Lem3.8 | rectangle tiled by congruent right triangles => leg ratio rational multiple of side ratio | arithmetic cores cases 2/3, 3/4: Combi2 `lem38_case23`, `lem38_case34`; cases 3/5, 4/5, 4/7 (Niven degrees) and the tiling wiring NOT done; needs Laczkovich Combinatorica 10 (1990) Thm 2 (coordinates in the cot field) -- source not available to us; project has `KConj`/`H1gPos.L1` conjugate-dissection machinery for similar purposes | PARTIAL (arithmetic only) | -- | -- |
 | A-Lem3.9 | triples (12) (pi/8,5pi/8,pi/4 etc.) cannot tile a rectangle | closing area step only: Combi2 `lem39_area_sqrt2/sqrt3`; coordinates in Q(sqrt2)/Q(sqrt3) + conjugate rectangle tiling need [1, Thm 2] (G1) | PARTIAL (arithmetic only) | -- | -- |
 | A-Lem4.1 | parallelogram (gamma, pi-gamma) tiled by (a,b,c)-triangles, one side an integer multiple of a => side ratio rational multiple of sin a/sin b ((i) of Thm 2.1) | `lemma41` (region dissections of `pgramSet`), `lemma41'`, `lemma41_poly` (PolyTiling, M=4) | F | `lemma41_witness`, `lemma41_poly_witness` (unit square) | NOTE |
 | A-Lem4.2 | a not a nonneg rational combination of b,c; normal vertex V endpoint of a Gamma_a edge => an edge starts at V | graph layer for real tilings: `Graph.Four` / `RG.Four` ("Lemma 4.2 for real tilings"), `RegFan` local content; consumed by `ga_head_out` | D: no single theorem named `lemma42`; proved as the head/fan analysis for real tilings | no stand-alone witness (exercised inside the Case IVc/V witnesses) | NOTE |
@@ -100,14 +100,14 @@ Hypotheses are witnessed unless a row says otherwise ("no witness" is stated, ne
 | D-Cor3 | 3k^2-tiled => 30-60-90 | in `reptile_SWW` third alternative | F | `sww_three_N12` | NOTE |
 | D-Cor4 | for any n a triangle tiled with n pieces similar to it (not nec. congruent) | none | MISSING | -- | -- |
 
-## E. Cited, not in the room as numbered statements here
+## E. Cited, not available to us as numbered statements here
 | ID | Statement | Lean |
 |---|---|---|
-| E-Lacz1990 Thm 2 | vertices of a tiling by similar triangles have coordinates in the field generated by the cotangents | not stated; conjugate-dissection machinery `KConj.lemmaK`, `H1gPos.conj_congruentDissection_subfield` (Laczkovich's method) is in Lean for other uses. Source (Combinatorica 10 (1990)) not in the room |
+| E-Lacz1990 Thm 2 | vertices of a tiling by similar triangles have coordinates in the field generated by the cotangents | not stated; conjugate-dissection machinery `KConj.lemmaK`, `H1gPos.conj_congruentDissection_subfield` (Laczkovich's method) is in Lean for other uses. Source (Combinatorica 10 (1990)) not available to us |
 | E-Niven [Irr. Numbers] Cor 3.12, Thm 3.9 | rational cosines; degree of cos(pi/N) | Mathlib `Real.niven` covers 3.12; 3.9 (degree phi(2N)/2) not stated |
 | E-Beeson-Zhang, Beeson-Rosu | not Laczkovich; see `BZ_ROWS_2026-10-22.md`, `ZHANG_COVERAGE.md` | -- |
 
-## F. Laczkovich arXiv 2002.12013 (2020), "Irregular tilings of regular polygons with similar triangles" (in the room; not part of the requested three)
+## F. Laczkovich arXiv 2002.12013 (2020), "Irregular tilings of regular polygons with similar triangles" (available to us; not part of the requested three)
 | ID | Statement | Lean | Match |
 |---|---|---|---|
 | F-Thm1 | triangle tiling R_N, N>=25, N!=30,42, rational angles => (i),(ii),(iii) | none | MISSING |
@@ -139,9 +139,9 @@ Hypothesis witnesses still absent (rows marked "no stand-alone witness"): A-Lem4
 A. DCG 48 (2012)
 1. Thm 2.1 existence part (i)(ii)(iii)(v)(vi)(vii)(viii)(ix) (p.334-336). Only (iv) (= DM140 Thm 3.1) and the single regular octagon (vii, M=8: `IsoWit.octTiling`) exist. Gap: a `PolyTiling` for each family: (ii)/(iii) use DCG19 Lemma 8 ("rational symmetric trapezoids", MISSING), (vii) needs a `ConvPoly` for every regular M-gon (trig strictness of `left`) plus cover/disjoint proofs of the centre split.
 2. Thm 2.2 (countability) and Rem 2.3: no type of similarity classes of convex polygons; Rem 2.3 needs the rotated-isosceles fan to be a convex M-gon.
-3. Thm 3.1, Thm 3.4(i),(iii): `c(A)` (cardinality of the spectrum) is not defined in Lean; (iii) cites "[4]" (forthcoming, not in the room).
+3. Thm 3.1, Thm 3.4(i),(iii): `c(A)` (cardinality of the spectrum) is not defined in Lean; (iii) cites "[4]" (forthcoming, not available to us).
 4. Lemma 3.5: the proof says "By Theorem 3.9 of [5], the degree of cos alpha = cos(pi/N) is phi(2N)/2" (Niven-Zuckerman-Montgomery, not in Mathlib as such).
-5. Thm 3.6, Cor 3.7, Lemma 3.8, Lemma 3.9: need Laczkovich Combinatorica 10 (1990) Thm 2, cited as "[1, Theorem 2]: the coordinates of the vertices of the triangles belong to Q(sqrt2)" (source not in the room; the project has the conjugate-dissection machinery `KConj`, not that statement).
+5. Thm 3.6, Cor 3.7, Lemma 3.8, Lemma 3.9: need Laczkovich Combinatorica 10 (1990) Thm 2, cited as "[1, Theorem 2]: the coordinates of the vertices of the triangles belong to Q(sqrt2)" (source not available to us; the project has the conjugate-dissection machinery `KConj`, not that statement).
 B. DM 140 (1995)
 6. (CLOSED in v3) Thm 2.3 and Thm 2.6: Fig. 3 was rendered from the page and read; see rows B-Thm2.3, B-Thm2.6.
 7. Thm 4.1, Thm 4.2, Thm 5.1 (similar, not nec. congruent, pieces), Thm 5.3 (s(T) <= 4 clause) and the Introduction's s(T), c(T) cardinalities: the vertex-equation layer (`cnt`, `idx`, `KConj`) is for `CongruentRegionDissection`; the proof of Thm 4.1 counts "exactly N alphas, N betas and N gammas" over non-congruent pieces. Needs a similar-pieces dissection layer.
@@ -150,7 +150,7 @@ C. DCG 19 (1998)
 9. Lemmas 11-13: arithmetic of the minimal system. Lemma 11's proof ends "...but the value of N is reduced", i.e. it needs N minimal among ALL systems for the triple (x,y,z); `Good` (LaczFormal32b) has no such minimality predicate. Lemma 12, 13: depend on Lemma 11 and 8n+16 / 120n case analyses.
 D. SWW (1991)
 10. Cor 4 (for any n a triangle tiled by n pieces similar to it, not nec. congruent): needs non-congruent similar pieces (as item 7).
-E. 2020 arXiv paper (in the room, not requested): Thm 1-8 and Lemmas 9, 11-13, Prop 14, Lem 15 MISSING except the Condition (E) pieces listed in F of v1.
+E. 2020 arXiv paper (available to us, not requested): Thm 1-8 and Lemmas 9, 11-13, Prop 14, Lem 15 MISSING except the Condition (E) pieces listed in F of v1.
 
 ## Statement-match notes for the new theorems (honest)
 * `dm140_thm33`: the printed theorem says the equilateral triangle "can be dissected into n congruent triangles"; Lean also records that the tile is similar to the triangle of Lemma 3.2 (model sides `s(a,b,c)` in some order). `k` is produced, not chosen.
@@ -181,5 +181,5 @@ All new theorems depend only on propext, Classical.choice, Quot.sound (`#print a
 * A-Rem2.3: needs `ConvPoly` of the fan polygon `X, Y_0..Y_{N-2}` (trig strictness), the tiling by the rotated triangles T_i, irregularity of that tiling for all three alternatives (p=q, p=r, q=r) and an injective similarity invariant of the polygons.
 * A-Lem3.5: printed proof "However, by Theorem 3.9 of [5], the degree of cos alpha = cos(pi/N) is phi(2N)/2": not in Mathlib; also needs the area comparison for a tiling of R_N.
 * A-Thm3.1, A-Thm3.4(i): `c(A)` as a cardinal is not defined; the 'only if' direction of Thm 3.1 uses DCG19 Thm 4 (s_2(A) <= c n^6, row C-Thm4, MISSING) for irregular tilings; 3.4(i) is Thm 3.1 + Niven (cos(2pi/N) rational => N in {3,4,6}) and so is blocked by it.
-* A-Thm3.4(iii): "(iii) If N > 420, then c(R_N) = 2" cites "[4]" (forthcoming, not in the room).
+* A-Thm3.4(iii): "(iii) If N > 420, then c(R_N) = 2" cites "[4]" (forthcoming, not available to us).
 

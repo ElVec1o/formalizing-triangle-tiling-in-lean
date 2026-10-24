@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalALChord
 /-!
 # Third vertices of the standard cells (a-lattice)
 
-Erdős \#634, base-`β` row, thick analogue of `M(j)` (Lemma A(j)).  Credit: AI assistant (Lemma A(k) proposal), Beeson–Roșu,
+Erdős \#634, base-`β` row, thick analogue of `M(j)` (Lemma A(j)).  Credit: the AI assistant (Lemma A(k) proposal), Beeson–Roșu,
 Beeson, Laczkovich, Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.  Port of `LaczFormalMJTile.lean` to the exchanged frame
 `AF` (`e0` of length `a` along the base, `v` of length `c` along the left leg).
 -/

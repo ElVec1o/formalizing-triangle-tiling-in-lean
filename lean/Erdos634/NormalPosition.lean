@@ -272,7 +272,7 @@ replaces: taking `g = id`, `σ = id` recovers `RouteOneBoundaryA.flank_at_route1
 from it.  So the added `hg` cannot have made the theorem vacuous — it is strictly weaker than the
 `htgt` it replaced, and `exists_placement_data` says a `Tri.Congruent` target supplies it.
 
-(This is the check (private working notes, not included) requires and is all that is available here: the *whole* bundle's
+(This is the check the project notes requires and is all that is available here: the *whole* bundle's
 satisfiability is not established, because it contains `hwall`, which is open, and no base-`β`
 dissection is exhibited.  What is established is that this file adds no unsatisfiable hypothesis.)
 -/

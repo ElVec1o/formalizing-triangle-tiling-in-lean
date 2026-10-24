@@ -14,7 +14,7 @@ configuration off the traces and proves what is a theorem about it.
 ## What the traces say (instrumentation only; every orbit already EXHAUSTED in the sweeps)
 
 Analysers `scratchpad/k3/{fan,term,pocket}.py` on the `CENGINE_TRACE=2 CENGINE_GEN=1` trees of
-`uni_f12_b5c8` (rerun 2026-09-12 through `guard_run.sh`, byte-identical to room `data`'s
+`uni_f12_b5c8` (rerun 2026-09-12 through `guard_run.sh`, byte-identical to work item `data`'s
 `tree_f12_b5c8.txt`, 1693 nodes), `uni_f12_b7c4`, `uni_f14_b5c8`, and the 85-orbit ledger.  In
 the basis `α ↦ (1,0)`, `β ↦ (0,1)`, `γ ↦ (2,1)`, `π ↦ (3,2)`:
 
@@ -76,7 +76,7 @@ the basis `α ↦ (1,0)`, `β ↦ (0,1)`, `γ ↦ (2,1)`, `π ↦ (3,2)`:
    boundary point is `base_point_mem_frontier`, and the vertex-figure trichotomy is
    `TileAt.congruentDissection_boundary_figure_cases`.
 
-## Novelty ledger ((private working notes, not included), 2026-09-12)
+## Novelty ledger (`code/novelty_check.sh`, 2026-09-12)
 
 "β − α", "β-wedge", "four α", "fourth alpha": no corpus match.  Related, pre-existing and cited
 rather than re-proved: `OrderForcing` (`π − β − α` has exactly the two figures `{γ}`, `{2α, β}` —

@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalMJBridge
 /-!
 # From the base walk to token sequences, and the rule `M(j)` for the walk
 
-Erdős #634, base-`β` band, rule `M(j)`.  Credit: AI assistant (item 3, band program, rule `M(j)`), Beeson–Roșu, Beeson,
+Erdős #634, base-`β` band, rule `M(j)`.  Credit: the AI assistant (item 3, band program, rule `M(j)`), Beeson–Roșu, Beeson,
 Laczkovich, Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 * `walk_prefix`: if the token word of a walk begins with `j` copies of `cBA` followed by a token `Xt`, there are

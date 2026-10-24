@@ -7,7 +7,7 @@ import Erdos634.BaseSelection
 /-!
 # TP_erdos — a satisfiability witness for the wall hypothesis block
 
-Erdős #634, room `tileplace`, ERDŐS seat.
+Erdős #634, work item `tileplace`, ERDŐS seat.
 
 `Erdos634.LineParam.lineChain_covers_Icc`, `Geometry.Dissection.wall_partition`,
 `wall_cover` and `wall_two_sided` all carry the same hypothesis block

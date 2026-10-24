@@ -3,7 +3,7 @@
 --   `vtype_arith`     : c0 alpha + c1 beta + c2 (2 alpha) = p alpha + q pi  =>  c1 = q and c0 + 2 c2 - 3 c1 = p   (Lemma 10.1 and the list of normal vertices / stars / centres are special cases);
 --   `exists_center_a2`: Lemma 10.2 (at least one centre, counts (0,2,3)) for a target polygon whose corner angles are alpha or pi - 2 alpha with at least one of the latter;
 --                       proof: sum over the vertices of (#beta - #gamma) is 0 (every type occurs N times); it is >= 0 at every non-centre vertex and = 1 at the vertex B.
--- NOT here: the link graphs Gamma_a, Gamma_b, Gamma_c, Lemmas 10.3-10.6, Theorem 10.7 (see (private working notes, not included)).  NOTE, UNAUDITED.
+-- NOT here: the link graphs Gamma_a, Gamma_b, Gamma_c, Lemmas 10.3-10.6, Theorem 10.7 (see PROGRESS).  NOTE, UNAUDITED.
 -- Credit: Beeson (arXiv 1206.1974v7, Lemmas 10.1, 10.2), Beeson-Zhang (arXiv 2604.01314, Table 5), Laczkovich.
 import Erdos634.Draft.LaczFormalBZL7d1
 

@@ -1,7 +1,7 @@
--- Draft/FluxGRow3Step1.lean — row 3 (AUDIT_ROWS scope), Lemma A's Step 1: the geometric corner
+-- Draft/FluxGRow3Step1.lean — row 3 (internal working notes scope), Lemma A's Step 1: the geometric corner
 -- fact bridging a REAL `CongruentDissection` by the right tile `(α, π/2−α, π/2)` to the abstract
 -- `(p,q,r)` hypothesis `Draft/FluxGRow3LemmaA.lean`'s `lemmaA_case_split` assumes.  NOT imported
--- into `All.lean`.  Source: (private working notes, not included) §2 Lemma A step 1, named
+-- into `All.lean`.  Source: internal working notes §2 Lemma A step 1, named
 -- missing at P9 item 3 / P65 / P79 (the sole remaining piece after P79 closed the case split
 -- itself conditionally on this).
 --

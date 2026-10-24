@@ -1,5 +1,5 @@
 -- Draft/F1c4aSide.lean — GapF1c4a at N = 15 (the (3,5) branch c = 4a), by the "short side" argument of
--- (private working notes, not included)  UNAUDITED.
+-- internal working notes.  UNAUDITED.
 --
 -- Argument.  c = 4a and c² = a²+ab+b² give b²+ab = 15a²; the area identity 15 b = μ²(a+b) then gives
 -- μ a = b (no use of Ma).  The target side opposite the α-corner has length μa = b.  `side_walk` covers

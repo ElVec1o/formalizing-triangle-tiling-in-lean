@@ -1,8 +1,8 @@
--- Draft/FluxGRow3RPAnyLabel.lean — row 3 (AUDIT_ROWS), Proposition RP for EVERY labelling.
+-- Draft/FluxGRow3RPAnyLabel.lean — row 3 (internal working notes), Proposition RP for EVERY labelling.
 -- Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).
 --
 -- Formalization debt on an already paper-level-PROVED result; not /goal progress; no target of
--- (private working notes, not included) moves. A relabelling wrapper around `Row3.RP.row3_RP_even`
+-- internal working notes moves. A relabelling wrapper around `Row3.RP.row3_RP_even`
 -- (Draft/FluxGRow3RP.lean), which fixes: model angle α at vertex 0 and π/2 at vertex 2; target
 -- angles α at vertices 0, 1; `0 < D.target.det`. Here:
 --   * the model has angle α at SOME vertex p and π/2 at SOME other vertex q (so its angles are

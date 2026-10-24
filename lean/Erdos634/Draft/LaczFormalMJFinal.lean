@@ -4,7 +4,7 @@ import Erdos634.Draft.LaczFormalBand
 /-!
 # The band theorem, unconditional: `MRule e f` is a theorem
 
-Erdős #634, base-`β` band.  Credit: AI assistant (item 3, band program: Band Lemma, Proposition B1, the induction `M(j)`,
+Erdős #634, base-`β` band.  Credit: the AI assistant (item 3, band program: Band Lemma, Proposition B1, the induction `M(j)`,
 Claims Z and A), Beeson–Roșu (the tile, Lemmas 28–37, the vertex figures), Beeson, Laczkovich (fans and chord covers),
 Paliy, Zhang.  UNAUDITED (a fresh-context audit follows any unconditional claim).  Axiom-clean; no `sorry`.
 

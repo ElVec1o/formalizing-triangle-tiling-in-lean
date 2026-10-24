@@ -3,7 +3,7 @@
 --   `cnt1_corner_zero`  : no beta corner at a polygon vertex of angle alpha;   `cnt1_le_one_bdy` : at most one beta corner at a non-interior tiling vertex;
 --   `side_has_b_step`   : a left walk along a side P.v i -> P.v (i+1) whose two ends are polygon corners of angle alpha contains a step whose tile has no beta corner at either end (= its b edge lies on the side).
 -- PRINTED GAP (Lemma 11.13): the statement is about X = pa+qb+rc for the legs AB/BC, the printed proof ("the top and bottom tiles have their alpha angles at C and A") only covers the BASE AC.  On a leg the apex B has angle
--- alpha+beta and hosts one beta, so the pigeonhole (k tiles, k-1 interior vertices) has exactly enough room; q >= 1 on a leg is NOT proved here.  r >= 1 holds on every side (`side_has_c_step`).
+-- alpha+beta and hosts one beta, so the pigeonhole (k tiles, k-1 interior vertices) has exactly enough space; q >= 1 on a leg is NOT proved here.  r >= 1 holds on every side (`side_has_c_step`).
 -- Witness status: the hypotheses are those of `side_has_c_step` plus two alpha corners on the side; the 1125-tiling meets the former (BZL7h17 `witness_1125_thm107`); `side_has_b_step` itself is NOT instantiated on it here.  NOTE, UNAUDITED.
 -- Credit: Beeson (arXiv 1206.1974v7, Lemma 11.13), Laczkovich (DCG 48 (2012), Sect. 4), Beeson-Zhang, Herdt, Zhang.
 import Erdos634.Draft.LaczFormalBZL7h1

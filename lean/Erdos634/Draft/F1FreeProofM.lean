@@ -195,7 +195,7 @@ private lemma f1_word_from_bzero {N : ℕ} (D : CongruentDissection N) {α a b c
     · exact Nat.eq_of_mul_eq_mul_right (by omega : 0 < N - 1) (by rw [one_mul]; exact hPN)
     · rfl
 
-/-- **F1 free, `Ma = 1` form** (room ALLN GAPF1, 2026-09-30): the F1FreeStatement proof with the primality
+/-- **F1 free, `Ma = 1` form** (work item ALLN GAPF1, 2026-09-30): the F1FreeStatement proof with the primality
 input replaced by the pin hypotheses (`Ma = 1` ⇒ `c(N−1) = a(N+1) ∧ μ(c−a) = b`), for any `N > 6`. -/
 theorem f1_free_Ma1 {N : ℕ} (D : CongruentDissection N) (h6 : 6 < N) {α a b c : ℝ}
     (hirr : IrrPi α) (hm : D.model.TwoPiThreeData α a b c) (hF1shape : F1Shape D α)

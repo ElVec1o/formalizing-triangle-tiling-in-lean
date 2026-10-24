@@ -5,7 +5,7 @@ Draft/SideRunGRow.lean -- written 14 October 2026.  UNAUDITED.  In `AllThreshold
 
 The general-member counterpart of `Draft/SideRunRow.lean`: the predicates (K2) and "the claim `K` for all pairs of size `m`",
 the tile above a row, and **Lemma Row**, for every coprime `1 ≤ e < f` with the tile `(e f, f² − e², f²)`.  Paper: Theorem
-`thm:siderunall`, "Lemma Row" and items (2), (2a)-(2d); (private working notes, not included)
+`thm:siderunall`, "Lemma Row" and items (2), (2a)-(2d); internal working notes.
 
 CONTENTS.
 * `GSG_le`, `GSG_gt`, `GHG_le`, `GHG_gt` (levels of lattice points), `rep_nat_c`, `dist_rowG`, `run_partition_semigroupG` (the sum-only

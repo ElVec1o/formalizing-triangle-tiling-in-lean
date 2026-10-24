@@ -19,7 +19,7 @@ partitioned by whole tile edges**.  This file proves that tool and applies it.
 * `Dissection.wall_partition` (`WallChain.lean`): the near-side chain's *traces* on a wall
   segment partition it: `∑ μH¹(edge ∩ S) = μH¹ S`.  Traces, not whole edges.
 * `TPErdos.chord_clamp` / `chain_edge_subset_chord` / `chain_edge_lengths_sum` (`TP_erdos.lean`,
-  room `tileplace`): the "no overhang" upgrade — every chain edge is *contained in* the chord, so
+  work item `tileplace`): the "no overhang" upgrade — every chain edge is *contained in* the chord, so
   the chain's own edge lengths sum to the chord's length — **when the clamp is by two supporting
   half-planes of the target** (both chord endpoints on `∂ABC`, transversal).  This is
   `prop:cornerpara`'s argument at the target boundary.  It does **not** cover a run whose ends are

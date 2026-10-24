@@ -4,7 +4,7 @@ import Erdos634.MirrorGauge
 /-!
 # Rule W2: dropping the orientation by reflecting the whole dissection
 
-Erdős #634, band program, rule W2.  Credit: AI assistant (item 3, band program), Beeson–Roșu, Beeson, Laczkovich,
+Erdős #634, band program, rule W2.  Credit: the AI assistant (item 3, band program), Beeson–Roșu, Beeson, Laczkovich,
 Paliy.  UNAUDITED.
 
 `CongruentDissection.mirror` (reflection in the first axis, same model) carries a `BandSetup` and `BaseTok` data to the

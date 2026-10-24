@@ -1,4 +1,4 @@
--- Draft/FluxGRow3Step5.lean — row 3 (AUDIT_ROWS scope), Proposition RP Step 5: the boundary-sum
+-- Draft/FluxGRow3Step5.lean — row 3 (internal working notes scope), Proposition RP Step 5: the boundary-sum
 -- construction itself — `Tri.flux (gaussWeight α θ₀ X)` evaluated on the TARGET `targetIso`, per
 -- grid degree `X`, combining the `BC` edge class against the `CA`+`AB` edge class. NOT imported into
 -- All.lean.
@@ -8,7 +8,7 @@
 -- This file is NOT progress on the three /goal outcomes.
 --
 -- SOURCE (row3 PROOF.md, read in full before writing, together with the P97/P98/P100 dispatch
--- reports in (private working notes, not included)):
+-- reports in internal working notes):
 --   Step 5 (l.114-117): "Traverse B → C → A counterclockwise. BC sits at (0,0). CA = BC + (π − α)
 --   sits at (−1, 2). AB = CA + 2α sits at (1, 2). So Σ_X z^X Φ_X = 2λb − λc(z + z⁻¹)."
 --   Here `Φ_X(∂ABC)` is `Σ_tiles C_X(t)`'s boundary-side counterpart from Step 3

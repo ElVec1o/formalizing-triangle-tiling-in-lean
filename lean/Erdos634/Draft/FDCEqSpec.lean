@@ -8,7 +8,7 @@
 -- `s X = 3S`, `t Y = 3S`, `S^2 = N a b`, `s t = 3 N`: ALREADY in Lean, the PAPER_MAP row for
 -- `prop:eqspecint` is stale on this) plus the one new step "q is an integer".
 --
--- STATEMENT MATCH recorded in (private working notes, not included)  UNAUDITED; promotes no label.
+-- STATEMENT MATCH recorded in internal working notes.  UNAUDITED; promotes no label.
 -- Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).  No sorry, no native_decide.
 import Erdos634.EqSpecAlgebra
 import Erdos634.Draft.FluxCRow5

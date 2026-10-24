@@ -25,7 +25,7 @@ second components nonnegative. Antiparallel then forces `w` horizontal (`through
 `through_edge_lays_rightward`). So the alternative branch does not add cases: it puts a *horizontal*
 edge through `V`, running along the wall line.
 
-**2. Two through-edges leave no room.** At an interior point two straight angles already exhaust the
+**2. Two through-edges leave no space.** At an interior point two straight angles already exhaust the
 `2π`, so no third tile may even contain the point (`two_through_excludes_third`,
 `two_through_excludes_mem`, sharpening `PinPlumbing.at_most_two_through`). Since every point of an
 open edge carries `π` (`openSegment_localAngle_pi`), two tiles cannot share an edge-interior point
@@ -316,7 +316,7 @@ point.  Combined with `through_edge_lays_rightward` this is the mechanism that k
 without any appeal to case (a) — the serving tile's through-edge would have to share the wall line
 with the `α`-tile's own horizontal edge, and the tiles below the wall contain the shared points. -/
 
-/-- **Two through-edges leave no room for a third tile.**  At an interior point two distinct tiles
+/-- **Two through-edges leave no space for a third tile.**  At an interior point two distinct tiles
 with local angle `π` already sum to `2π`, so any further tile has local angle `0` there — it does
 not touch the point at all. -/
 theorem two_through_excludes_third {N : ℕ} (D : Dissection N) {p : Plane}

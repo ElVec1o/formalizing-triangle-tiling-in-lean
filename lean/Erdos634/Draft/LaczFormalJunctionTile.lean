@@ -5,7 +5,7 @@ import Erdos634.TileAt
 /-!
 # Band junction rules: tile-level facts for a real `CongruentDissection`
 
-Erdős #634, base-`β` band.  Credit: AI assistant (band lemma / item-3 proposal), Beeson–Roșu, Beeson,
+Erdős #634, base-`β` band.  Credit: the AI assistant (band lemma / item-3 proposal), Beeson–Roșu, Beeson,
 Laczkovich, Paliy.
 
 For a tile of a `CongruentDissection` whose model has pairwise distinct sides

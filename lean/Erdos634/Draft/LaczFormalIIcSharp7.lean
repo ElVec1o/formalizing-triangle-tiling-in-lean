@@ -1,4 +1,4 @@
--- Draft/LaczFormalIIcSharp7.lean -- Laczkovich (DCG 48 (2012)), Sect. 6.2-6.3, repair of the hStrn gap (AI assistant plan IIC_STRN.md, S7, the statement the Lemma 6.3 lane needs): under the hypotheses of `gexc_matching'`,
+-- Draft/LaczFormalIIcSharp7.lean -- Laczkovich (DCG 48 (2012)), Sect. 6.2-6.3, repair of the hStrn gap (the AI assistant plan IIC_STRN.md, S7, the statement the Lemma 6.3 lane needs): under the hypotheses of `gexc_matching'`,
 -- EVERY exceptional point is an interior point of the region and receives EXACTLY `cnt gamma - cnt alpha` edges of Gamma_except (`gexc_exc_interior_exact`).
 -- Proof: M1 of `gexc_matching'` (exact count, no `hStrn`) against the boundary capacity `exc_capacity_boundary` (count + cnt alpha + 1 <= cnt gamma).  This replaces the printed "the equations at E and F must be alpha+beta+(k+1)gamma = 2pi" (Lemma 6.3) by "interior + exactly k arrivals" (nothing about the type).
 -- NOTE, UNAUDITED.  The global hypothesis block is that of `gexc_matching` (Case IIc, `P = N`); satisfiability is witnessed by GenWitK (204-tile octagon, genTiling_thm21) and IsoWitM (it is the hypothesis set of a proof by contradiction in the paper).

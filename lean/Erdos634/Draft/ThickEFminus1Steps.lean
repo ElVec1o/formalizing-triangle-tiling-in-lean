@@ -1,4 +1,4 @@
--- Draft/ThickEFminus1Steps.lean — formalization of proof_R1_compressed.md (room W2), steps 2–4 and
+-- Draft/ThickEFminus1Steps.lean — formalization of proof_R1_compressed.md (work item W2), steps 2–4 and
 -- glue G3.  Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).  Tile (a,b,c) = (ef, f²−e², f²), γ = 2α+β, 3α+2β = π.
 import Erdos634.VertexFigureReal
 

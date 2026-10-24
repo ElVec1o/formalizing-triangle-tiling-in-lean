@@ -1,5 +1,5 @@
 -- Draft/FluxDRow4M1AnyLabel.lean — any-label version of `Row4.not_M1` (γ=2α, `M1Div N` in place of primality).
--- UNAUDITED.  Room ALLN campaign.
+-- UNAUDITED.  Work item ALLN campaign.
 import Erdos634.Draft.FluxDRow4M1
 import Erdos634.Draft.FluxDRow4AnyLabel
 

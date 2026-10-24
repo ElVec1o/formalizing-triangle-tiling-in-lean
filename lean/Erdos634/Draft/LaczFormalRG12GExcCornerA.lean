@@ -1,4 +1,4 @@
--- Draft/LaczFormalRG12GExcCornerA.lean -- Laczkovich (DCG 48 (2012)), Sect. 6.2, Gamma_except, lemma L4 (part 1) `gexc_start_corner_A` (FABLE_THM21_FINISH blueprint, A.2 sources, Fig. 6 (A)): at a vertex `V = v_{k+1}` of the polygon
+-- Draft/LaczFormalRG12GExcCornerA.lean -- Laczkovich (DCG 48 (2012)), Sect. 6.2, Gamma_except, lemma L4 (part 1) `gexc_start_corner_A` (internal working notes blueprint, A.2 sources, Fig. 6 (A)): at a vertex `V = v_{k+1}` of the polygon
 -- of type `alpha + beta` (counts `(1,1,0)`) whose two tiles have their `c`-side on the boundary (Fig. 6 (A)), an edge of Gamma_except STARTS at `V`.
 -- Route: the corner fan has exactly two tiles `x` (starting along the outgoing side) and `y` (ending along the incoming side), both with a corner label `alpha` or `beta` (`n = 2` by pigeonhole on the labels, `cnt = (1,1,0)`);
 -- the boundary arm of each is a side of length `c`, so (no `gamma` corner on a side of length `c`) its far end is not `gamma`, hence the OTHER arm (the common inner ray `d`) has far end `gamma` (`fin3_sum3`).

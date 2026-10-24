@@ -1,4 +1,4 @@
--- Draft/LaczFormalIIcSharp2.lean -- Laczkovich (DCG 48 (2012)), Sect. 6.2-6.3, repair of the hStrn gap (AI assistant plan IIC_STRN.md, S2): a point lies in the open side of at most one side of a triangle.
+-- Draft/LaczFormalIIcSharp2.lean -- Laczkovich (DCG 48 (2012)), Sect. 6.2-6.3, repair of the hStrn gap (the AI assistant plan IIC_STRN.md, S2): a point lies in the open side of at most one side of a triangle.
 -- `tri_inner_side_unique`: `Y` in `openSegment (T.pts a) (T.pts b)` and in `openSegment (T.pts a') (T.pts b')` (`a != b`, `a' != b'`) gives `{a,b} = {a',b'}`.  Barycentric coordinates (`coord_lineSeg`): the coordinates of `Y` that are positive are exactly `a`, `b`.
 -- NOTE, UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Sect. 6.2-6.3), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalRG12GExcCapT1

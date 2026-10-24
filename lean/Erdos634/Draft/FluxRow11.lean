@@ -1,6 +1,6 @@
 -- Draft/FluxRow11.lean — consumer corollaries for rows 11/12 (step C: the χ± identities) and the
 -- rationality layer (Beeson III Thm 1, the χ₋ half), for the `3α + 2β = π` tile family.
--- Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).  Design: (private working notes, not included) §4.2 rows 11/12, rationality.
+-- Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).  Design: internal working notes §4.2 rows 11/12, rationality.
 --
 -- Grid: `L = ℤπ + ℤθ`, `θ = α/2 + π/2` (∉ ℚπ when α ∉ ℚπ; cf. `BaseBetaE1.direction_free`).
 -- The tile angles are `α = −π + 2θ`, `β = 2π − 3θ`, `γ = 2α + β = θ`.  `χ₊ = (−1)^j`,

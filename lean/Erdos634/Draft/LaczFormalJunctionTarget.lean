@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalJunctionRules
 /-!
 # Band junction rules: the instance conditions from the isosceles band target
 
-Erdős #634, base-`β` band.  Credit: AI assistant (band lemma / item-3 proposal), Beeson–Roșu, Beeson,
+Erdős #634, base-`β` band.  Credit: the AI assistant (band lemma / item-3 proposal), Beeson–Roșu, Beeson,
 Laczkovich, Paliy.
 
 The census target of the instance `T_M(e,f)` (`gram.rs`: `total = M·e·(3f²−e²)` for the base word;

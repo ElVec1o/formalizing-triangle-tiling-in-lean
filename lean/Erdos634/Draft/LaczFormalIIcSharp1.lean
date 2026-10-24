@@ -1,4 +1,4 @@
--- Draft/LaczFormalIIcSharp1.lean -- Laczkovich (DCG 48 (2012)), Sect. 6.2-6.3, repair of the hStrn gap (AI assistant plan IIC_STRN.md, S1): `gexc_end_split_fullG` = `gexc_end_split_full` with the
+-- Draft/LaczFormalIIcSharp1.lean -- Laczkovich (DCG 48 (2012)), Sect. 6.2-6.3, repair of the hStrn gap (the AI assistant plan IIC_STRN.md, S1): `gexc_end_split_fullG` = `gexc_end_split_full` with the
 -- `gamma`-at-head clause also in the INNER-point disjunct: the element `(i, A, B)` of either division with `Y` in the open side `A B` has `gamma` at `B` (the far end along `d`).
 -- Proof: every element of the `gamma`-prefix of a run is `GammaHead` (`grun_split'`, `run_contains`); the proof of `gexc_end_split_full` is repeated with that clause kept.  The old statement is unchanged (no downstream rebuild).
 -- NOTE, UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Sect. 6.2-6.3, Lemmas 4.4-4.8), Beeson, Beeson-Zhang.

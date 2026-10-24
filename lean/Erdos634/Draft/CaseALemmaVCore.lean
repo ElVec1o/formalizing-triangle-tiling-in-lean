@@ -1,5 +1,5 @@
 -- Draft/CaseALemmaVCore.lean — CASE A, node A2 (Lemma V), the ALGEBRAIC core, no dissection.
--- Source: (private working notes, not included) §3.2 steps 4–6.
+-- Source: internal working notes §3.2 steps 4–6.
 --   * `reduced`:  in 𝓞 K, K = ℚ(ζ_m), a prime ℓ ∤ m satisfies ℓ ∣ x² → ℓ ∣ x
 --     (ℓ unramified: Mathlib's `ramificationIdx_eq_of_not_dvd` ⇒ span{ℓ} squarefree).
 --   * `one_sub_dvd`: 1 − ω ∣ m for every m-th root of unity ω ≠ 1 (so every S(jπ/n) is an

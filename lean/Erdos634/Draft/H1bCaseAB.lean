@@ -1,5 +1,5 @@
 /-
-Draft/H1bCaseAB.lean — atom H1.b of (private working notes, not included) §2 "Case AB" (`a/b ∈ ℚ`): arithmetic only.
+Draft/H1bCaseAB.lean — atom H1.b of internal working notes §2 "Case AB" (`a/b ∈ ℚ`): arithmetic only.
 Statement: right-tile side data `a, b, c > 0`, `c² = a² + b²`, `a = q·b` with `q ∈ ℚ`, a real `lam > 0` with
 `lam² = M ∈ ℕ`, `lam ∉ ℚ`, and the side word `lam·c = u_a a + u_b b + u_c c` (`u_• ∈ ℕ`) force
 `M = x² + y²` (so `N = 2M = 2(x²+y²)`).  Proof: `(lam - u_c)² (r²+s²) = (u_a r + u_b s)²` (`a/b = r/s`),

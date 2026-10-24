@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalColumnMain
 /-!
 # The wall frame with a BASE wall: the rules `T(m)`, `A(m)` at the level `0` (two-barrier corner)
 
-Erdős #634, base-`β` row, Column Lemma.  Credit: AI assistant (Column Lemma and Wall Lemma proposals), Beeson–Roșu, Beeson,
+Erdős #634, base-`β` row, Column Lemma.  Credit: the AI assistant (Column Lemma and Wall Lemma proposals), Beeson–Roșu, Beeson,
 Laczkovich.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 `WFrame.MJ_main` (`LaczFormalColumnMain`) proves the rules `T(m)`, `A(m)` at the levels `lv ≥ 1`: standard cells stand

@@ -12,7 +12,7 @@ enough to `1` (e.g. `e = 2, f = 3`: `a = 6 > b = 5`), `a` is no longer smallest.
 single variable `f` under the `(f, f²−1, f²)` convention, not of a general `(a,b,c)`, so there is no
 substitution that produces a thick-member filler from them.
 
-**What this file finds, worked by hand first ((private working notes, not included), dated section) and then
+**What this file finds, worked by hand first (internal working notes, dated section) and then
 checked here in exact rational and surd arithmetic:** the *geometry* does not qualitatively change.
 The junction-filler construction is the elementary "two points at distance `b`, `c` from the ends of
 an `a`-edge" computation (solve `x²+y² = b²`, `(x−a)²+y² = c²}`), which is just the law of cosines —

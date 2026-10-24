@@ -18,7 +18,7 @@ CONTENTS.
 * `corner_word`: **steps (1) and (2)**: the word has `n` consecutive equal `c`-tiles (alternative (i)), or it begins with a maximal run `C1^k`, `1 ≤ k ≤ n − 1`, followed by the end of the word or by `A2`, `B2` or `C2`
   (alternative (ii)); `corner_word_succ`: the form `k = m ∨ (k < m ∧ τ k ≠ B1 ∧ τ k ≠ C1)` that `corner_run_mirror` consumes.
 
-ON "B1 FIRST".  The tilings of `W_4(2,3)` have a side `AB` that starts with `B1^9` ((private working notes, not included)).  That is no counterexample: `B1` is of type `R`, and such a side carries a run of `n = 3` equal `c`-tiles (`C1^7`),
+ON "B1 FIRST".  The tilings of `W_4(2,3)` have a side `AB` that starts with `B1^9` (internal working notes).  That is no counterexample: `B1` is of type `R`, and such a side carries a run of `n = 3` equal `c`-tiles (`C1^7`),
 which is alternative (i).  The step "so the first tile is `C_1`" is made under the hypothesis that every run is shorter than `f`, and `no_R_tile` has that hypothesis.
 
 WITNESSES.  `SideRulesA` is satisfiable: `exRulesA` (the word `C1^n`, `m = n`).

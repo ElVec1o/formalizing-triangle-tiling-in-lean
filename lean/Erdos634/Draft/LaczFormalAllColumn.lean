@@ -13,7 +13,7 @@ import Erdos634.Draft.LaczFormalColumnBase
 /-!
 # Aggregate: the Column Lemma layer (C1–C4), UNAUDITED
 
-Credit: AI assistant (Column Lemma proposal), Beeson–Roșu, Beeson, Laczkovich.  New modules only; `LaczFormalMJ*` and
+Credit: the AI assistant (Column Lemma proposal), Beeson–Roșu, Beeson, Laczkovich.  New modules only; `LaczFormalMJ*` and
 `LaczFormalWall*` are untouched.  Add `import Erdos634.Draft.LaczFormalAllColumn` to `AllLaczWalk` (one line) when the
 audit has passed.
 -/

@@ -1,4 +1,4 @@
--- Draft/G3CIsoControl.lean — G3C (room FINISH, seat HILBERT). UNAUDITED. No sorry/native_decide/axioms.
+-- Draft/G3CIsoControl.lean — G3C (work item FINISH, seat HILBERT). UNAUDITED. No sorry/native_decide/axioms.
 -- REAL control for node C10 (`ThmIsoStatement`, thm:iso): the certified 2673-tiling (Zhang/Herdt family
 -- N = m^2 a(b+2a), (a,b,c)=(3,5,7), m=9) of the isosceles triangle (21,21,33)*9 by the 2pi/3 tile (3,5,7).
 import Erdos634.Draft.G3CIso2673

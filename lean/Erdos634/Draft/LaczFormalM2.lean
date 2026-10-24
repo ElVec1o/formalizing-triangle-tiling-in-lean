@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalW2Oriented
 /-!
 # Lemma `M(2)(b)`: after `cBA, cBA, cBA` the second down tile is the standard one
 
-Erdős #634, band program (`PROOF_BAND.md` §3, the case `j = 2` of part (b)).  Credit: AI assistant (item 3, band program),
+Erdős #634, band program (`PROOF_BAND.md` §3, the case `j = 2` of part (b)).  Credit: the AI assistant (item 3, band program),
 Beeson–Roșu, Beeson, Laczkovich, Paliy.  UNAUDITED.
 
 `m2b_down_tile`: let the first three base tokens be `cBA, cBA, cBA` (tiles `i1, i2, i3`, junctions `P₁, P₂`, apexes `G₁, G₂, Z₃`) in a

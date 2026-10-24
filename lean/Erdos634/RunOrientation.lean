@@ -1,7 +1,7 @@
 import Erdos634.Inflation
 
 /-!
-# Draft: A1 — a corner-anchored base a-run is all-BG (session 2026-08-29)
+# Draft: A1 — a corner-anchored base a-run is all-BG (work session 2026-08-29)
 
 `orient_monotone` (S5) says an admissible run is `GB^j BG^k`.  The corner fill pins the FIRST
 tile to `BG` (`corner_beta_unique`: the corner tile presents `β` at the target corner, hence

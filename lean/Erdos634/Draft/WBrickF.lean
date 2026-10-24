@@ -1,4 +1,4 @@
--- Draft/WBrickF.lean — L2 of (private working notes, not included) §3: general-f W-brick.  In the frame Phi_f, the
+-- Draft/WBrickF.lean — L2 of internal working notes §3: general-f W-brick.  In the frame Phi_f, the
 -- parallelogram Phi_f[0,A]x[0,B] is two triangles cut along its diagonal; the bricks (f²-1, f) and
 -- (f, f²-1) (diagonal f²) are congruent to the model tile (f, f²-1, f²) by SSS.  Mirrors WBrick.lean
 -- with |g|=1 (f=2: model (3,2,4) = (1/8)·(24,16,32)).  UNAUDITED.  Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).

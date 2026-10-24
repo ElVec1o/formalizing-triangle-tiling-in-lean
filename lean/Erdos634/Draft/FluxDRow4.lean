@@ -1,4 +1,4 @@
--- Draft/FluxDRow4.lean — ROW 4 ((private working notes, not included) §3, P2): the `γ = 2α` tile
+-- Draft/FluxDRow4.lean — ROW 4 (internal working notes §3, P2): the `γ = 2α` tile
 -- (`α ∉ ℚπ`) on the isosceles target with base angles `α`.  Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
 --
 -- * `Row4.sides` = L4's law-of-sines half: `X₁ = X₀`, `Y = 2κX`, `c = 2κa`, `b = (4κ² − 1)a`,

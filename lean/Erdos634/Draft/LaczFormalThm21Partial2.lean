@@ -3,7 +3,7 @@
 -- `Thm21Excluded2` keeps ONLY the two remaining classes:  IIc (gamma < pi/2, != pi/3; a,b commensurable, a,c not)  and  IVc5 (gamma = pi/3; a,b commensurable, a,c not; M >= 5).
 -- (The IVc rational branch of the task brief is the `M <= 4` side of IVc, closed by `caseIVc_small` in `thm21_partial`; what stays excluded is IVc5 and IIc.)
 -- `thm21_partial2`: outside these two classes one of (i)-(ix) holds.  `theorem21_of_cases2`: the conditional form with a single hypothesis on the two classes.  Old names in LaczFormalThm21Partial are kept.
--- NOTE, UNAUDITED.  `Theorem21` is NOT claimed.  The IIIa/IIIb input is the AI assistant repair (audit (private working notes, not included)), not the printed Lemma 7.1; no tiling with NotComb data and M >= 4
+-- NOTE, UNAUDITED.  `Theorem21` is NOT claimed.  The IIIa/IIIb input is the AI assistant repair (audit internal working notes), not the printed Lemma 7.1; no tiling with NotComb data and M >= 4
 -- is known to exist (consistent with `caseIIIa_repaired` concluding Concl1, a parallelogram with a gamma-angle), so those two lemmas are witnessed only through their hypotheses' satisfiability, not by an example.
 -- Credit: Laczkovich (DCG 48 (2012)), Zhang, Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalThm21Partial

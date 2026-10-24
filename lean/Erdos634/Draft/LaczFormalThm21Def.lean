@@ -92,7 +92,7 @@ def Concl4 (C : CongruentRegionDissection N) (P : ConvPoly M) : Prop :=
 some direction -- the paper's "in this order"), `a_1..a_{k-1}` geometric with ratio `q = sin α / sin β`, `a_k ≥ q^{k-1} a_1`.
 STATEMENT-MATCH NOTE (2026-10-22): the paper's labels `α, β` of the two non-`γ` angles are interchangeable, so `q` is `sin α / sin β` for EITHER order
 of the model labels 0, 1 (`q = sin0/sin1 ∨ q = sin1/sin0`).  Until 2026-10-22 this definition fixed `q = sin0/sin1`, which is strictly stronger than the paper
-whenever `sin0 > sin1` (see (private working notes, not included) Sect. 3). -/
+whenever `sin0 > sin1` (see internal working notes, Sect. 3). -/
 def Concl5 (C : CongruentRegionDissection N) (P : ConvPoly M) : Prop :=
   ∃ k : ℕ, M = 2 * k ∧ 4 ≤ k ∧ RationalPoly P ∧ (∀ i, P.angle i = angleAt C.model 0 + angleAt C.model 1) ∧
     (∀ i : Fin M, P.side i = P.side (i + Fin.ofNat M k)) ∧

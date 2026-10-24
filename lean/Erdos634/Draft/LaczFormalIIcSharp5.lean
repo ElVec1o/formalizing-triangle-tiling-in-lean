@@ -1,4 +1,4 @@
--- Draft/LaczFormalIIcSharp5.lean -- Laczkovich (DCG 48 (2012)), Sect. 6.2-6.3, repair of the hStrn gap (AI assistant plan IIC_STRN.md, S5): `gexc_matching'` = `gexc_matching` WITHOUT the hypothesis `hStrn`,
+-- Draft/LaczFormalIIcSharp5.lean -- Laczkovich (DCG 48 (2012)), Sect. 6.2-6.3, repair of the hStrn gap (the AI assistant plan IIC_STRN.md, S5): `gexc_matching'` = `gexc_matching` WITHOUT the hypothesis `hStrn`,
 -- same conclusion (M1: each exceptional point receives exactly `cnt gamma - cnt alpha` edges, M2: each type-(B) kite vertex exactly one, M3: every edge starts at a polygon corner or a type-(B) kite vertex).
 -- The body is that of `gexc_matching` with `exc_capacity` replaced by `exc_capacity_sharp` (S4).  `gexc_matching_T` (slack `2 sum |Strn|`) is SUPERSEDED by this (kept).
 -- NOTE, UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Sect. 6.2-6.3), Beeson, Beeson-Zhang.

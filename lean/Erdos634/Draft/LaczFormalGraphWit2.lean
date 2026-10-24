@@ -1,5 +1,5 @@
 -- Draft/LaczFormalGraphWit2.lean -- WITNESS/CONTROL data for the irrationality hypothesis `NotComb a b c` of the graph layer (`head_out_edge`, `ga_of_codes`, ...).
--- Positive: `NotComb (sqrt 5) 1 2` (tile (1,2,sqrt 5), a = hypotenuse), `NotComb (sqrt 2) 1 1` (right isosceles, a = hypotenuse), `NotComb (sqrt 3) 1 2` (30-60-90, a = long leg).
+-- Positive: `NotComb (sqrt 5) 1 2` (tile (1,2,sqrt 5), a = hypotenuse), `NotComb (sqrt 2) 1 1` (right isosceles, a = hypotenuse), `NotComb (sqrt 3) 1 2` (30-60-90, a = long leg; proved in Draft/LaczFormalGraphWit3.lean, `notComb_sqrt3`, not in this file).
 -- Negative control: `NotComb` FAILS for every tile with commensurable sides (e.g. the corpus integer tilings (2,3,4), (3,5,7)), so `head_out_edge` and its relatives have
 -- no instance in an integer-sided corpus tiling; a positive instance needs an irrational-sided tile with a T-vertex of the Gamma_a head type.  UNAUDITED.
 -- Credit: Laczkovich (DCG 48 (2012), Sect. 4).

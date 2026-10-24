@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalW2Fan
 /-!
 # Rule W2: sides adjacent to a tile angle; a corner angle is attained at a vertex
 
-Erdős #634, band program, rule W2.  Credit: AI assistant (item 3, band program), Beeson–Roșu (the tile `(a,b,c)`),
+Erdős #634, band program, rule W2.  Credit: the AI assistant (item 3, band program), Beeson–Roșu (the tile `(a,b,c)`),
 Beeson, Laczkovich, Paliy.  UNAUDITED.
 
 * `tile_adj_B / tile_adj_A / tile_adj_G`: at a vertex presenting `β` (resp. `α`, `γ`) the two adjacent sides are

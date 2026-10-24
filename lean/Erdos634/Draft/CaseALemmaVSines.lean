@@ -1,5 +1,5 @@
 -- Draft/CaseALemmaVSines.lean — CASE A, node A2 (Lemma V), real-number form, no dissection.
--- Source: (private working notes, not included) §3.2 steps 3–6.
+-- Source: internal working notes §3.2 steps 3–6.
 -- The identity (★) is taken in its sine form
 --     N · sin α₁ sin α₂ sin α₃ sin A = X² · sin B sin C,   X = Σ c_k sin α_k  (c_k ∈ ℕ),
 -- with every angle j·π/n, 0 < j < n.  Conclusion: v_ℓ(N) is even for every prime ℓ ∤ 2n.

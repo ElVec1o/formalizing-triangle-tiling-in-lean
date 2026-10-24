@@ -1,6 +1,6 @@
 -- Draft/FluxCore.lean — `lem:cancel`, layer 1, part 1: the flux, the edge index, the
 -- classification of tile edges, and same-direction exclusion.  Imported into All.lean (All.lean:459).
--- Design: (private working notes, not included) §3.1.
+-- Design: internal working notes §3.1.
 --
 -- Formalization debt on the prime-case VERIFIED path; not progress on the three /goal outcomes.
 --

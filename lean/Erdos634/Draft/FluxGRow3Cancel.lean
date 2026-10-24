@@ -1,6 +1,6 @@
--- Draft/FluxGRow3Cancel.lean — row 3 (AUDIT_ROWS scope), Proposition RP Step 4: the tile-value
+-- Draft/FluxGRow3Cancel.lean — row 3 (internal working notes scope), Proposition RP Step 4: the tile-value
 -- computation of `gaussWeight` on a right tile, both chiralities. Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).
--- Source: (private working notes, not included) ("row3" below), §2 Proposition RP, Step 4, read in
+-- Source: internal working notes ("row3" below), §2 Proposition RP, Step 4, read in
 -- full together with §5-6 and the E3/R2 record before writing anything here.
 --
 -- Formalization debt on an already paper-level-PROVED result (row3 PROOF.md P7: Lemma A,

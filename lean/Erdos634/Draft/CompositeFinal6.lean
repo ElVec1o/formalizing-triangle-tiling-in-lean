@@ -4,7 +4,7 @@ Draft/CompositeFinal6.lean — arithmetic leaves and conditional dispatch for th
 *** CONDITIONAL theorems, NOT exclusions of any of the five N.  UNAUDITED.  Formalization debt, NOT /goal progress. ***
 No sorry, no native_decide (`decide +kernel` on closed finite Nat/ZMod statements only).
 
-What is proved here, per branch (see (private working notes, not included)):
+What is proved here, per branch (see internal working notes):
   Case A      `GapAcomp N`    via `gapA_of_ell` (ℓ = 7, 13, 17, 11, 29; `HArith N`, N not a sum of two squares).
   Case B      `CaseBClosed N` via `caseB_of_mod4_three` (`Row2.theoremS_perm_sqfree`: N % 4 ≠ 3) — N ≡ 3 (mod 4) squarefree.
   Right tile  `CaseRClosed N` via `caseR_of_odd` (`row3_RP_even_any_label`: N odd ⇒ branch empty).  No `H1Right`.

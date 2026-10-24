@@ -4,10 +4,10 @@ import Erdos634.Draft.LaczFormalW2Pos
 /-!
 # Rule W2: the remaining interface lemmas, stated exactly (not proved)
 
-NOTE (2026-10-21, room LEAN_W2): SUPERSEDED.  `W2WedgeG1` is proved as `w2_wedge_G1` (LaczFormalW2G1); the whole rule
+NOTE (2026-10-21, work item LEAN_W2): SUPERSEDED.  `W2WedgeG1` is proved as `w2_wedge_G1` (LaczFormalW2G1); the whole rule
 is proved as `w2_holds` / `W2Rule_holds` (LaczFormalW2Mirror, LaczFormalW2Final) by the chord version of the proof.
 
-Erdős #634, base-`β` band.  Credit: AI assistant (item 3, band program, `PROOF_W2.md`), Beeson–Roșu, Beeson,
+Erdős #634, base-`β` band.  Credit: the AI assistant (item 3, band program, `PROOF_W2.md`), Beeson–Roșu, Beeson,
 Laczkovich, Paliy.  UNAUDITED.  Statements only (`Prop`-valued definitions); no theorem here claims anything.
 
 Proved so far (all Lean, axiom-clean): I0 `apex_dir`, I1 `w2_step1` (the tile `T' = (P₁,G₁,G₂)`),

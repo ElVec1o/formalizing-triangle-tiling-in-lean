@@ -4,7 +4,7 @@ import Erdos634.BaseBetaE1
 /-!
 # `modelAlpha 2 3` is an irrational multiple of `π`
 
-Erdős #634, base-`β` branch, room `e2b` (the crux at `(e,f) = (2,3)`, `N = 23`).
+Erdős #634, base-`β` branch, work item `e2b` (the crux at `(e,f) = (2,3)`, `N = 23`).
 
 `BaseBetaE1.tile_alpha_irrational` (`BaseBetaE1.lean`) is already **`(e,f)`-general**: for any
 `1 ≤ e < f` it derives `α ∉ ℚπ` from `sin(α/2) = e/(2f)` via Niven's theorem, with no appeal to
@@ -25,7 +25,7 @@ from `cos_modelAlpha 2 3 = 7/9` instead of `cos_modelAlpha 1 f`), and
 
 **Scope.**  The two-line generalisation to arbitrary `(e,f)` (replace `2,3` by `e,f` and
 `angles_pos_63`/`cos_modelAlpha 2 3` by their general forms, which already exist) is visible but not
-taken here, per this room's minimal-generality budget (Rule I11): only the `(2,3)` instance is
+taken here, per this work item's minimal-generality budget (Rule I11): only the `(2,3)` instance is
 needed for this crux, and only that instance is proved.
 
 Axiom-clean beyond the standard three; no `sorry`.

@@ -1,4 +1,4 @@
--- Draft/FluxE2Pi3Row8F3.lean — ROW 8, "Lemma W for F3" ((private working notes, not included),
+-- Draft/FluxE2Pi3Row8F3.lean — ROW 8, "Lemma W for F3" (internal working notes,
 -- §3): the boundary closed forms on the F3 target (shape (α, 2α, 3β), paper `sub:shapes`),
 -- from `Draft/FluxE2Pi3Boundary.lean`.  Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
 --

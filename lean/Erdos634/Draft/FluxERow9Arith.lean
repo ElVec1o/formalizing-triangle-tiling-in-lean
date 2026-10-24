@@ -1,4 +1,4 @@
--- Draft/FluxERow9Arith.lean — ROW 9, the ARITHMETIC CORE ((private working notes, not included)
+-- Draft/FluxERow9Arith.lean — ROW 9, the ARITHMETIC CORE (internal working notes
 -- §3.D "Lemma P", §3.C–E "integer scale, k² = b, contradiction"; its own "Lean sketch, formalizable
 -- now" list).  Pure arithmetic over ℤ, no geometry.  Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).
 --

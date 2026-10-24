@@ -76,7 +76,7 @@ theorem edge_step_pair_c (D : CongruentRegionDissection N) [HasFansC D.toRegionD
     rcases hg with ⟨a, b⟩ | ⟨a, b⟩ <;> omega
 
 
-/-- A tile with a step whose type pair (tail, head) is `(β,γ)` or `(γ,β)` has that step of length `a`. -/
+/-- A tile with a step whose type pair (tail, head) is `(α,β)` or `(β,α)` (model types `(0,1)`, `(1,0)`) has that step of length `c` (`slen 2`). -/
 theorem step_len_pair_c (D : CongruentRegionDissection N) (idx : Fin N → Equiv.Perm (Fin 3))
     (hidx : ∀ i k k', dist ((D.tile i).pts k) ((D.tile i).pts k') = dist (D.model.pts (idx i k)) (D.model.pts (idx i k')))
     {j : Fin N} {d : V2} {U U' : Plane} (hS : TriStep (D.tile j) d U U') {a b : Fin 3} (hab : (a = 0 ∧ b = 1) ∨ (a = 1 ∧ b = 0))
@@ -90,8 +90,8 @@ theorem step_len_pair_c (D : CongruentRegionDissection N) (idx : Fin N → Equiv
   · rfl
   · rw [dist_comm]; rfl
 
-/-- **The edge is an integer multiple of `a`** (Laczkovich Lemma 4.3 (ii)): if the first tile of the walk along the edge `i` has the type pair `(β,γ)` or `(γ,β)` (tail, head),
-every tile of the walk has that pair and side `a`, so the edge has length `m a`, `m ≥ 1`. -/
+/-- **The edge is an integer multiple of `c`** (Laczkovich Lemma 4.4 (ii), `Γ_c` version, relabelled model): if the first tile of the walk along the edge `i` has the type pair `(α,β)` or `(β,α)` (model types `(0,1)`, `(1,0)`; tail, head),
+every tile of the walk has that pair and side `c` (`slen 2`), so the edge has length `m c`, `m ≥ 1`. -/
 theorem edge_multiple_c (D : CongruentRegionDissection N) [HasFansC D.toRegionDissection] (P : ConvPoly M) (hreg : D.region = P.carrier)
     (idx : Fin N → Equiv.Perm (Fin 3)) (h : CaseC D idx) (i : Fin M) (hnorm : ∀ V : Plane, (∃ j k, (D.tile j).pts k = V) → (∃ t : ℝ, 0 < t ∧ t < 1 ∧ V = (1 - t) • P.v i + t • P.v (i + 1)) → cnt D idx V 0 = 1 ∧ cnt D idx V 1 = 1 ∧ cnt D idx V 2 = 1) {L : List (Fin N × Plane × Plane)}
     (W : WalkT D.toRegionDissection (toV2 (P.e i)) (P.v i) (P.v (i + 1)) L) {e0 : Fin N × Plane × Plane} (hf : L.head? = some e0)

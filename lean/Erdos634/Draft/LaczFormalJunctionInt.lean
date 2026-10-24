@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalJunctionThm1
 /-!
 # Band junction rules I and Im (Theorem 2): the interior pair
 
-Erdős #634, base-`β` band.  `PROOF_C1.md` Theorem 2.  Credit: AI assistant (band lemma / item-3 proposal),
+Erdős #634, base-`β` band.  `PROOF_C1.md` Theorem 2.  Credit: the AI assistant (band lemma / item-3 proposal),
 Beeson–Roșu, Beeson, Laczkovich, Paliy.
 
 The corner tile `cBA` now sits at an interior base point `Q` (not at a target corner), so its top

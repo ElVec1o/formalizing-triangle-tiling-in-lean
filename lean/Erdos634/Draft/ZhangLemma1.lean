@@ -3,7 +3,7 @@ import Erdos634.Draft.ZhangL1Aux
 /-!
 # Zhang's Lemma 1 (arXiv 2512.22696v4, Figure 2): the ideal trapezoid is tiled by `a²+b²+c²` tiles
 
-Setting (reading of Fig. 2 fixed by the coordinator; Zhang's printed x/y labels are inconsistent).
+Setting (reading of Fig. 2 fixed by the project; Zhang's printed x/y labels are inconsistent).
 Let `a, b, c` be positive integers with `c² = a² + b² + a b` (the tile `(a,b,c)` has an angle
 `2π/3` between its sides `a` and `b`).  The isosceles trapezoid with `60°` base angles,
 `A = (0,0)`, `B = (c²,0)`, `C = (c² − ab/2, ab√3/2)`, `D = (ab/2, ab√3/2)` (base `c²`, top `a²+b²`,

@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalW2More
 /-!
 # Rule W2 for an oriented target
 
-Erdős #634, band program, rule W2 (`PROOF_W2.md`).  Credit: AI assistant (item 3, band program), Beeson–Roșu (the tile, the
+Erdős #634, band program, rule W2 (`PROOF_W2.md`).  Credit: the AI assistant (item 3, band program), Beeson–Roșu (the tile, the
 relation lattice), Beeson, Laczkovich (fans, chord covers), Paliy.  UNAUDITED.
 
 `w2_oriented`: in the band setting (`e ≥ 2`, `f ≥ 3`, left leg `> 2a`, target oriented counterclockwise `(p,q,r)`),

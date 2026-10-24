@@ -4,7 +4,7 @@
 -- `Row4.invariants`' target-shape hypotheses (base-α target) are NOT witnessed here or anywhere
 -- in the corpus (DESIGN.md §5).
 -- `cos_cornerAngle'`, `cornerAngle_mem'`, `dist_eq_of_sq`, `ne_of_dist'` are reused from this
--- room's `FluxPaperWitness`.
+-- work item's `FluxPaperWitness`.
 import Erdos634.Draft.FluxRow4
 import Erdos634.Draft.FluxPaperWitness
 

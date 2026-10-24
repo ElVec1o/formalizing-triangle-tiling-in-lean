@@ -1,5 +1,5 @@
 -- Draft/LaczFormalIIIaCornerComb.lean -- Laczkovich DCG 48 (2012) Case IIIa/IIIb, polygon targets M >= 4: the FINITE corner combinatorics of the
--- L71 counting repair (audit (private working notes, not included) gap 2).  Pure combinatorics, no geometry.
+-- L71 counting repair (audit internal working notes, gap 2).  Pure combinatorics, no geometry.
 -- Corner data: `x k` = number of alpha-corners (= number of beta-corners) and `y k` = number of gamma-corners at the polygon vertex k, so (x,y) is (1,0) [angle pi/3],
 -- (2,0) or (0,1) [angle 2 pi/3].  Statement: with P = sum x, R = sum y, g = number of cyclically adjacent pairs of single-gamma corners,
 --   (a) M <= 6 and P + 2R = 3(M-2) (so 3 | R - P);   (b) R < P, or R < 3 g + P, or M = 4 and the corner pattern is (G, A, G, A).

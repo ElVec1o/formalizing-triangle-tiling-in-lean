@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalMJChord
 /-!
 # Vertex figures by counting (interior and boundary points), for the induction `M(j)`
 
-Erdős #634, base-`β` band, rule `M(j)`.  Credit: AI assistant (item 3, band program), Beeson–Roșu (vertex figures,
+Erdős #634, base-`β` band, rule `M(j)`.  Credit: the AI assistant (item 3, band program), Beeson–Roșu (vertex figures,
 Lemma 28), Beeson, Laczkovich, Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 `cnt D v θ` is the number of tiles whose local angle at `v` is `θ`.

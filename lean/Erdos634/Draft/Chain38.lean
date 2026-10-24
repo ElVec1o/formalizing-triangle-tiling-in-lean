@@ -15,7 +15,7 @@ Discharged at 38 by existing Lean (each cited leaf is actually applied):
   F1/F1′            `Paper.cor_int` + `Row7.lemmaW_*` + `F1_product_real` parity (MαMβ = ±38, both even)
   γ = 2α            `Row4.not_two_mod_four` (R4(iii))
   Case-C split      `LemmaCFinal.lemmaC_general`;  Case A uses `LemmaSAll.lemmaS` as its premise
-NOT discharged (named hypotheses, see (private working notes, not included)):
+NOT discharged (named hypotheses, see internal working notes):
   GapAcomp 38   Case A at composite N                     (Lean: Lemma S only)
   HBSimilar 38  similar-tile N-form: N a sum of two squares  [cited BeesonI/SWW]
   H1Right 38    right-tile N-form: N/2 a sum of two squares  [cited BeesonI Thm 4(v)]

@@ -3,8 +3,8 @@ import Erdos634.Draft.LaczFormalMJArith
 /-!
 # The two lattices of the Column Lemma: arithmetic layer
 
-Erdős #634, base-`β` row, Column Lemma (AI assistant's mixed-row session 2026-10-21, `ANSWER.md` §0–§1).
-Credit: AI assistant (the Column Lemma proposal, C1–C4), Beeson–Roșu (the tile, the relation lattice `K`), Beeson,
+Erdős #634, base-`β` row, Column Lemma (the AI assistant's mixed-row session 2026-10-21, `ANSWER.md` §0–§1).
+Credit: the AI assistant (the Column Lemma proposal, C1–C4), Beeson–Roșu (the tile, the relation lattice `K`), Beeson,
 Laczkovich.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 Tile `(a,b,c) = (ef, f²−e², f²)`, `1 ≤ e < f`, `gcd(e,f) = 1`.  Two lattices share the direction `u_β`

@@ -1,4 +1,4 @@
--- Draft/FluxERow2E.lean — ROW 2, LEMMA E ((private working notes, not included) §5 "Lemma E (what
+-- Draft/FluxERow2E.lean — ROW 2, LEMMA E (internal working notes §5 "Lemma E (what
 -- π ∈ 2Λ forces)") on a REAL `CongruentDissection`, with Lemma K in the file's non-scalene form.
 -- Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).
 --

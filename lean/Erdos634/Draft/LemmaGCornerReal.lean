@@ -1,5 +1,5 @@
 -- Draft/LemmaGCornerReal.lean — R8 clause (4), the six fills of the free wedge at `KP′`
--- ((private working notes, not included) §5.8; review_S2B repair R1; review2_R8S4), for real `m = 1`
+-- (internal working notes §5.8; review_S2B repair R1; review2_R8S4), for real `m = 1`
 -- dissections in the apex frame, on top of `r8_ad` (Draft/LemmaGADReal.lean) and `r8_row`
 -- (Draft/LemmaGRowReal.lean).  Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).
 --

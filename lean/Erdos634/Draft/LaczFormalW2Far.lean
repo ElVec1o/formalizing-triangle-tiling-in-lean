@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalW2Step1
 /-!
 # Rule W2: the far side of a shared edge (interface lemma I3, general form)
 
-Erdős #634, base-`β` band.  Credit: AI assistant (item 3, band program), Beeson–Roșu, Beeson, Laczkovich, Paliy.
+Erdős #634, base-`β` band.  Credit: the AI assistant (item 3, band program), Beeson–Roșu, Beeson, Laczkovich, Paliy.
 UNAUDITED.  Axiom-clean; no `sorry`.
 
 `far_side_of_shared_edge`: two different tiles sharing the whole edge `[P,G]` lie on opposite sides of the line

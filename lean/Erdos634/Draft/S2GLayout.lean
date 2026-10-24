@@ -4,7 +4,7 @@
 -- the 15 pairs of regions have disjoint interiors (6 separating lines); non-degeneracy of every piece.
 -- Pieces:  T1 = (C,O,Q)  T2 = (P,O,Q)  T3 = (C,R,Q)  (scale c)   Y = (Q,P,V) (scale pq)   M = (V,P',P) (scale b)
 --          S = Rect (c²+b²) (bB) 0 (bc)  (g × c cells [0,c]×[0,b]).
--- Exact numerical data: (private working notes, not included) (tables); blueprint (private working notes, not included) §2,§5,§8.
+-- Exact numerical data: rust/s2g/src/bin/s2atoms.rs (tables); blueprint internal working notes §2,§5,§8.
 import Erdos634.Draft.S2GFrame
 
 open scoped Classical

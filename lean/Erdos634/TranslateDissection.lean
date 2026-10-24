@@ -7,7 +7,7 @@ import Erdos634.DissectionMap
 Erdős #634. The collar-induction step for `thm:realize12` needs to place copies of existing
 witnesses (`Tiling44Bridge.dissection`, a rescaled `PgramTiling22`) at specific positions inside a
 bigger target — pure translations, no rotation, per the hand-derived geometry in
-(private working notes, not included)'s 2026-09-05 entry. `Realizable.scaleDissection` already covers
+internal working notes's 2026-09-05 entry. `Realizable.scaleDissection` already covers
 homothety (scale about a point); this file supplies the companion translation case.
 
 `DissectionMap.mapTri`/`mapDissection` already transport a `Dissection` by any affine equivalence,

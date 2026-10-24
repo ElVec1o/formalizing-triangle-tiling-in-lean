@@ -1,5 +1,5 @@
 -- Draft/CaseALemmaKStar.lean — CASE A, node A4: **Lemma K\*** (reduction to a sawtooth relation),
--- (private working notes, not included) §3.4, notation of the Paperwork block (l.470–480):
+-- internal working notes §3.4, notation of the Paperwork block (l.470–480):
 --
 --   n ≥ 3; a ∈ ℤ≥1³, Σa = n; corner figures f_j ∈ ℤ≥0³ \ {0} with Σ_j f_j·a = n.  Then
 --   [K1(k) ∧ K2(k) for all k ∈ (ℤ/n)^×] ⇔ [∀ k, s_T(k) = 1 ⇒ F·y(k) = 1] ⇔ e ∈ R(a).

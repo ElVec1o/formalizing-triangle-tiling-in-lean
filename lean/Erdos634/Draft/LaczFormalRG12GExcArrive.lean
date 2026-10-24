@@ -1,4 +1,4 @@
--- Draft/LaczFormalRG12GExcArrive.lean -- Laczkovich (DCG 48 (2012)), Sect. 6.2, Gamma_except, lemma L2 `gexc_arrive_kite_unique` (FABLE_THM21_FINISH blueprint, A.4, F3): at a vertex `Y` of Gamma_kite
+-- Draft/LaczFormalRG12GExcArrive.lean -- Laczkovich (DCG 48 (2012)), Sect. 6.2, Gamma_except, lemma L2 `gexc_arrive_kite_unique` (internal working notes blueprint, A.4, F3): at a vertex `Y` of Gamma_kite
 -- (an interior (2,2,2) vertex) at most ONE edge of Gamma_except arrives.
 -- Route: an edge `X -> Y` of Gamma_except arrives at `Y` as the head of both divisions inside the `gamma`-runs (`run_head_at`: `Y` is a division point of both walks because every tile through `Y` has `Y` as a corner),
 -- so a left tile ending at `Y` along `d` and a right tile starting at `Y` along `-d` both have angle `gamma` at `Y`: two ADJACENT `gamma` sectors of the six-sector fan with common ray `-d` (`gexc_arrive_sector`).

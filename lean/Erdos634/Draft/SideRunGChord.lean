@@ -6,7 +6,7 @@ chord principles and `K3G_clamp` are in `Draft/SideRunGChordB.lean`).
 The standing hypotheses of the run lemma for EVERY member `(e, f)`, hypothesis (K3) in the form the paper states for a
 general member, the tile across an `a`-edge, and the mirror tile `N(ξ,η)`: the generalization of the first half of
 `Draft/SideRunChord.lean`.  Paper: Theorem `thm:siderunall`, "Statement K(s', j0)" and the proof of the size-`n` step
-(items (2), (2a)-(2d)); (private working notes, not included)
+(items (2), (2a)-(2d)); internal working notes.
 
 CONTENTS.
 * `SetupG.fwd1G`, `bwd1G`, `fwdm G`, `bwdmG` (the four pushes), `CtxG` (setup, orientation `ε = ±1`, (K1) at `P`, the

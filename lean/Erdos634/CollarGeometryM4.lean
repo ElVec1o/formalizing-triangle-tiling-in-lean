@@ -15,7 +15,7 @@ certificate for all `176` translated pieces, built directly (as `Tiling44Bridge`
 `PgramTiling22Bridge` themselves are), using `TranslateDissection`'s placement primitive.
 
 This file checks the exact placement geometry worked out by hand
-((private working notes, not included)'s 2026-09-05 entries), against the real coordinate data, **before**
+(internal working notes's 2026-09-05 entries), against the real coordinate data, **before**
 attempting the (much larger) containment/disjointness/area-sum proof for the combined list:
 
 * `pgram_scaled_corners`: `PgramTiling22`'s four corners, rescaled `×2` (to match `Tiling44`'s `×8`

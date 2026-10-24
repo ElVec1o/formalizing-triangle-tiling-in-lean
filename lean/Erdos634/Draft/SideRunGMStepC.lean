@@ -3,7 +3,7 @@ Draft/SideRunGMStepC.lean -- written 14 October 2026.  UNAUDITED.  In `AllThresh
 `thm:cornerrun` (M1 `Draft/SideRunGMirror.lean`, M2 `Draft/SideRunGMStep.lean`, M3 `Draft/SideRunGMStepB.lean`; the statement `M°` of the plan, module M4, is NOT in this file).
 
 **The induction for `M(s', j0)`: the downward induction of step (b), step (c), the statement `MG_all`, and the corollary for a short `C1`-run at the corner.**
-Paper: Theorem `thm:cornerrun`, "Proof of `M(s', j0)`", size `n ≥ 2`, steps (b) (second half) and (c); (private working notes, not included) Section 4.
+Paper: Theorem `thm:cornerrun`, "Proof of `M(s', j0)`", size `n ≥ 2`, steps (b) (second half) and (c); internal working notes, Section 4.
 
 CONTENTS.
 0. Tools: `lpG_col_mem`, `col_sub_interior` (a sub-segment of an interior chord is interior), `k2_shift_row`, `k3_shift_row` ((K2), (K3) of the lattice with origin `p(r+1, 0)` at the level

@@ -3,10 +3,10 @@ import Erdos634.Draft.LaczFormalJunctionTok
 /-!
 # The band base-word grammar and the counting theorems U, U2 (purely combinatorial)
 
-Erdős #634, base-`β` band.  Credit: AI assistant (item 3, the band program, the `L*/J/R` decomposition),
+Erdős #634, base-`β` band.  Credit: the AI assistant (item 3, the band program, the `L*/J/R` decomposition),
 Beeson–Roșu (tiles, Lemma 34, the template for runs), Beeson, Laczkovich, Paliy, Zhang, and the authors
-of the word enumerator ((private working notes, not included)).  Hand proof: `PROOF_U.md`
-((private working notes, not included)).  STATUS: UNAUDITED by a second reader.  Axiom-clean.
+of the word enumerator (`rust/wordwalk_v2_1_20261020/src/gram.rs`).  Hand proof: `PROOF_U.md`
+(internal working notes).  STATUS: UNAUDITED by a second reader.  Axiom-clean.
 
 ## What is modelled
 The six tokens `A1 … C2` of `gram.rs` (`TYPE`: `(left angle, side)`), the angle vectors `ANG`

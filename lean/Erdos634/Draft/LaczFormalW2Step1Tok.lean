@@ -4,7 +4,7 @@ import Erdos634.Draft.LaczFormalW2Main
 /-!
 # Rule W2, step 1 from `BaseTok` data: the tile `T' = (P₁, G₁, G₂)`
 
-Erdős #634, band program, rule W2 (`PROOF_W2.md`).  Credit: AI assistant (item 3, band program), Beeson–Roșu, Beeson,
+Erdős #634, band program, rule W2 (`PROOF_W2.md`).  Credit: the AI assistant (item 3, band program), Beeson–Roșu, Beeson,
 Laczkovich, Paliy.  UNAUDITED.
 
 `w2_step1_tok` is `w2_step1` with hypotheses in the form of the token statements of `W2Rule` (two `cBA` tokens), via

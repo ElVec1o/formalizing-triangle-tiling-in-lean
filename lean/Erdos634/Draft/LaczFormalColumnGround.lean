@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalColumnTile
 /-!
 # Column Lemma, wall frame: copy of `LaczFormalMJGround` (LFrame blocks) for `WFrame`
 
-Credit: AI assistant (Column Lemma proposal), Beeson–Roșu, Beeson, Laczkovich, Paliy.  UNAUDITED.  Generated from the audited
+Credit: the AI assistant (Column Lemma proposal), Beeson–Roșu, Beeson, Laczkovich, Paliy.  UNAUDITED.  Generated from the audited
 module by renaming `LFrame` to `WFrame`; the leg-specific facts are replaced as documented in `LaczFormalColumnLat`.
 -/
 

@@ -4,7 +4,7 @@ import Erdos634.Draft.LaczFormalC0
 /-!
 # Rule W2: the far tile of the corner chord, with its edge (copy of `corner_far_gamma` with more output)
 
-Erdős #634, base-`β` band.  Credit: AI assistant (item 3, band program), Beeson–Roșu, Beeson, Laczkovich, Paliy.
+Erdős #634, base-`β` band.  Credit: the AI assistant (item 3, band program), Beeson–Roșu, Beeson, Laczkovich, Paliy.
 UNAUDITED.  Axiom-clean; no `sorry`.  New file (the audited `corner_far_gamma` is untouched).
 -/
 

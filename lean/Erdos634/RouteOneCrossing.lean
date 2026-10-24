@@ -21,7 +21,7 @@ open hypothesis left, the local wall
 `RouteOneBoundaryA.flank_at_route1uniform`, `NormalPosition.flank_at_route1uniform_of_congruent`),
 tagged `OPEN` in the companion as `rem:routeoneopen`.
 
-(private working notes, not included) records that "the `e = 1` side and the `e ≥ 2` side are the same wall in different
+the project notes records that "the `e = 1` side and the `e ≥ 2` side are the same wall in different
 costumes", and `erdos-634-obstructions.tex`'s `prop:threecostumes` *(iii)* says
 `conj:advance` "is the crossing question by construction".  That is a statement about the paper's
 informal `def:crossQ`:
@@ -81,7 +81,7 @@ vertex.  What is **not** established — and cannot be, here — is satisfiabili
 
 ## Rule 0.5
 
-(private working notes, not included) on "hwall is the crossing question", "local wall is no straddler",
+`code/novelty_check.sh` on "hwall is the crossing question", "local wall is no straddler",
 "hwall equivalent to no straddling tile", "wall hypothesis is an instance of def:crossQ",
 "no tile straddles the line at V": no corpus matches.  The ingredients are rediscoveries and are
 named as such: `Tri.sign_trichotomy` (`ChordTraceReal.lean`), `straddlers` and

@@ -4,7 +4,7 @@ import Erdos634.Draft.LaczFormalW2Mirror
 /-!
 # From base tokens to the lattice frame: the rule `M(j)` at the level of tokens
 
-Erdős #634, base-`β` band, rule `M(j)`.  Credit: AI assistant (item 3, band program, rule `M(j)`), Beeson–Roșu, Beeson,
+Erdős #634, base-`β` band, rule `M(j)`.  Credit: the AI assistant (item 3, band program, rule `M(j)`), Beeson–Roșu, Beeson,
 Laczkovich, Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 * `LFrame.canon`: the lattice frame at `A_p` with `e0 = (c/|A_pA_q|)(A_q − A_p)`, `v = (a/|A_pA_r|)(A_r − A_p)`.

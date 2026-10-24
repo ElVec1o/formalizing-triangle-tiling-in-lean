@@ -3,11 +3,11 @@ import Erdos634.Draft.LaczFormalW2Arith
 /-!
 # Rule `M(j)`: the arithmetic (A) of `PROOF_BAND.md` §1 for every `j`
 
-Erdős #634, base-`β` band.  Credit: AI assistant (item 3, band program, arithmetic (A)), Beeson–Roșu (Lemma 28:
+Erdős #634, base-`β` band.  Credit: the AI assistant (item 3, band program, arithmetic (A)), Beeson–Roșu (Lemma 28:
 the relation lattice `K`), Beeson, Laczkovich, Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 Tile `(a,b,c) = (ef, f²−e², f²)`, `1 ≤ e < f`, `gcd(e,f) = 1`.  Stand-alone theorems for all such `(e,f)`
-and all `j` in the stated range (not numerical checks; the range was also brute-forced, see (private working notes, not included)):
+and all `j` in the stated range (not numerical checks; the range was also brute-forced, see PROGRESS):
 
 * `MJ_jb_unique` : `1 ≤ j < f`, `x a + y b + z c = j b` forces `(x,y,z) = (0,j,0)`.
 * `MJ_jc_unique` : `j < e`, `x a + y b + z c = j c` forces `(x,y,z) = (0,0,j)`.

@@ -1,5 +1,5 @@
--- Draft/FluxGRow3.lean — row 3 of the AUDIT_ROWS scope (right-angled tile, α ∉ ℚπ), Gaussian grid.
--- Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).  Source: (private working notes, not included) ("row3" below).
+-- Draft/FluxGRow3.lean — row 3 of the internal working notes scope (right-angled tile, α ∉ ℚπ), Gaussian grid.
+-- Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).  Source: internal working notes ("row3" below).
 --
 -- Formalization debt on an already paper-level-PROVED result (row3 PROOF.md P7: Lemma A,
 -- Proposition RP, Corollary all PROVED, Rule 0, two independent hostile reviews HOLD). This file is

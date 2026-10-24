@@ -4,12 +4,12 @@ import Erdos634.Draft.ThmDRunSetup
 import Erdos634.Draft.LaczFormalUDims
 
 /-!
-# Non-vacuity control for the rule `M(j)` (audit room `band_gaps_2026-10-21`)
+# Non-vacuity control for the rule `M(j)` (audit work item `band_gaps_2026-10-21`)
 
 Erdős #634, base-`β` band.  This file proves NOTHING new about #634; it exercises the hypothesis package of
 `mj_oriented`, `walk_noMJ`, `walk_noMJm`, `MRule_holds` on GENUINE dissections (the seed tilings
 `betaTilable_self`, e.g. the kernel-checked 207-tiling of `T_3(2,3)`), to show the hypotheses are satisfiable.
-Credit: AI assistant (items of the band program), Beeson–Roșu, Beeson, Laczkovich, Paliy, Zhang.  Axiom-clean; no `sorry`.
+Credit: the AI assistant (items of the band program), Beeson–Roșu, Beeson, Laczkovich, Paliy, Zhang.  Axiom-clean; no `sorry`.
 -/
 
 namespace Erdos634.LaczMJ

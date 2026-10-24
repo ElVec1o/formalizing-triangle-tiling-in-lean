@@ -14,7 +14,7 @@ CONTENTS.
   by `A2`, `B2` or `C2`.  `corner_side_theorem_chain`: with the chain of the dissection.
 
 WITNESSES.  As in `Draft/SideRunGRules.lean`: `SetupG`, `CornersA`, `ChainG` are satisfied by the real dissections of `W_M(e,f)` (`Draft/SideRunGMain.lean`, `setupG_witness_member`) -- the side `AB`, corners `2α`, `β`;
-`SideRulesA` is satisfiable (`exRulesA`).  The conclusion is a disjunction that real tilings realise on both sides ((private working notes, not included): `C1^7` after `B1^9`; a side that begins `C1^3 A2^4 C1`).
+`SideRulesA` is satisfiable (`exRulesA`).  The conclusion is a disjunction that real tilings realise on both sides (internal working notes: `C1^7` after `B1^9`; a side that begins `C1^3 A2^4 C1`).
 
 No sorry, no native_decide.
 -/

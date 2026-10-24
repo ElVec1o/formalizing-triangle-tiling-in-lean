@@ -1,4 +1,4 @@
--- Draft/LemmaGADReal.lean — R8 (Lemma G at level `K`, (private working notes, not included) §5.8,
+-- Draft/LemmaGADReal.lean — R8 (Lemma G at level `K`, internal working notes §5.8,
 -- review_S2B, review2_R8S4) ON THE ANTI-DIAGONAL `AD_K`, for real `m = 1` dissections in the apex
 -- frame: `AD_K` (through `KV` and `KP′`, rigid ends: `KP′` two `γ`'s, `KV` pierced) has far side
 -- `a^K`; the tile across each `a`-edge of `K·T₂`'s top row is the half-turn (`K`-translate) or the
@@ -656,7 +656,7 @@ chain `T₂ + jV`, `j < K`), `T₃ + (K−1)P′` (so `KP′` carries two `γ`'s
 interior, and pierced: `HalfTurnR4Real.pierced_of`, Lemma A):
 (1) the far side of `AD_K` from `KP′` to `KV` is `a^K` (**m = 1**: `Inflation.a_side_no_b`,
 `a_side_rigid`; both ends rigid: `KP′` by the two `γ`'s, `KV` since the piercer and the `β` of
-`T₂ + (K−1)V` leave no room for a second straight tile);
+`T₂ + (K−1)V` leave no space for a second straight tile);
 (2) the tile across each `a`-edge `[X_{s+1}, X_s]` of `AD_K` is the half-turn `K + sV + tP′` or the
 mirror of `T₂ + sV + tP′`;
 (3) PROP: a mirror anywhere on `AD_K` forces the mirror `N_K` at `KP′`. -/

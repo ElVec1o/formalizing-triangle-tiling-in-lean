@@ -76,7 +76,7 @@ noncomputable def k (x : ℝ) : ℝ := g x * (1 + x) / (2 + x)
 "k is unimodal" claim): `k(x) − 4/3 = (x−1)(3x⁴+6x³−9x²−24x−10) / (3(2+x))` for every `x ≠ −2`.
 Nailed down and machine-checked BEFORE anything is built on it, per the task's own discipline
 ("trustworthy before use") and this project's standing rule against unverified identities
-((private working notes, not included)). -/
+(internal working notes). -/
 theorem k_minus_four_thirds (x : ℝ) (hx : x ≠ -2) :
     k x - 4 / 3 = (x - 1) * (3 * x ^ 4 + 6 * x ^ 3 - 9 * x ^ 2 - 24 * x - 10) / (3 * (2 + x)) := by
   unfold k g

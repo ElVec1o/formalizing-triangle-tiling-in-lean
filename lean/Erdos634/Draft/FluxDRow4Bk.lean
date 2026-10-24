@@ -1,4 +1,4 @@
--- Draft/FluxDRow4Bk.lean — ROW 4, L8's `b^k` HALF ((private working notes, not included) §3 "L8, Leg =
+-- Draft/FluxDRow4Bk.lean — ROW 4, L8's `b^k` HALF (internal working notes §3 "L8, Leg =
 -- b^k (Beeson's Case 2)") and, with Draft/FluxDRow4L8.lean, THEOREM R4(ii): no prime `N`.
 -- Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).
 --

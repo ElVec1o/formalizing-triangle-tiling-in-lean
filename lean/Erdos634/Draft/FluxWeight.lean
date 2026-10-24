@@ -1,7 +1,7 @@
 -- Draft/FluxWeight.lean — layer 2, part 2: the COSET-REPRESENTATIVE WEIGHT built from a character
 -- of a direction subgroup `L ⊆ ℝ/2πℤ` containing `π`, and its oddness.  Imported into All.lean (All.lean:504; header corrected 2026-10-03);
 -- on the theoremP_6 closure (UNAUDITED).
--- Design: (private working notes, not included) §3.6 (`FluxWeight.lean`), §4.1 (why a coset representative:
+-- Design: internal working notes §3.6 (`FluxWeight.lean`), §4.1 (why a coset representative:
 -- no global direction-grid lemma is needed by any consumer).
 --
 -- Formalization debt (the blocker of `lem:value`); not progress on the three /goal outcomes.

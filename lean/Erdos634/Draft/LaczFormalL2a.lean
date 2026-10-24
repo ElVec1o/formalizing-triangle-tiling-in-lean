@@ -4,7 +4,7 @@
 -- so does T."  (The second claim is atom L2b, citing Laczkovich 1995, Thm 5.3.)
 -- Proof here: angle sum at a corner of the target (`sum_localAngle_eq`) with the tile corner angles
 -- (`target_angle_nat`, our own Lean proof, Dissection framework); then rationality bookkeeping.
--- UNAUDITED beyond the statement-match note in (private working notes, not included)
+-- UNAUDITED beyond the statement-match note in internal working notes.
 import Erdos634.Draft.CaseALemmaVDissection
 import Erdos634.Draft.CaseAR0c
 import Erdos634.Draft.LaczFormalBase

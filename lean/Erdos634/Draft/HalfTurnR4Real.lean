@@ -1,4 +1,4 @@
--- Draft/HalfTurnR4Real.lean — R4 ((private working notes, not included)) in branch (H): the P′ order lemma
+-- Draft/HalfTurnR4Real.lean — R4 (internal working notes) in branch (H): the P′ order lemma
 -- `HalfTurnR3R4Glue.pprime_order` PROVED at EVERY member (the `b < a` case by trace covering of
 -- `[P′, J₁]`, `TraceCovering.wall_sum` + `Inflation.a_unsplittable`; the `T₂ + P′` clause by
 -- identifying the `β`-tile across `P′J₁` as `Z₀ = (P′, J₁, P′ + J₁ − A)`), and its real-dissection

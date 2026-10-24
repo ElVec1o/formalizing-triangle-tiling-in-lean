@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalMJAdv
 /-!
 # Small geometric facts for the stages of `M(j)`
 
-Erdős #634, base-`β` band, rule `M(j)`.  Credit: AI assistant (item 3, band program), Beeson–Roșu, Beeson,
+Erdős #634, base-`β` band, rule `M(j)`.  Credit: the AI assistant (item 3, band program), Beeson–Roșu, Beeson,
 Laczkovich, Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 * `tv_cross_ne`: the three vertices of a tile are not collinear.

@@ -21,10 +21,10 @@ d·e ∣ k`), plus the derived count `N = d·w²·(a+2b)` and the algebraic iden
 **NOT formalized: the passage from `cor:int` to `e ∣ w(c−a−b)` and the parity clause.** `cor:int`
 (`M_α` is an integer `≡ N mod 2`) is a geometric fact about a real dissection's boundary sum, not
 an arithmetic identity — formalizing it needs the same tile-placement / boundary-word layer that
-blocks `prop:cornerpara` (room `tileplace`, 2026-09-07). `thm:admissible` is **not fully reduced to
+blocks `prop:cornerpara` (work item `tileplace`, 2026-09-07). `thm:admissible` is **not fully reduced to
 arithmetic**; only its first half is. **Label stays PROVED.**
 
-Numerically re-verified first ((private working notes, not included)): over `b < 2000`, every `k` with
+Numerically re-verified first (internal working notes): over `b < 2000`, every `k` with
 `b ∣ k²` (3938 pairs) satisfies `d·e ∣ k` where `(d,e)` is `b`'s squarefree decomposition.
 -/
 

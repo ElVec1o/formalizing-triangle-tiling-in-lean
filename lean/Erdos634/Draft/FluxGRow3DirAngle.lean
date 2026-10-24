@@ -1,5 +1,5 @@
 -- Draft/FluxGRow3DirAngle.lean — the `Dir.angle`-from-coordinates helper identified by P110
--- ((private working notes, not included)): given `v.1 = r * cos θ`, `v.2 = r * sin θ` for `r > 0`, conclude the
+-- (internal working notes): given `v.1 = r * cos θ`, `v.2 = r * sin θ` for `r > 0`, conclude the
 -- direction's `Dir.angle`/`Complex.arg` equals `(θ : Real.Angle)`. Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).
 --
 -- Formalization debt on an already paper-level-PROVED result; NOT progress on the three /goal

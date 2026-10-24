@@ -1,5 +1,5 @@
--- Draft/AllLacz.lean -- aggregate of the Laczkovich-classification formalization (room
--- (private working notes, not included)).  Not imported by All.
+-- Draft/AllLacz.lean -- aggregate of the Laczkovich-classification formalization (work item
+-- internal working notes).  Not imported by All.
 import Erdos634.Draft.LaczFormalBase
 import Erdos634.Draft.LaczFormalL2a
 import Erdos634.Draft.LaczFormalL2b
@@ -74,6 +74,7 @@ import Erdos634.Draft.LaczFormalGraphHead
 import Erdos634.Draft.LaczFormalGraphHeadFan
 import Erdos634.Draft.LaczFormalGraphFour
 import Erdos634.Draft.LaczFormalGraphWit2
+import Erdos634.Draft.LaczFormalGraphWit3
 import Erdos634.Draft.LaczFormalGraphIn
 import Erdos634.Draft.LaczFormalGraphArc
 import Erdos634.Draft.LaczFormalGraphCnt

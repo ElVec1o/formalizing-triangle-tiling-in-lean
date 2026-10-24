@@ -5,7 +5,7 @@ import Erdos634.Draft.LaczFormalColumnC2
 /-!
 # Controls for C1: fault segments of the grid, positive witness and negative control
 
-Erdős #634, base-`β` row, Column Lemma.  This file proves NOTHING new about #634.  Credit: AI assistant (Column Lemma proposal),
+Erdős #634, base-`β` row, Column Lemma.  This file proves NOTHING new about #634.  Credit: the AI assistant (Column Lemma proposal),
 Beeson–Roșu, Beeson, Laczkovich.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 The grid `gridD` (`k²` copies of the tile of `(e,f)` in `kT`, a genuine `CongruentDissection`, `gridD_model`) has `c`-edges on

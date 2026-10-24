@@ -1,7 +1,8 @@
 -- Draft/LaczFormalCombi2.lean -- the ARITHMETIC CORES of Laczkovich, DCG 48 (2012), Lemma 3.8 (cases s/m = 2/3 and 3/4), Lemma 3.9
 -- (last step) and the 'only if' arithmetic of Cor 3.7.  No tiling is involved: these are exactly the field computations
 -- ("comparing the areas") the printed proofs perform AFTER the geometric inputs [1, Thm 2] / [1, Thm 23] of
--- Combinatorica 10 (1990) have been used; the geometric inputs themselves are NOT proved here (see (private working notes, not included)).
+-- Combinatorica 10 (1990) have been used; the geometric inputs are NOT proved in THIS file, but they are proved in later modules (header refreshed 2026-10-24, comment-only):
+-- [1, Thm 23] for congruent tiles in Draft/LaczFormal23V.lean (`thm23_congruent`), and the Lemma 3.9 geometry in Draft/LaczFormal1990Z3.lean (`lem39_no_rectangle`); this file supplies only their arithmetic cores.
 -- NOTE, UNAUDITED.  Credit: Laczkovich (Discrete Comput. Geom. 48 (2012) 330-372, Lemmas 3.8, 3.9, Cor 3.7; Combinatorica 10 (1990)), Beeson, Beeson-Zhang.
 import Mathlib
 

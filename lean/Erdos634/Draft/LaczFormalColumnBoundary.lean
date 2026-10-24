@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalColumnWall
 /-!
 # C1 at a point of a LEG of the target (boundary wall with an offset origin)
 
-Erdős #634, base-`β` row, Column Lemma.  Credit: AI assistant (Column Lemma and cap-lemma proposals), Beeson–Roșu, Beeson,
+Erdős #634, base-`β` row, Column Lemma.  Credit: the AI assistant (Column Lemma and cap-lemma proposals), Beeson–Roșu, Beeson,
 Laczkovich.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 `WFrame.ofLFrame` (`LaczFormalColumnWit`) puts the lattice frame at the CORNER of the target.  The cap lemma of the mixed-row

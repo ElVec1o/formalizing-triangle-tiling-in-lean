@@ -1,5 +1,5 @@
 -- Draft/FluxCRow12.lean — consumer layer, item 3: ROW 12(b) / THEOREM R12
--- ((private working notes, not included) "Theorem R12", statement repaired by
+-- (internal working notes, "Theorem R12", statement repaired by
 -- erratum 4: K, M defined with the BASE as anchor).  Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).
 --
 -- Setting (B): tile `T` with angles `α, β, γ = 2α + β`, `3α + 2β = π`, `α ∉ ℚπ`, sides `a, b, c`

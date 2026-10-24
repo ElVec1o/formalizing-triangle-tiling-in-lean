@@ -1,7 +1,7 @@
 -- Draft/FluxCRow5TwoPiThreeFull.lean — Theorem E, 2π/3 branch, end to end: discharges the side
 -- decomposition hypothesis `hside` (and `haPos`/`hbPos`) of `Row5.twoPiThree_forces_le_three`
 -- (FluxCRow5Complete.lean) for a REAL `CongruentDissection`.  Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).
--- Formalization debt on a paper-level PROVED result ((private working notes, not included) §4);
+-- Formalization debt on a paper-level PROVED result (internal working notes §4);
 -- not progress on the three /goal outcomes.
 --
 -- SURVEY / REDISCOVERY NOTE.  Every ingredient already existed:

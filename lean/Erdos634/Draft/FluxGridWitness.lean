@@ -1,6 +1,6 @@
 -- Draft/FluxGridWitness.lean — NON-VACUITY WITNESS for layer 2 (`Tri.flux_grid_pm`,
 -- `CongruentDissection.target_flux_signs`, `GridChar.rank2`) on the REAL 44-tiling.
--- Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).  Design: (private working notes, not included) §5 (row "layer 2 and row 12").
+-- Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).  Design: internal working notes §5 (row "layer 2 and row 12").
 --
 -- The model tile of `Tiling44Bridge.dissection` has sides `(16, 24, 32)` = `8·(2,3,4)`; its angles
 -- are `β` (vertex 0, cos 11/16), `γ` (vertex 1, cos −1/4), `α` (vertex 2, cos 7/8), with

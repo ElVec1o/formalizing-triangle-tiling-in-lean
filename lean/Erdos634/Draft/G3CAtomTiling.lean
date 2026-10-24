@@ -1,7 +1,7 @@
 -- G3CAtomTiling.lean — exact kernel verification of a 48-tile certificate (Erdos #634, atom A_4 at (e,f)=(1,2)).
--- UNAUDITED. G3C (room FINISH, seat HILBERT).  The tile (2,3,4) tiles the isosceles ATOM A_4 = (legs 24, base 12;
+-- UNAUDITED. G3C (work item FINISH, seat HILBERT).  The tile (2,3,4) tiles the isosceles ATOM A_4 = (legs 24, base 12;
 -- angles (alpha+beta, alpha+beta, alpha)) with 48 = b m^2 (b=3, m=4) congruent copies.  Found by float search
--- (private working notes, not included), snapped EXACTLY to Z[sqrt15]/8, verified by (private working notes, not included) `exactq` (independent re-implementation of (private working notes, not included)).
+-- rust/basea, snapped EXACTLY to Z[sqrt15]/8, verified by rust/g3c `exactq` (independent re-implementation of rust/r84).
 -- Scaled by 8 into Z[sqrt15]: (C1) squared side multiset {256,576,1024}; (C2) CCW + vertices in closed target;
 -- (C3) explicit separating edge-line per pair (1128 pairs); (C4) signed 2-areas sum to the target's. No imports, no axioms.
 namespace G3CAtomTiling

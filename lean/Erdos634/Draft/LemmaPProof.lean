@@ -376,7 +376,7 @@ theorem lemmaPStatement : LemmaPStatement := by
           · change D.target.angleAt 1 = D.model.angleAt (σ 1); rw [hta1, hσ23]
           · change D.target.angleAt 2 = D.model.angleAt (σ 0); rw [hta2, hσα])
 
-/-- **Lemma P without the primality binders** (2026-09-30, room ALLN): the proof never used
+/-- **Lemma P without the primality binders** (2026-09-30, work item ALLN): the proof never used
 `N.Prime`, `N % 4 = 3`, `3 < N`.  For every `N`. -/
 theorem lemmaP_general {N : ℕ} (D : CongruentDissection N) (α a b c : ℝ) (hα : IrrPi α)
     (hd : D.model.SixtyData α a b c) (hB : ¬ SimilarTM D) : Equilateral D := by

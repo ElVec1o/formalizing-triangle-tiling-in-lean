@@ -11,7 +11,7 @@ namespace Erdos634.Draft.LaczFormal.RG
 
 variable {N M : ℕ} [NeZero M]
 
-/-- **The fan at a tiling vertex in the relative interior of an edge** (`γ = π/3`): one straight virtual sector, three corner tiles with counts `(0,0,3)` or `(1,1,1)`, no tile with the vertex inside a side. -/
+/-- **The fan at a tiling vertex in the relative interior of an edge** (general `γ`, under the normality hypothesis `hn0`; the exceptional all-`γ` branch is vacuous): one straight virtual sector, three corner tiles with counts `(0,0,3)` or `(1,1,1)`, no tile with the vertex inside a side. -/
 theorem edge_fan_counts_n (D : CongruentRegionDissection N) [HasFansC D.toRegionDissection] (P : ConvPoly M) (hreg : D.region = P.carrier)
     (idx : Fin N → Equiv.Perm (Fin 3)) (hidxA : ∀ i v, D.model.angleAt (idx i v) = (D.tile i).angleAt v) (hregc : ∀ X, cnt D idx X 0 = cnt D idx X 1) (i : Fin M) (hnorm : ∀ V : Plane, (∃ j k, (D.tile j).pts k = V) → (∃ t : ℝ, 0 < t ∧ t < 1 ∧ V = (1 - t) • P.v i + t • P.v (i + 1)) → cnt D idx V 0 = 1 ∧ cnt D idx V 1 = 1 ∧ cnt D idx V 2 = 1) {t : ℝ} (ht0 : 0 < t) (ht1 : t < 1) {V : Plane}
     (hV : V = (1 - t) • P.v i + t • P.v (i + 1)) (hvert : ∃ j k, (D.tile j).pts k = V) :
@@ -89,8 +89,8 @@ theorem edge_fan_counts_n (D : CongruentRegionDissection N) [HasFansC D.toRegion
 
 
 
-/-- **The local data at a side vertex, `Γ_c` version.**  `V` in the relative interior of the edge `i` (`γ = π/3`, no edge of `Γ_c` starts at `V` because `V` is a boundary point):
-a three-tile fan; either the three types at `V` are distinct, or all three corners at `V` are `γ` (the exceptional vertex `3γ = π`); the first sides on the two inner rays have the
+/-- **The local data at a side vertex, `Γ_c` version.**  `V` in the relative interior of the edge `i` (general `γ` under the normality hypothesis, no edge of `Γ_c` starts at `V` because `V` is a boundary point):
+a three-tile fan; either the three types at `V` are distinct, or all three corners at `V` are `γ` (the exceptional vertex `3γ = π`, excluded by the normality hypothesis, so this branch is vacuous); the first sides on the two inner rays have the
 same `c`-status. -/
 theorem edge_vertex_data_n (D : CongruentRegionDissection N) [HasFansC D.toRegionDissection] (P : ConvPoly M) (hreg : D.region = P.carrier)
     (idx : Fin N → Equiv.Perm (Fin 3)) (h : CaseC D idx) (i : Fin M) (hnorm : ∀ V : Plane, (∃ j k, (D.tile j).pts k = V) → (∃ t : ℝ, 0 < t ∧ t < 1 ∧ V = (1 - t) • P.v i + t • P.v (i + 1)) → cnt D idx V 0 = 1 ∧ cnt D idx V 1 = 1 ∧ cnt D idx V 2 = 1) {t : ℝ} (ht0 : 0 < t) (ht1 : t < 1) {V : Plane}

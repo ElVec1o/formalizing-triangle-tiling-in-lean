@@ -1,4 +1,4 @@
--- Draft/HalfTurnR3R4Glue.lean — the GEOMETRIC glue of room HB's R3 and R4, STATED.
+-- Draft/HalfTurnR3R4Glue.lean — the GEOMETRIC glue of work item HB's R3 and R4, STATED.
 -- NOTE 2026-09-30 (audit): the `sorry`s in this file (see below) are NOT in the dependency cone of
 -- `theorem_H_real`/`theoremP_6`; the chain uses the `*Real` re-proofs (kernel-checked: no sorryAx).
 -- Statements below that say 'inherits sorryAx' refer to the glue-based versions only.
@@ -9,7 +9,7 @@
 -- `dist_self_add_unit`); nothing else in them is claimed proved.  The two ASSEMBLY
 -- theorems (`r3_assembly`, `r4_figure_at_pprime`) are proved from the glue + the arithmetic of
 -- Draft/HalfTurnR3R4.lean + corpus; their `#print axioms` shows `sorryAx` inherited from the glue —
--- they check that the glue composes to the room's conclusions, and are NOT proofs of R3 / R4.
+-- they check that the glue composes to the work item's conclusions, and are NOT proofs of R3 / R4.
 -- Not imported by All.lean.
 --
 -- Build: Draft/HalfTurnR3R4 and Draft/TraceCovering have no olean in .lake; compile them to scratch

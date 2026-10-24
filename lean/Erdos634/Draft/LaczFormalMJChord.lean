@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalMJCover
 /-!
 # Lattice chords: interior, exit from the target, edges of cells
 
-Erdős #634, base-`β` band, rule `M(j)`.  Credit: AI assistant (item 3, band program), Beeson–Roșu, Beeson,
+Erdős #634, base-`β` band, rule `M(j)`.  Credit: the AI assistant (item 3, band program), Beeson–Roșu, Beeson,
 Laczkovich (chord covers), Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 For lattice points `P = pt x1 y1`, `G = pt x2 y2` of an `LFrame`:

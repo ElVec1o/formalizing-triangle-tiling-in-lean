@@ -1,5 +1,5 @@
 -- Draft/CaseACorF.lean — CASE A, node A6: **Corollary F (finite residue)** of Lemma S
--- ((private working notes, not included) P2, l.575; Lean vocabulary l.855–880).
+-- (internal working notes P2, l.575; Lean vocabulary l.855–880).
 --
 --   For n ∈ {21, 28, 42, 66} and every a with a_j ≥ 1, Σ a = n, gcd(a) = 1:  R(a) = R₀(a).
 --

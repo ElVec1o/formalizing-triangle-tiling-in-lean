@@ -1,5 +1,5 @@
 -- Draft/RowWallInduction.lean — RW(j), THE ROW-WALL LEMMA, for real `m = 1` dissections: the
--- hypothesis `C(j,m)` exactly as the paper states it ((private working notes, not included) S1;
+-- hypothesis `C(j,m)` exactly as the paper states it (internal working notes S1;
 -- proof_H_empty.md §5.5), and its impossibility by strong induction on `j` and induction on `m`,
 -- assembled from the local steps of Draft/RowWallLocal.lean.  Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).
 --

@@ -5,7 +5,7 @@ Draft/SideRunGK.lean -- written 14 October 2026.  UNAUDITED.  In `AllThreshold`.
 The general-member counterpart of the second half of `Draft/SideRunK.lean`: **the claim `K(s', j0)` for every coprime member
 `(e, f)`**, by induction on the size `s' − j0`, and the run lemma `L_k`.  Paper: Theorem `thm:siderunall`, "Statement
 `K(s', j0)`", "Proof of `K(s', j0)`" (sizes 1 and `n ≥ 2`, items (1)-(4)) and the "Run lemma `L_k`";
-(private working notes, not included)
+internal working notes.
 
 CONTENTS.
 * `CtxG.K3G_clamp_row`: `K3G_clamp` at the height `j0 + 1` written with the real `(j0 : ℝ) + 1`.

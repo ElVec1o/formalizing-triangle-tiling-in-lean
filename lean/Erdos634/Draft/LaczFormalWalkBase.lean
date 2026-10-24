@@ -4,7 +4,7 @@ import Erdos634.Draft.LaczFormalGraphLocal
 /-!
 # Walks along a side of the target: parameters, adjacency, one step per tile
 
-Erdős #634, base-`β` band.  Credit: Laczkovich (DCG 48 (2012), Sect. 4: the walk along a side), AI assistant
+Erdős #634, base-`β` band.  Credit: Laczkovich (DCG 48 (2012), Sect. 4: the walk along a side), the AI assistant
 (item 3), Beeson–Roșu, Beeson, Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 `WalkT D d X Y L` (LaczFormalGraphWalk) is the list of tile steps along a side.  Here, for a side

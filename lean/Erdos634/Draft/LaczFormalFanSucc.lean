@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalGraphExt
 /-!
 # The successor sector in a vertex fan (reusable form)
 
-Erdős #634, band program, rule W2 (`PROOF_W2.md`).  Credit: AI assistant (item 3, band program), Laczkovich (DCG 48
+Erdős #634, band program, rule W2 (`PROOF_W2.md`).  Credit: the AI assistant (item 3, band program), Laczkovich (DCG 48
 (2012), Sect. 4: the fan of angular domains at a vertex), Beeson–Roșu, Beeson, Paliy.  UNAUDITED.
 
 For any vertex `V` of any dissection and its uniform fan `F : ExtFan D V κ` (tiles through `V` plus the virtual

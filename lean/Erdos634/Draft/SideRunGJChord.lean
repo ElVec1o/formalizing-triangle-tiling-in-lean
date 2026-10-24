@@ -3,7 +3,7 @@ Draft/SideRunGJChord.lean -- written 14 October 2026.  UNAUDITED.  In `AllThresh
 plan for `thm:cornerrun` (piece 1): the ℓ-CHORD PRINCIPLE WITH (K1) AT AN ARBITRARY ROW `j*`.
 
 Paper: Theorem `thm:cornerrun`; the proof uses the statement `K(s', j0)` with (K1) at `0 ≤ j* ≤ j0` ("the general form is needed for
-Theorem `thm:cornerrun`, and the proof is the same"); (private working notes, not included), Section on Theorem C.
+Theorem `thm:cornerrun`, and the proof is the same"); internal working notes, Section on Theorem C.
 
 ====================================================================================================================================
 STEP 0.  PLAN FOR `thm:cornerrun` AND `cor:thickw` (written after reading the whole paper proof of both, lines 3940-4400 of
@@ -26,17 +26,17 @@ FINDINGS THAT DECIDE THE PLAN.
     `p(0,j*)` (length `a` or `c`) would be one of the pieces, against Lemma A1.  So the clamp of (K1) is NOT used, and the
     hypothesis `hch` (open chord interior to Δ) is the same as for `j* = 0`.  This is `chordJ` below.
 
-DECISION ON HOW (K1) WITH `j* > 0` ENTERS.  Option (b) of the coordinator's list, with the interface made abstract:
+DECISION ON HOW (K1) WITH `j* > 0` ENTERS.  Option (b) of the project's list, with the interface made abstract:
     `CtxJ D e f α β γ L ax ay ε x js` := `CtxBase` (= `SetupG` + orientation) + the ℓ-chord principle for `j > js` as a field (`hchord`,
     the `False`-form of `chordG`).  `CtxJ.of_ctxG : CtxG → CtxJ (js = 0)` and `CtxJ.of_K1J : (K1 at js, in the paper's form) → CtxJ js`.
     The three call sites are re-proved for `CtxJ` with the extra hypothesis `js <= j` (and the recursion threads `js` through).
-DECISION ON DUPLICATION (taken 14 October 2026 by the coordinator): option (R).  The 21 lemmas that use only `C.S`, `C.e2`,
+DECISION ON DUPLICATION (taken 14 October 2026 by the project): option (R).  The 21 lemmas that use only `C.S`, `C.e2`,
     `C.seg_intG` were moved from `namespace CtxG` to `namespace CtxBase` (`structure CtxBase := (S, hε)`, `CtxG extends CtxBase`,
     `CtxJ extends CtxBase`) in the files `SideRunGChord/ChordB/Row/RowB/K` without changing any statement; the call sites `C.row_stepG`
     need no change (dot notation finds the parent namespace).  So only `rowG`, `noNG`, `K_allG`, `run_diesG` are re-proved over
     `CtxJ` (modules J3, J4), with the `js = 0` statements re-derived as corollaries.
 
-MODULES (estimated lines; each built by (private working notes, not included), ~5 min).
+MODULES (estimated lines; each built by `code/a build script, ~5 min).
   J1  SideRunGJChord      ~330   THIS FILE: `K1J`, `chordJ`, `CtxJ`, `phiJ`, `of_K1J`, `of_ctxG`.
   J2  (not needed under (R))
   J3  SideRunGJRow        ~280   `AGJ`, `rowJ` (js <= j), `rowG_via_J`.

@@ -1,5 +1,5 @@
 -- Draft/FluxE2Pi3Row8Mirrors.lean — ROW 8, "Lemma W for F3′ and F4′"
--- ((private working notes, not included) §3, "The mirrors F3′ and F4′ are the same
+-- (internal working notes §3, "The mirrors F3′ and F4′ are the same
 -- with x and y swapped").  Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
 --
 -- F3′ = (β, 2β, 3α) — F3 with α↔β (a↔b in the side formulæ):

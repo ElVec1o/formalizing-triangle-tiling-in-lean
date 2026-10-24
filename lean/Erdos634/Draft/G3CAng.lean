@@ -1,4 +1,4 @@
--- Draft/G3CAng.lean — G3C (room FINISH, seat HILBERT). UNAUDITED. No sorry/native_decide/axioms.
+-- Draft/G3CAng.lean — G3C (work item FINISH, seat HILBERT). UNAUDITED. No sorry/native_decide/axioms.
 -- Generic angle/side bookkeeping for lattice certificates (G3CCert) and the 2π/3 / π/3 tile data.
 import Erdos634.Draft.G3CCert
 import Erdos634.Draft.FluxPaperWitness

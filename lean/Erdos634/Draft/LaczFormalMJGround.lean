@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalMJTile
 /-!
 # Heights, the ground below a level, and the junction tiles (rule `M(j)`)
 
-Erdős #634, base-`β` band, rule `M(j)`.  Credit: AI assistant (item 3, band program), Beeson–Roșu, Beeson,
+Erdős #634, base-`β` band, rule `M(j)`.  Credit: the AI assistant (item 3, band program), Beeson–Roșu, Beeson,
 Laczkovich, Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 * `ht z`: the lattice height of a point (`ht (pt x y) = y`).  `Below ρ i`: all vertices of tile `i` have height `≤ ρ`.

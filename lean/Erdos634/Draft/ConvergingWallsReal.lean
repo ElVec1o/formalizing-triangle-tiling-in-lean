@@ -1,6 +1,6 @@
 -- Draft/ConvergingWallsReal.lean — CW(ℓ_j, m_k), THE CONVERGING WALLS, for REAL `m = 1`
 -- dissections in the apex frame, in every regime (no relation between `j` and `k`; c-seed at `kV`):
--- the statement of (private working notes, not included) §1.1 (review record R1–R3; proof_H_empty.md §5.9),
+-- the statement of internal working notes §1.1 (review record R1–R3; proof_H_empty.md §5.9),
 -- proved by its nested induction (outer strong induction on `j`, inner march over the levels),
 -- from the local steps of Draft/ConvergingWallsLocal.lean.  Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).
 --
@@ -11,7 +11,7 @@
 -- ORDER, both sound and both stated where used:
 -- (i) (B4) PROP is not used: the half-turns across `σ_{N+1}` are found by marching FROM the `ℓ_j`
 --     end (as RW's `row_step` marches from the `L_j` end): at `Y` the band straddle leaves `β`, at
---     each later junction the previous half-turn's `γ` leaves no room for the mirror's `γ`
+--     each later junction the previous half-turn's `γ` leaves no space for the mirror's `γ`
 --     (`interior_card_eqs`).  This is the contrapositive of the paper's "mirrors drift to the ℓ_j
 --     end, where only β is left".
 -- (ii) The exit terminal (T2, level `L*(k)`) needs no separate proof: a present tile has its

@@ -1,5 +1,5 @@
 -- Draft/FluxWitness.lean — NON-VACUITY WITNESS and NEGATIVE CONTROL for `Dissection.flux_cancel`
--- (Draft/FluxCancel.lean).  Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).  Design: (private working notes, not included) §5.
+-- (Draft/FluxCancel.lean).  Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).  Design: internal working notes §5.
 --
 -- * Every hypothesis of `flux_cancel` is exhibited on the REAL kernel-checked 44-tiling
 --   `Tiling44Bridge.dissection` (target `(16,16,22)·8`, 44 copies of `(2,3,4)·8`) with the nonlinear

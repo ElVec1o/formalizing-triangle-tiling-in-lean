@@ -98,7 +98,7 @@ The eight kernel-certified `(1,2)`-family tilings (`Tiling44` = `N44B`, `N44C`, 
 equation they use — `c = 2a`, `2b = 3a`, `2b = a+c`, `3c = 4b`, `a+2b = 2c` — is a relation whose
 value at general `(e,f)` factors as `(unit)·(f−2e)·(positive)`.  All of them vanish exactly on
 `f = 2e`, i.e. on the member `(1,2)` and nowhere else: **the certified seed complexes are
-`(1,2)`-degenerate and transfer to no other member.**  (Sweep: (private working notes, not included).) -/
+`(1,2)`-degenerate and transfer to no other member.**  (Sweep: `code/interface_census.py`.) -/
 
 /-- `v₁ = (f, 0, −e)` is a relation: `f·a − e·c = 0`. -/
 theorem rel_v1 (e f : ℤ) : f * (e * f) - e * f ^ 2 = 0 := by ring
@@ -249,7 +249,7 @@ theorem add_count (m1 m2 N : ℤ) :
 
 /-- The connecting parallelogram is a whole `a × c` grid when `f ∣ m₁`: its base `m₁·(e·N₁)` is
 `s·N₁` whole `a`-edges and its slant `m₂·f³` is `m₂·f` whole `c`-edges. -/
--- CONTENT-FREE ((private working notes, not included), 2026-08-25): this statement asserts nothing --
+-- CONTENT-FREE (code/trivia_audit.py, 2026-08-25): this statement asserts nothing --
 -- rearrangement only (commutativity/associativity).
 -- Kept for its docstring's exposition; it carries no mathematical content and must not be
 -- cited as evidence that the surrounding claim is established.

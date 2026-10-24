@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalFanSucc
 /-!
 # Fans at a vertex: arms of a tile sector, the side fan with its direction, tiles at a boundary vertex
 
-Erdős #634, rule W2.  Credit: AI assistant (item 3, band program), Laczkovich (DCG 48 (2012), Sect. 4), Beeson–Roșu,
+Erdős #634, rule W2.  Credit: the AI assistant (item 3, band program), Laczkovich (DCG 48 (2012), Sect. 4), Beeson–Roșu,
 Beeson, Paliy.  UNAUDITED.
 
 * `arms_of_cross`: a tile sector at a vertex of the tile has the two edge vectors as rays, ordered by the sign of the

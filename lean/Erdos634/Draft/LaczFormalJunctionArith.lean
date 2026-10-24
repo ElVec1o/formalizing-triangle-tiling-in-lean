@@ -4,7 +4,7 @@ import Mathlib.Tactic
 # Band junction rules: the pure arithmetic (Erdős #634, base-`β` band)
 
 Formalizes the arithmetic facts used in the hand proof of the band junction rules
-((private working notes, not included), audit `AUDIT_C1.md`).  Credit: AI assistant (the band
+(internal working notes, audit internal working notes).  Credit: the AI assistant (the band
 lemma / item-3 proposal and the C1/C2/C3 observations), Beeson–Roșu (base-`β` tiles and band
 grammar), Beeson, Laczkovich, Paliy.
 
@@ -126,8 +126,9 @@ def checkBand : Bool :=
 
 #eval checkNotDvd
 #eval checkBand
-theorem checkNotDvd_true : checkNotDvd = true := by native_decide
+theorem checkNotDvd_true : checkNotDvd = true := by decide +kernel
 
+#print axioms checkNotDvd_true
 #print axioms a_not_dvd_b
 #print axioms cover_unique
 #print axioms band_a_lt_b

@@ -1,4 +1,4 @@
--- Draft/FluxDRow11.lean — ROW 11, THEOREM R11 ((private working notes, not included)
+-- Draft/FluxDRow11.lean — ROW 11, THEOREM R11 (internal working notes
 -- §§3.2–3.4, P2): on the base-α target `(α, α, α + 2β)`, an `N`-tiling (any `N`) by the
 -- `3α + 2β = π` tile with `α ∉ ℚπ` (reflections allowed, not necessarily edge-to-edge) has a
 -- rational tile, `a/c ∈ ℚ`.  Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).

@@ -1,5 +1,5 @@
--- Draft/HalfTurnR3R4.lean — the ARITHMETIC of room HB's results R3, R4, P31 and the moderator's
--- (M)₂ step ((private working notes, not included) R3, R4, P31, P33; (private working notes, not included) S2/S4/S5,
+-- Draft/HalfTurnR3R4.lean — the ARITHMETIC of work item HB's results R3, R4, P31 and the moderator's
+-- (M)₂ step (internal working notes R3, R4, P31, P33; internal working notes S2/S4/S5,
 -- report_neighbourhoods.md S1/S5/S6, moderator/report.md §3).  Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).
 -- Everything here is proved (no `sorry`).  The geometric glue is STATED, sorry-bodied, in
 -- Draft/HalfTurnR3R4Glue.lean; nothing here depends on it.
@@ -17,7 +17,7 @@
 --     window `[0, f·b)` is not in the corpus (grep "b-pinning", "same number of b").
 --   * the angle bridge (real angle sums → integer counts) = `Geometry.vertex_multiplicities`.
 --   * sharpness of the pinning window at `x = f·b`     = `Inflation.b_side_alt_word_at_f`.
--- Not found in the corpus ((private working notes, not included), 2026-09-23): "d*", "(-e^2) mod f", "2a − c",
+-- Not found in the corpus (code/novelty_check.sh, 2026-09-23): "d*", "(-e^2) mod f", "2a − c",
 -- "f(2e − f)", "pure chain", "first common junction".
 import Erdos634.Inflation
 import Erdos634.WallStraddle
@@ -349,7 +349,7 @@ theorem r3_member_hyps_satisfiable :
 
 /-- **`d* < b` is necessary** — every other hypothesis of `r3_kill` holds at `(4,7)` (`N = 131`,
 `a,b,c = 28,33,49`, `n = 4`, `d* = 35 ≥ b`): near `c⁴·b`, far `b·c⁴`, `x₀ = 229 ≤ f·b = 231`
-(the room's surviving c- and a-piercer value).  And the at-base case alone is not the obstruction there:
+(the work item's surviving c- and a-piercer value).  And the at-base case alone is not the obstruction there:
 `229 < 231`. -/
 theorem r3_dstar_hyp_necessary :
     Nat.Coprime 4 7 ∧ 33 + 4 ^ 2 = 7 ^ 2 ∧ nStar 7 33 = 4 ∧ dStar 7 33 = 35 ∧ ¬ dStar 7 33 < 33 ∧
@@ -640,7 +640,7 @@ theorem alpha_flanks_exceed_a {e f b : ℕ} (hef : e < f) (hab : e * f < b) :
   rw [sq]; exact Nat.mul_lt_mul_of_pos_right hef hf
 
 /-- Witnesses for P31's threshold both ways: `(3,5)` has `a = 15 < b = 16`; `(7,10)` has
-`a = 70 > b = 51` (P31 silent there, the room's `(7,10)` β-piercer kill is engine-only). -/
+`a = 70 > b = 51` (P31 silent there, the work item's `(7,10)` β-piercer kill is engine-only). -/
 theorem p31_threshold_witnesses : 3 * 5 < 16 ∧ ¬ (7 * 10 < 51) := by norm_num
 
 /-! ## §4 Witnesses for the remaining conditionals (vacuity rule) -/

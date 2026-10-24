@@ -4,7 +4,7 @@ import Erdos634.Draft.LaczFormalBandLemma
 /-!
 # B1 from the walk: the counts `(0, Me, 2Me)` of the base word
 
-Erdős #634, base-`β` band.  Credit: AI assistant (item 3, band program; Band Lemma and Prop. B1), Beeson–Roșu
+Erdős #634, base-`β` band.  Credit: the AI assistant (item 3, band program; Band Lemma and Prop. B1), Beeson–Roșu
 (Lemmas 28, 30, 34), Beeson, Laczkovich, Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 * `total_eq_counts`: the length of a word of tokens is `#a·a + #b·b + #c·c`.

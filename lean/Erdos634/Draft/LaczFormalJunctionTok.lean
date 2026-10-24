@@ -4,10 +4,10 @@ import Erdos634.Draft.LaczFormalJunctionRev
 /-!
 # Band junction rules S, E, I, Im at the level of tokens
 
-Erdős #634, base-`β` band.  Credit: AI assistant (band lemma / item-3 proposal), Beeson–Roșu, Beeson,
+Erdős #634, base-`β` band.  Credit: the AI assistant (band lemma / item-3 proposal), Beeson–Roșu, Beeson,
 Laczkovich, Paliy.
 
-## Token semantics (read from (private working notes, not included))
+## Token semantics (read from `rust/wordwalk_v2_1_20261020/src/gram.rs`)
 
 The census words are lists of tokens `xYZ` read **left to right along the base** of the isosceles
 target (`gram.rs`: `ttok`, `TYPE`).  Angle indices `A,B,G = 0,1,2` (`α,β,γ`), side indices
