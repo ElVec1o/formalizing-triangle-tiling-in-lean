@@ -2,6 +2,8 @@
 
 Author: Vico Bonfioli. Version 3.0 (a snapshot of 2026-10-26; version 4.0, after a final rebuild and a re-audit, is planned).
 
+Archived on Zenodo: this version doi:10.5281/zenodo.23671483; all versions (concept DOI) doi:10.5281/zenodo.23624586; previous version 2.0 doi:10.5281/zenodo.23624587.
+
 A Lean 4 / Mathlib formalization of results on tilings of polygons and triangles by congruent (and similar)
 triangles, mostly from the work of M. Laczkovich, M. Beeson, Beeson–Roșu, Beeson–Zhang, Zhang and
 Snover–Waiveris–Williams. It grew out of work on Erdős problem 634 (can a triangle be cut into N congruent
