@@ -1,18 +1,18 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 title: "Formalizing triangle tiling in Lean"
-version: "2.0"
-date-released: "2026-10-25"
-doi: "10.5281/zenodo.23624587"
+version: "3.0"
+date-released: "2026-10-26"
 authors:
   - family-names: Bonfioli
     given-names: Vico
 abstract: >-
   Lean 4 / Mathlib formalization of results on tilings of polygons and triangles by congruent and similar
-  triangles (Laczkovich, Beeson, Beeson-Zhang, Zhang, Snover-Waiveris-Williams), with coverage tables and
+  triangles (Laczkovich, Beeson, Beeson-Rosu, Beeson-Laczkovich-Zhang, Beeson-Zhang, Zhang, Snover-Waiveris-Williams), with coverage tables and
   a document of printed gaps found while formalizing. Nine statements of Laczkovich carry the label
   VERIFIED (internal); all checks behind the label were made inside the project, and all theorems are
-  unaudited by anyone outside the project.
+  unaudited by anyone outside the project. Version 3.0 adds, without new labels, the Laczkovich 1995 constructions
+  and the Beeson-Rosu and Beeson-Laczkovich-Zhang (Erdos 633) formalizations.
 keywords:
   - triangle tiling
   - Lean 4

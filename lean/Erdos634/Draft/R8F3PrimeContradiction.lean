@@ -2,7 +2,7 @@
 -- and F3PrimeData target (angles β, 2β, 3α; sides νc², νc(2a+b), 3νa(a+b)).
 -- This is the a↔b mirror of R8F3Contradiction.
 --
--- ZERO sorry.  Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- ZERO sorry.  Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 
 import Erdos634.Draft.FluxPaper
 import Erdos634.Draft.FluxE2Pi3Row8Mirrors

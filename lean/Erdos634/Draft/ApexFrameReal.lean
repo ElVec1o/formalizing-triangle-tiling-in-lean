@@ -10,7 +10,7 @@
 -- the mismatch ray r).  All proofs are one-line compositions; nothing here is new mathematics.
 --
 -- Build (scratch oleans; never .lake): ApexPlacement, ApexLegWord, TileIdent oleans in $S, then
---   lake env bash -c 'LEAN_PATH=$S:$LEAN_PATH lean Erdos634/Draft/ApexFrameReal.lean'
+--   Build only via the build script
 import Erdos634.Draft.ApexLegWord
 import Erdos634.Draft.TileIdent
 

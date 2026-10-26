@@ -1,5 +1,5 @@
 -- Draft/WtoDeltaF.lean — L7 of internal working notes §3: W_m  ->  Delta_m for general f.  UNAUDITED.
--- Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 --
 -- FRAME AND DEFINITION OF Delta_m (worked out here; differs from the scope-plan sketch).
 --   Phi_f(s,t) = s g1 + t g2, |g1|=|g2|=1, g1.g2 = 1/(2f);  A = f(f^2-1), B = 2f^2-1, C = 3f^2-1.

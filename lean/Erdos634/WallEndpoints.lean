@@ -439,3 +439,5 @@ theorem chain_endpoints {N : ℕ} (hN : 0 < N) (D : Dissection N) (g : Plane →
     exact ⟨i, hi, hie⟩
 
 end Erdos634.WallEndpoints
+
+-- NOTE 2026-10-26 (audit-fix pass; comment only, UNAUDITED wording): (CH8 N11) The header cites `BaseChain.base_chain_consecutive_meet` as 'vacuous as stated' (recorded 2026-09-10); that theorem is VACUOUS and unused (see the CH1 N5 note at the end of BaseChain.lean).

@@ -1,6 +1,6 @@
 -- Draft/LaczFormalRGWalk2.lean -- S4 of PLAN_THM21: the WALK of tiles along an edge of a convex polygon (the division X = U_0, U_1, .., U_k = Y of the side XY into tile sides;
 -- Laczkovich DCG 48 (2012), Sect. 4), for a dissection of the polygon: `side_walk_exists_poly`.  Every polygon vertex is a vertex of a tile (`poly_vertex_is_tile_vertex`).
--- UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Sect. 4, Lemma 4.3), Beeson, Beeson-Zhang; port of LaczFormalGraphWalk.side_walk_exists.
+-- AUDITED 2026-10-26 (CH6 full read, no defect; was UNAUDITED).  Credit: Laczkovich (DCG 48 (2012), Sect. 4, Lemma 4.3), Beeson, Beeson-Zhang; port of LaczFormalGraphWalk.side_walk_exists.
 import Erdos634.Draft.LaczFormalRGBdy3
 import Erdos634.Draft.LaczFormalRGWalk
 import Erdos634.PinPlumbing

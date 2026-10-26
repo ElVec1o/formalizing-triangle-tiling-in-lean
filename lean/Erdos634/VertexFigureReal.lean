@@ -406,3 +406,5 @@ theorem apex_figure_real {α β γ : ℝ} (hγ : γ = 2 * α + β) (hrel : 3 * �
   omega
 
 end Erdos634.VertexFigureReal
+
+-- NOTE 2026-10-26 (audit-fix pass; comment only, UNAUDITED wording): (CH8 N2) The header still advertises `vertex_multiplicities_real` as 'the missing passage'. The theorem (:55) is VACUOUS (existential; (0,0,0,1) satisfies it; ZZVacuityProbe) and has no consumer. Use `boundary_multiplicities_cards` / `interior_multiplicities_cards`; the `*_real` existentials (also `interior_multiplicities_real`, :170) are kept for the record only. In-place docstring/name edits are deferred because they change this module's olean and force a rebuild of ~3,850 dependents.

@@ -1,6 +1,6 @@
 -- Draft/RAArith.lean — arithmetic core of Theorem R-A (S5): `N (f+e) = K² (f−e)` with `N` prime
 -- gives `f² − e² = N σ²` and `(f−e) K = N σ` (the paper's `k = pσ`, `f²−e² = pσ²`).
--- Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 import Mathlib
 
 namespace Erdos634.Draft.RAArith

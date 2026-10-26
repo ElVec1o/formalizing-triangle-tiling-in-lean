@@ -1,7 +1,7 @@
 -- Draft/WFrame.lean — skew coordinates for the W-frame of the (1,2) cevian family (7m^2):
 -- Phi(s,t) = s*g1 + t*g2, g1 = (8,0) (cevian direction), g2 = (2, 2*sqrt15) (base direction);
 -- |g1| = |g2| = 8 and g1.g2 = 16 (cos = 1/4 = cos(alpha+beta)).  Tile (2,3,4) has sides (16,24,32).
--- Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 import Erdos634.Draft.CollarParam
 
 open scoped Classical

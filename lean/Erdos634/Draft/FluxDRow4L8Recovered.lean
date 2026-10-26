@@ -1,13 +1,13 @@
 -- Draft/FluxDRow4L8Recovered.lean — RECOVERY (2026-09-26) of the pre-P88 Draft/FluxDRow4L8.lean
--- (built 2026-09-24 by an internal job, overwritten 2026-09-26 11:04, EVIDENCE P88).
--- Reconstructed byte-for-byte by replaying that job's recorded Write (transcript line 589) and its
+-- (built 2026-09-24 by subagent a05297c391d16a52e, overwritten 2026-09-26 11:04, EVIDENCE P88).
+-- Reconstructed byte-for-byte by replaying that AI reader's recorded Write (transcript line 589) and its
 -- five python edits + one sed (lines 599-632) from its session transcript; final state 631 lines,
 -- same 18 declaration names as the surviving 2026-09-24 axiom log. Only this comment block is new.
 -- Existence check before writing: `ls -la` → No such file; not in All.lean.
 -- Formalization debt on a paper-level-PROVED result; not /goal progress. Not in All.lean.
 -- Draft/FluxDRow4L8.lean — ROW 4, L8's `{a, c}` HALF (internal working notes §3 "L8,
 -- Leg = {a, c}") on a real `CongruentDissection`, with L1's corner figures at `A` and `B`.
--- Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 --
 -- * `Row4.fig_arith` (L1's arithmetic): `Pα + Q(π−3α) + R·2α + Sπ + T·2π = jπ + kα` with `α ∉ ℚπ`
 --   forces `Q + S + 2T = j`, `P − 3Q + 2R = k`.

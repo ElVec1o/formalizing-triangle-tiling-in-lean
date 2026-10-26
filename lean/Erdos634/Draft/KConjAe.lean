@@ -16,7 +16,7 @@
 -- then give covering and disjoint interiors exactly.  Orientation: no sign bookkeeping is needed —
 -- the dets enter only through |det| (see the header of Draft/KConjLemmaK.lean for the relation to
 -- the paper's ε, ε_ABC).
--- Formalization debt on a paper-level PROVED node; NOT /goal progress.  Imported into All.lean (All.lean:678); on the theoremP_6 closure (UNAUDITED).
+-- Formalization debt on a paper-level PROVED node; NOT /goal progress.  Imported into All.lean (All.lean); on the theoremP_6 closure (UNAUDITED).
 -- H59: no parameter pair (e, f) is evaluated here.
 import Erdos634.Draft.KConjField
 import Erdos634.Draft.KMomentDet

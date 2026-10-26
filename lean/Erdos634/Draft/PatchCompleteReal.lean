@@ -2,7 +2,7 @@
 -- the repaired kill order of review2_R8S4), R9 (Π(k) → Π(k+1) after L_c) and S5 + S5-M (the pure-chain
 -- end), for REAL `m = 1` dissections in the apex frame.  Statements of record:
 -- internal working notes §§5.11, 5.12, 5.13, the appended review record ("S4 ORDERING
--- REPAIR", review2_R8S4; review2_S5).  Imported into All.lean (Erdos634/All.lean:430).
+-- REPAIR", review2_R8S4; review2_S5).  Imported into All.lean (Erdos634/All.lean).
 --
 -- Build (scratch oleans; never .lake): RowLineP2Real olean in $S, then
 --   lake env bash -c 'LEAN_PATH=$S:$LEAN_PATH lean Erdos634/Draft/PatchCompleteReal.lean'

@@ -89,3 +89,5 @@ theorem mapTri_mapTri_interiors_disjoint {T U : Tri} (e f : Plane ≃ᵃ[ℝ] Pl
   mapTri_interiors_disjoint f (mapTri_interiors_disjoint e h)
 
 end Erdos634.DissectionMap
+
+-- NOTE 2026-10-26 (audit-fix pass; comment only, UNAUDITED wording): (CH1 N8) The 'STALE HEADER, CORRECTED 2026-09-07' paragraph in the header is itself historical (it records a rediscovery trap now closed: `Subdivision.ladderDissection`, `Ladder.ladder` VERIFIED). Harmless; deletion deferred (olean cascade, ~3,950 dependents).

@@ -2,10 +2,10 @@
 -- Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).
 --
 -- Build (scratch oleans; never .lake; `$S` a full scratch copy of the corpus oleans):
---   lake env lean -o $S/Erdos634/Draft/TraceCovering.olean Erdos634/Draft/TraceCovering.lean
---   lake env bash -c 'LEAN_PATH=$S:$LEAN_PATH lean -o $S/Erdos634/Draft/HalfTurnR3R4Glue.olean Erdos634/Draft/HalfTurnR3R4Glue.lean'
---   lake env bash -c 'LEAN_PATH=$S:$LEAN_PATH lean -o $S/Erdos634/Draft/HalfTurnR3R4Order.olean Erdos634/Draft/HalfTurnR3R4Order.lean'
---   lake env bash -c 'LEAN_PATH=$S:$LEAN_PATH lean Erdos634/Draft/TileIdent.lean'
+--   Build only via the build script
+--   Build only via the build script
+--   Build only via the build script
+--   Build only via the build script
 -- (HalfTurnR3R4, NearBaseVertex, NearBase, NearBaseKill, NearBaseBridge, CornerAdjacency oleans as
 -- recorded in those files' headers.)
 import Erdos634.Draft.HalfTurnR3R4Order

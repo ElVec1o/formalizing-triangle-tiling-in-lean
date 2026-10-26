@@ -3,7 +3,7 @@
 -- INTERIOR (non-corner) vertex P of the dissection, the same conjugation argument gives: with x'(k) the conjugate angle vector of the tile, the tile
 -- corners at P satisfy  sum_l cnt_P(l) x'(k)_l  in {1, 2}.  Proof: the conjugated tiles form a genuine dissection E of the conjugated target
 -- (`phiDissection`, as in `lemmaK`), whose tiles have angles pi x'(m)_l and whose incidences are those of D; apply the vertex-sum lemma to E at P.
--- UNAUDITED.  Credit: Laczkovich (conjugate tilings; Lemma 9); the extension to interior vertices is ours.
+-- Read in full 2026-10-26 (audit CH4 N9), no defect; was UNAUDITED.  Credit: Laczkovich (conjugate tilings; Lemma 9); the extension to interior vertices is ours.
 import Erdos634.Draft.LaczFormalCondE2
 
 open Complex

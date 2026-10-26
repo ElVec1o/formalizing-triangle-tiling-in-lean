@@ -7,7 +7,7 @@
 --   * top: ONE slab of height a=f²-1, made of a B-bricks (width F) across width a·F: height a,
 --     2(f²-1) tiles.   Total height f²+(f²-1)=2f²-1; total tiles 2f²+2(f²-1)=2(2f²-1)  ✓.
 -- f=2: bottom 2 rows of two 3x2 bricks (8 tiles), top 3 bricks 2x3 (6 tiles): 14 = 2(2*4-1)  ✓.  UNAUDITED.
--- Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 import Erdos634.Draft.BrickGridF
 
 open scoped Classical

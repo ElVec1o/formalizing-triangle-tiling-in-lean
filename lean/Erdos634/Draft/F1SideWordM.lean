@@ -15,7 +15,7 @@
 --   • Rearrange to (ΣQ-N)*(b/c) + K = 0, K ∈ ℚ.
 --   • `f1_b_over_c_irrational` + `rat_coeff_unique` → ΣQ = N. ✓
 --
--- ZERO sorry.  Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- ZERO sorry.  Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 
 import Erdos634.Draft.F1AlgebraPin
 import Erdos634.Draft.F1IrrationalRatioM

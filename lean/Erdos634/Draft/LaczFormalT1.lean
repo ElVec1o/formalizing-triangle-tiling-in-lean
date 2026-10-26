@@ -5,7 +5,7 @@
 -- the first half of that proof (algebraic integer x = 2cos theta, its conjugate x', |x|,|x'| <= 2, U = x+x', W = xx' in Z)
 -- is re-run with s^2 = N; the primality step is replaced by an integer enumeration of
 -- D = U^2 - 4W = (x-x')^2 in [1,16], D non-square, D = 0,1 mod 4, both roots in [-2,2].
--- Credit: Beeson (Triangle tiling I, Lemma on rational angles), Snover-Waiveris-Williams, Niven (Mathlib).  UNAUDITED.
+-- Credit: Beeson (Triangle tiling I, Lemma on rational angles), Snover-Waiveris-Williams, Niven (Mathlib).  AUDITED 2026-10-26 (CH6 full read, no defect; was UNAUDITED).
 import Erdos634.Draft.FluxERow2Q
 import Erdos634.Draft.FluxERow2E
 

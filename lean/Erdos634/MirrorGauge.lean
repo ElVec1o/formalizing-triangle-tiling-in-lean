@@ -50,7 +50,7 @@ and implies "the first tile is chart-unreflected" also implies, through the mirr
 is chart-reflected" — so it holds **only on mixed runs**.  Establishing such a criterion for a given
 run would prove that run *is* the bad configuration, not that it is not.  In particular it is false
 on every rigid run (`mirror_invariant_fails_on_constant`) and vacuous on a one-tile run
-(`mirror_invariant_empty_at_zero`).  This is the circularity audit the project notes requires, run against a
+(`mirror_invariant_empty_at_zero`).  This is the circularity audit internal working notes requires, run against a
 whole class of proposed arguments at once rather than one at a time.
 
 So the honest statement of what remains is unchanged in content but sharpened in form: the
@@ -381,3 +381,5 @@ theorem endpointBoth_witness (n : ℕ) (hn : 1 ≤ n) :
   ⟨by simp, by simp; omega⟩
 
 end Erdos634.MirrorGauge
+
+-- NOTE 2026-10-26 (audit-fix pass; comment only, UNAUDITED wording): (CH8 N4) The header says the file 'proves that idea cannot work'. Formal content: (i) the mirror flips every tile's det/orientation, (ii) the arithmetic fact `no_global_orientation_count` (u + r = N odd, u - r = 0 => False; a trivial parity fact whose hypothesis is the assumed-determined excess), (iii) abstract predicate lemmas on words. 'No global count' is an INFORMAL scope claim, not a theorem about all area/census/Euler quantities. In-place docstring/name edits are deferred because they change this module's olean and force a rebuild of ~183 dependents.

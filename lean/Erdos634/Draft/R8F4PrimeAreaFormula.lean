@@ -4,7 +4,7 @@
 --
 -- This is the F4′-analogue of R8F4AreaFormula (F4 with a↔b).
 -- Proof: two det-sq formulas + abs_detTri_target → square-root argument.
--- ZERO sorry.  Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04) (formalization debt, part of R8ReductionStatement).
+-- ZERO sorry.  Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04) (formalization debt, part of R8ReductionStatement).
 --
 -- Key polynomial identity (hc2 : c²=a²+ab+b²):
 --   4·det(F4′)² = 3·ν⁴·a²·b²·(a+b)²·(a+2b)²

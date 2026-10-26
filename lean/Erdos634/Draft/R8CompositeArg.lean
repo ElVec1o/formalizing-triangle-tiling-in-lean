@@ -9,7 +9,7 @@
 --   Nat.Coprime num den → den | 1 → den = 1.
 --   With den=1: N = (x+num)·(2x+num), both factors ≥ 2, contradicting N prime.
 --
--- ZERO sorry.  Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- ZERO sorry.  Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 
 import Mathlib.Tactic
 

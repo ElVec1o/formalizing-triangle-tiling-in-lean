@@ -11,7 +11,7 @@
 -- Since j₁ ≠ j₂, by `tri_adjacent_edges_inter_vertex` X is a corner of the target, and
 -- `f1_no_gamma_at_corners` yields the contradiction.
 --
--- Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).  ZERO sorry.
+-- Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).  ZERO sorry.
 
 import Erdos634.Draft.F1K2Core
 import Erdos634.Draft.F1BoundaryK2

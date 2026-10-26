@@ -1,6 +1,6 @@
 -- Draft/CentroidSplit.lean — a triangle is the union of the three triangles (p_i, p_{i+1}, G) with
 -- disjoint interiors, G the centroid.  Used for the 3-tiling of the equilateral triangle.
--- Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 import Erdos634.Draft.CutGen
 import Erdos634.CellCoord
 

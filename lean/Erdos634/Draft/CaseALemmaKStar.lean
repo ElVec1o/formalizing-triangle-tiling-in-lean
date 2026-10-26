@@ -7,7 +7,7 @@
 -- K1/K2 are here *predicates on arithmetic data* (they are Lemma K's conclusion; K\* itself is a
 -- standalone arithmetic lemma and takes no dissection).  `saw`, `relSpaceInt` (R(a) with integer
 -- units, as written) are reused from CaseACorF / CaseACorFIntUnits, not redefined.
--- Formalization debt on a paper-level PROVED node; NOT /goal progress.  Imported into All.lean (All.lean:646).
+-- Formalization debt on a paper-level PROVED node; NOT /goal progress.  Imported into All.lean (All.lean).
 import Erdos634.Draft.CaseACorFIntUnits
 
 open scoped BigOperators

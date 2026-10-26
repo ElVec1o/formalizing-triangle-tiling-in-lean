@@ -123,3 +123,5 @@ theorem congruent_corner_angles_aux {T U : Tri} (h : T.Congruent U) (j j' : Fin 
   congruent_edge_lengths h j j' hjj
 
 end Erdos634.Geometry
+
+-- NOTE 2026-10-26 (audit-fix pass; comment only, UNAUDITED wording): (CH1 N7) `congruent_corner_angles_aux` (around line 160): the docstring/name speak of corner angles but the statement is the edge-length statement (an alias of `congruent_edge_lengths`). Name kept (olean cascade, ~3,970 dependents); read the statement, not the name.

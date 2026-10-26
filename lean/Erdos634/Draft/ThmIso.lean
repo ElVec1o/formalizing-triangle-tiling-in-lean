@@ -1,7 +1,7 @@
 -- Draft/ThmIso.lean — Partial formalization toward `thmIso : ThmIsoStatement` (C10, thm:iso).
 -- This file proves three sub-lemmas (det formula for the model, det formula for the base-α target,
 -- and the area identity N·b = μ²·(a+2b)) using ZERO sorry, ZERO native_decide.
--- Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04). Formalization debt; NOT /goal progress.
+-- Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04). Formalization debt; NOT /goal progress.
 --
 -- REMAINING GAP to complete `thmIso`:
 --   The area identity N·b = μ²·(a+2b) is proved here. To complete the proof one still needs:

@@ -7,6 +7,8 @@ import Erdos634.ARAGeom
 /-!
 # Beeson-Laczkovich-Zhang, "Solution of Erdos Problem 633" (arXiv 2604.03609 v3): Prop 31 existence half and the area bridge
 
+SUPERSEDED (2026-10-26, audit gap G8): Prop 31 (2) is unconditional as `B633NC.prop31_unc` (no `hm`); the conditional statement below is kept unchanged.
+
 NOTE, UNAUDITED.  Credit: Beeson, Laczkovich, Zhang (2604.03609, Prop 31 and Prop 10), Laczkovich (DM 140 (1995), Thm 2.5; the Lean statement
 is `LaczL35.thm25_printed`), Beeson-Zhang, Beeson-Rosu, Paliy, Herdt.  Formalization debt, not progress on the /goal outcomes.
 

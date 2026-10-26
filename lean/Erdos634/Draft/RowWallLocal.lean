@@ -1,9 +1,9 @@
 -- Draft/RowWallLocal.lean — the LOCAL steps of RW(j) (internal working notes S1,
 -- proof_H_empty.md §5.5), for real dissections in the apex frame, on the `Λ₃` lattice of
--- Draft/RowWallReal.lean.  Imported into All.lean (Erdos634/All.lean:421).
+-- Draft/RowWallReal.lean.  Imported into All.lean (Erdos634/All.lean).
 --
 -- Build (scratch oleans; never .lake): RowWallReal olean in $S, then
---   lake env bash -c 'LEAN_PATH=$S:$LEAN_PATH lean Erdos634/Draft/RowWallLocal.lean'
+--   Build only via the build script
 --
 -- The steps, each named by the paper's step and by where `m = 1` enters:
 --   `slot_int`  (A), interior slot `Λ(i+1,t+1)`: the residual `α` is the up cell or the swap.
@@ -764,7 +764,7 @@ theorem mem_rowChain {n : ℝ} {z : Fin N} {m : Fin 3}
 
 /-- **(B), the row word.**  Row `n = j + d + 2` from `X₀ = Λ(j+1, d+1)` to the leg point `J_n` is a
 wall (the `a`-edges of the band-`B_{n−1}` up cells), `X₀` is not straddled from below (the right
-straddler of `L_{j+1}` and the `α` of `Dn j d` leave no space for a second straight tile), `J_n` is on
+straddler of `L_{j+1}` and the `α` of `Dn j d` leave no work item for a second straight tile), `J_n` is on
 the leg; so its lower side is a whole-edge word of value `(j+1)·a` (`TraceCovering.wall_sum`), and
 by **m = 1** (`Inflation.a_side_no_b`, `a_side_rigid`, `j + 1 < f`; at N = 44, `2a = c`) every lower
 edge in it is an `a`-edge.  Stated for a lower edge leaving a row point `Λ(p,q)` along the row. -/

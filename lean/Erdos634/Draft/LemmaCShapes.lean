@@ -1,7 +1,7 @@
 -- Draft/LemmaCShapes.lean — Corollary C′ (target shapes), geometry-free arithmetic.
--- GENERATED case analysis (script a generation script, checked by Lean; not trusted): given the corner
+-- [Audit DEEP_B B4 / DEEP_C C7: generator lost 2026-10; statements re-derived by shapes_check.py, archived as Draft/LemmaCShapes.shapes_check.py] GENERATED case analysis (script was a scratch directory, NOT preserved on disk (audit CH6 N2); the tables are checked by Lean, not trusted): given the corner
 -- splits of a label-count vector, the multiset of corner angles is one of the listed shapes.
--- Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 import Mathlib
 
 namespace Erdos634.Draft.LemmaCShapes

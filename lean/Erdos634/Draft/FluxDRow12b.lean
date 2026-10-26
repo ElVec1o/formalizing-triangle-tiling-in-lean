@@ -357,3 +357,5 @@ end Erdos634.Geometry
 #print axioms Erdos634.Geometry.Row12.words
 #print axioms Erdos634.Geometry.Row12.case_a
 #print axioms Erdos634.Geometry.Row12.prime_rational
+
+-- NOTE 2026-10-26 (audit-fix pass; comment only, UNAUDITED wording): (CH2 N6) The docstring of `Row12.case_a` says 'q = 1 ... is not formalized'. It is: see `Row12.case_a_full` (FluxDRow12a.lean). Docstring left (olean cascade, ~2,800 dependents). Also (N12) Row12.rational holds for EVERY N, so Row12.prime_rational / case_a are redundant in Lean.

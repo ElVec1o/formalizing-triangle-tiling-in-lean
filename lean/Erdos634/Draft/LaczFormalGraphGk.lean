@@ -555,3 +555,5 @@ theorem gk_head_out (D : CongruentDissection N) (idx : Fin N → Equiv.Perm (Fin
     exact gk_of_codes D idx hidx hab hac F x y hxy hne hkx hky hpx hqx hpy hqy hi
 
 end Erdos634.Draft.LaczFormal.Graph
+
+-- NOTE 2026-10-26 (audit-fix pass; comment only, UNAUDITED wording): (CH5 N3) `gk_fan_full` contains the dead line `obtain <hvg> : Nonempty (True) := <trivial>`; harmless, left (a proof-term edit changes the olean; ~1,170 dependents).

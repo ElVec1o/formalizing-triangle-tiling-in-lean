@@ -2,7 +2,7 @@
 -- Phi_f[0,A]x[0,B] by n tiles congruent to M, the (k+1)x(l+1) grid of translates tiles
 -- Phi_f[0,A(k+1)]x[0,B(l+1)] by n(k+1)(l+1) tiles.  Also the f-parametric shift/hstack/vstack
 -- (the WPgram versions are tied to the f=2 frame).  Mirrors WGrid.strip/grid.  UNAUDITED.
--- Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 import Erdos634.Draft.WBrickF
 import Erdos634.Draft.WPgram
 

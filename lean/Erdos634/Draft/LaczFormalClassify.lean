@@ -1,4 +1,4 @@
--- Draft/LaczFormalClassify.lean -- CLASSIFICATION of the exceptional n = 6, 8, 10, 12, 18, 24, 30, 60 for tiles with rational angles (Laczkovich 1995 Thm 5.1 / 5.3, congruent case):
+-- Draft/LaczFormalClassify.lean -- (audit CH3 N5: 29 `classify_*` theorems, i.e. the 28 primitive triples plus the n = 3, 4 cases) CLASSIFICATION of the exceptional n = 6, 8, 10, 12, 18, 24, 30, 60 for tiles with rational angles (Laczkovich 1995 Thm 5.1 / 5.3, congruent case):
 -- for each of the 28 primitive triples a with R(a) != R0(a), the target angle triple u of any congruent dissection is the tile's own triple (similar target)
 -- or one of a short explicit list of valid/pending shapes; every other target is excluded.  The exclusions are: plain Condition (E) (643 targets, table-checked), K1, K2,
 -- conjugate (E) for (2,3,7)/12, and the geometric cases (iv) (v) (vi) (vii).  Remaining NON-excluded entries: valid equilateral tilings of the rational tiles of n = 6

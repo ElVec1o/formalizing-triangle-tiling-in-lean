@@ -4,7 +4,7 @@
 -- (`slen D 0`).  Each corner tile of type `alpha` has no arm `a`; a tile of type `beta` or `gamma` has exactly one.  If the number of non-`alpha`
 -- corners is EVEN, two consecutive corners disagree on their common ray, and (the ray is a start of a maximal segment) an edge of `Gamma_a` starts at `H`.
 -- This replaces the case inspection ("Fig. 2") of the paper for every vertex equation `p(alpha+beta) + r gamma = pi` with `p + r` even.
--- UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Lemmas 4.2, 4.5, proofs "considering all possible positions of the angle alpha"), Beeson, Beeson-Zhang.
+-- AUDITED 2026-10-26 (CH6 full read, no defect; was UNAUDITED).  Credit: Laczkovich (DCG 48 (2012), Lemmas 4.2, 4.5, proofs "considering all possible positions of the angle alpha"), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalRGCnt
 import Erdos634.Draft.LaczFormalRGFull
 

@@ -1,5 +1,5 @@
 -- Draft/RAPieces.lean — the two cevian cuts of Δ₁(e,f): `Δ₁ = West ⊔ A₁ ⊔ East` (prop:cevianatom
--- items 1-5).  Coordinates and side lengths.  Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- items 1-5).  Coordinates and side lengths.  Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 import Erdos634.Draft.RWEast
 
 open scoped Classical

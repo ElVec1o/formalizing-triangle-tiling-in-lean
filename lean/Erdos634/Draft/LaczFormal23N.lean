@@ -12,7 +12,9 @@ import Erdos634.Draft.KConjNormal
 
 NOTE, UNAUDITED.  Credit: Miklos Laczkovich (Combinatorica 10 (1990), proof of Theorem 23, pp.296-297), Beeson-Zhang.
 
-`conj_data`: let `C` be a dissection of the rectangle `[0,1] x [0,H]` into congruent copies of a model with no right angle.  Then
+(Audit CH3 N1, 2026-10-26: this file holds only the interface lemmas `exists_tile`, `rat_angles`, `common_det`; `conj_data` itself is proved in part O, `LaczFormal23O`.)
+
+Statement of `conj_data` (part O): let `C` be a dissection of the rectangle `[0,1] x [0,H]` into congruent copies of a model with no right angle.  Then
 (Lemma 22) the model angles are `pi A_l/n` with natural numbers `0 < A_l < n`, and for every `m` prime to `4n` with `m = 1 (mod 4)` (the
 real embedding `psi_m` of the cotangent field, Lemma 8) there is a conjugate dissection, which is again a dissection of a rectangle
 by triangles with angles `pi t_l/n`, `t_l = (A_l m) mod n` or `n - (A_l m) mod n` (one sign for all `l`, formula (22)), carrying the SAME

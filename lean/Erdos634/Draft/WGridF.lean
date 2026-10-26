@@ -1,7 +1,7 @@
 -- Draft/WGridF.lean — L5 of internal working notes §3: the (k+1)×(l+1) grid of the unit W-parallelogram
 -- of L4 (WPgramF.pgramF).  Phi_F[0, F(F²-1)(k+1)] × [0,(2F²-1)(l+1)] tiled by 2(2f²-1)(k+1)(l+1) tiles
 -- congruent to MF f.  Direct instance of the generic BrickGridF.grid (A = F(F²-1), B = 2F²-1).
--- f=2: A=6, B=7, 14(k+1)(l+1) tiles (= WGrid.grid).  UNAUDITED.  Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- f=2: A=6, B=7, 14(k+1)(l+1) tiles (= WGrid.grid).  UNAUDITED.  Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 import Erdos634.Draft.WPgramF
 
 open scoped Classical

@@ -161,3 +161,5 @@ theorem sixty_data (T : Tri) (σ : Equiv.Perm (Fin 3)) (lam a b c : ℝ) (hl : 0
   exact ⟨σ, rfl, o0, h1, o1, h2, o2⟩
 
 end Erdos634.Draft.G3CAng
+
+-- NOTE 2026-10-26 (audit-fix pass; comment only, UNAUDITED wording): (CH2 N7) `oppLen_pos` (line ~26) is MISNAMED: its statement is `0 <= T.oppLen k` (nonneg, not pos). It also shadows, in other namespaces, the strict `Row3.RP.oppLen_pos` (FluxGRow3RP) and `Tri.oppLen_pos` (FluxCRow12). Read the statement, not the name. NOT renamed to `oppLen_nonneg`: a rename changes this module's olean and forces a rebuild of ~1,875 dependents; do it in the next scheduled full rebuild.

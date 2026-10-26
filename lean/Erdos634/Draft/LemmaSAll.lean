@@ -86,3 +86,5 @@ end Erdos634.LemmaSAll
 #print axioms Erdos634.LemmaSAll.witness_even
 #print axioms Erdos634.LemmaSAll.witness_even_finite
 #print axioms Erdos634.LemmaSAll.witness_r0c_hyps
+
+-- NOTE 2026-10-26 (audit-fix pass; comment only, UNAUDITED wording): (CH6 N1) The stamp 'Status: UNAUDITED' in the header (line ~20) is stale: read in full 2026-10-26 (internal audit CH6), no defect.

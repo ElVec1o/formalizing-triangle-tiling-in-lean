@@ -2,7 +2,7 @@
 -- statement-match audit of node A6 (Corollary F, Draft/CaseACorF.lean): PROOF_lemmaS.md P2 defines
 -- R(a) with "every INTEGER k with gcd(k, n) = 1"; `relSpace` quantifies over k : ℕ.  They agree:
 -- ((·)) is 1-periodic and k ≡ k mod n.  `lemmaS_finite_int` is Corollary F with the paper's ℤ-units.
--- Formalization debt; NOT /goal progress.  Imported into All.lean (All.lean:628).
+-- Formalization debt; NOT /goal progress.  Imported into All.lean (All.lean).
 import Erdos634.Draft.CaseACorF
 
 namespace Erdos634.LemmaS

@@ -16,7 +16,7 @@
 -- tiling" layer (work item internal working notes, batch 13).  The theorems below are therefore the
 -- LOCAL halves only; no global statement (Lemma 8.1 (i)-(iii), Lemma 4.3 on a side of the polygon, Theorem 2.1) follows from them yet.
 -- Verified by `decide +kernel` over all 6^k fans (k = 3, 6), every hypothesis exhibited by a witness and with negative controls.
--- UNAUDITED.  Credit: Laczkovich (2012, Lemmas 4.2, 4.3, 8.1; 2020 for the vertex-count conventions), Beeson (graph Gamma_a, 'links';
+-- AUDITED 2026-10-26 (CH6 full read, no defect; was UNAUDITED).  Credit: Laczkovich (2012, Lemmas 4.2, 4.3, 8.1; 2020 for the vertex-count conventions), Beeson (graph Gamma_a, 'links';
 -- arXiv:1206.2229 Def. 4, Lemma 15), Beeson-Zhang (Gamma_a, Gamma_b, Gamma_c in arXiv:2604.01314).
 import Mathlib.Tactic
 

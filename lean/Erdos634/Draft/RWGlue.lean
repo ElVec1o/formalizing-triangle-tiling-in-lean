@@ -1,5 +1,5 @@
 -- Draft/RWGlue.lean — gluing two `CongruentDissection`s along a cevian cut (prop:cevianatom /
--- Lemma G of the R-W and R-A proofs).  Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- Lemma G of the R-W and R-A proofs).  Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 import Erdos634.Draft.CutGen
 import Erdos634.UnionDissection
 import Erdos634.Ladder

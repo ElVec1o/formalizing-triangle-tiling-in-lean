@@ -4,7 +4,7 @@
 --      numbers (p, r, v) of the reduced equation  p(alpha+beta) + r gamma = v pi  (p = common count of alpha and beta);
 --  (2) the finite-digraph balance lemma used in Lemma 4.6 / 7.1(i) / 8.1(i): in-degree <= 1 and (in-degree > 0 => out-degree > 0)
 --      force out-degree = in-degree at every vertex (hence no outgoing edge from a vertex without incoming edges).
--- Pure arithmetic / finite combinatorics; no geometry.  UNAUDITED.  Credit: Laczkovich (2012, Lemmas 4.6, 7.1, 8.1).
+-- Pure arithmetic / finite combinatorics; no geometry.  AUDITED 2026-10-26 (CH6 full read, no defect; was UNAUDITED).  Credit: Laczkovich (2012, Lemmas 4.6, 7.1, 8.1).
 import Mathlib.Tactic
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 

@@ -207,7 +207,7 @@ theorem side_step (D : CongruentRegionDissection N) (idx : Fin N → Equiv.Perm 
     rw [← x1, t3]
 
 
-#print axioms Erdos634.Draft.LaczFormal.Graph.side_step
-#print axioms Erdos634.Draft.LaczFormal.Graph.side_fan_three_struct
+#print axioms Erdos634.Draft.LaczFormal.RG.side_step
+#print axioms Erdos634.Draft.LaczFormal.RG.slen_sq_eq_iff
 
 end Erdos634.Draft.LaczFormal.RG

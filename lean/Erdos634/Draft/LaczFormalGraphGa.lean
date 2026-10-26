@@ -418,3 +418,6 @@ theorem ga_edge_of_local (D : CongruentDissection N) (idx : Fin N → Equiv.Perm
   rw [← hx]; exact hd2
 
 end Erdos634.Draft.LaczFormal.Graph
+
+-- NOTE 2026-10-26 (audit-fix pass; comment only, UNAUDITED wording): (CH5 N1) The docstring of `NotComb` ('a is not a positive rational multiple... precisely:') is garbled. Correct reading: `NotComb a b c` says a is NOT a nonnegative rational combination of b and c: `r*a != p*b + q*c` for all naturals r > 0, p, q (the def itself is faithful to Laczkovich).
+-- (CH5 N2) The docstring of `GaEdge` contains the unfinished clause 'lying in the closure of... see `ExtFan`'; no such condition is in the definition. Ignore the clause. (Same clause in LaczFormalRGGa, CH6 N6.) Docstrings left in place: an edit changes the olean and forces a rebuild of ~1,200 dependents.

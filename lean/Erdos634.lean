@@ -22,3 +22,4 @@ import Erdos634.Draft.AllLaczThm33
 import Erdos634.Draft.AllLaczThm5
 import Erdos634.Draft.AllLaczWalk
 import Erdos634.Draft.AllV2
+import Erdos634.Draft.AllV3

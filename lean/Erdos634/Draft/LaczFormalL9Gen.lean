@@ -78,3 +78,5 @@ end Erdos634.Draft.LaczFormal
 
 #print axioms Erdos634.Draft.LaczFormal.l9_generic
 #print axioms Erdos634.Draft.LaczFormal.l9_generic_nonisosceles
+
+-- NOTE 2026-10-26 (audit-fix pass; comment only, UNAUDITED wording): (CH5 N5) NON-VACUITY WITNESS for `l9_generic` / `l9_generic_nonisosceles` (hypotheses: a with gcd 1, prime p >= 7 dividing n): a = (1,2,4), n = 7, p = 7, tile with angles pi/7, 2pi/7, 4pi/7 satisfies them; so the hypotheses are satisfiable (as in the L2a/L2b/Lem52 style).

@@ -1,6 +1,6 @@
 -- Draft/RWEast.lean — the east piece `(A,P,E)` of the cevian cut is dissected into `f²` tiles
 -- (thm:ladder), model an arbitrary tile `M` with sides `(ef, f²−e², f²)`.
--- Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 import Erdos634.Draft.RWPieces
 import Erdos634.Ladder
 import Erdos634.SssCongruent

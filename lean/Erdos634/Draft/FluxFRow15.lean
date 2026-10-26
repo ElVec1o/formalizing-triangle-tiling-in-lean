@@ -32,7 +32,7 @@
 -- `k(s) > 4/3` for `s ∈ (0,1)` and `k(v) < 4/3` for `v ∈ (1, 3/2]` (the review's `v ∈ (1, √2)` is
 -- covered since `√2 < 3/2`).
 --
--- NOT FORMALIZED, stated plainly (this is most of §5; do not read the above as "row 15 is done").
+-- NOT FORMALIZED AT THE TIME OF WRITING (HISTORICAL, SUPERSEDED 2026-10-26: all ten leaves closed, `Row15.rational_real` in FluxFRow15Close is the statement).
 -- Only ONE of §5's ten case-split leaves ("deg 2, P < 0, v ∈ (1, √2)") is even addressed, and only
 -- its arithmetic core (the `k − 4/3` sign facts) — NOT the geometric machinery around it: the
 -- identification `k(v) ≥ k(s)` FROM "Y needs `(v−1)²(v+1)(v+2) ≥ (1−s)²(1+s)(2+s)`" and
@@ -76,7 +76,7 @@ noncomputable def k (x : ℝ) : ℝ := g x * (1 + x) / (2 + x)
 "k is unimodal" claim): `k(x) − 4/3 = (x−1)(3x⁴+6x³−9x²−24x−10) / (3(2+x))` for every `x ≠ −2`.
 Nailed down and machine-checked BEFORE anything is built on it, per the task's own discipline
 ("trustworthy before use") and this project's standing rule against unverified identities
-(internal working notes). -/
+(`internal working notes`). -/
 theorem k_minus_four_thirds (x : ℝ) (hx : x ≠ -2) :
     k x - 4 / 3 = (x - 1) * (3 * x ^ 4 + 6 * x ^ 3 - 9 * x ^ 2 - 24 * x - 10) / (3 * (2 + x)) := by
   unfold k g

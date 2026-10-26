@@ -13,7 +13,7 @@
 -- matching the recorded deletion control "P7 weakened to p = 5".
 --
 -- Pure algebra: there is no dissection in this node's statement.  Formalization debt on a
--- paper-level PROVED node; NOT progress on the three /goal outcomes.  Imported into All.lean (All.lean:621).
+-- paper-level PROVED node; NOT progress on the three /goal outcomes.  Imported into All.lean (All.lean).
 import Mathlib
 
 open scoped BigOperators

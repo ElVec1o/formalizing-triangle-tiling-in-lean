@@ -1,7 +1,7 @@
 -- Draft/PrimeWitness2.lean — non-vacuity control for the `CongruentDissection` framework at a PRIME
 -- count: the right isosceles triangle cut by its altitude is a `CongruentDissection 2`.
 -- (2 is prime; it is excluded from `theoremP_6` by `3 < N`, and 2 % 4 ≠ 3.)
--- Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 import Erdos634.Draft.RAAssemble
 
 open scoped Classical

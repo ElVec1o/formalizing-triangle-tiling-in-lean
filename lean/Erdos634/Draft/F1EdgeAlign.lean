@@ -11,7 +11,7 @@
 -- Together these discharge the two sub-hypotheses of `wedge_forces_ray_eq`
 -- (CornerParaLink.lean) when u',v' are "other vertices of T₁ seen from V₁."
 --
--- Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).  ZERO sorry.
+-- Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).  ZERO sorry.
 
 import Erdos634.Dissection
 import Erdos634.CornerParaLink

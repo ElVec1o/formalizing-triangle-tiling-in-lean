@@ -1,7 +1,7 @@
 -- Draft/RAStatementProof.lean — S5 / `RAStatement` (Theorem R-A): proof.
 -- Route: relabel target → Row13.setup → N(q+p) = K²(q−p) → `ra_arith` (f²−e² = Nσ²) → target sides →
 -- scale by f²/c → ladder at ratio σ gives the atom → West ⊔ A₁ ⊔ East → `ra_tiled`.
--- Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 import Erdos634.Draft.RAAssemble
 import Erdos634.Draft.RAArith
 import Erdos634.Draft.RASetup

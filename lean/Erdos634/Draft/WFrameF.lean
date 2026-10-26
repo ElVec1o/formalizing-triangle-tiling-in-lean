@@ -1,6 +1,6 @@
 -- Draft/WFrameF.lean — L1 of internal working notes §3: the skew W-frame for general parameter f.
 -- Phi_f(s,t) = s*g1 + t*g2, g1 = (1,0), g2 = (1/(2f), sqrt(4f²-1)/(2f)); |g1|=|g2|=1, g1.g2 = 1/(2f).
--- f = 2 specializes to (1/8)·WFrame.Phi (see `Phi_two_eq`).  UNAUDITED.  Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- f = 2 specializes to (1/8)·WFrame.Phi (see `Phi_two_eq`).  UNAUDITED.  Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 import Erdos634.Draft.WFrame
 
 open scoped Classical

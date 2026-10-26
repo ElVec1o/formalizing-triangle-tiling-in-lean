@@ -2,7 +2,7 @@
 -- from `F . x'(k) = 1` at every unit k (`R1_conj_eq`) and `F . a = n`, with F having a zero entry, F is one of (2,1,0), (1,2,0), (2,2,0) up to order.
 -- Route: F_i >= 3 => x'_i <= 1/3 (`R1_bound`) => Lemma 5.2 (`lacz_lemma_5_2_values`) => gcd bookkeeping => either contradiction (F_j >= 1) or F = (p,0,0), p in {3,4,6,10},
 -- killed by the explicit unit of `Q_core` (`claimQ`).  No interior-vertex equation and no orientation-sign lemma are needed (K1 replaces them).
--- UNAUDITED (NOTE).  Credit: Laczkovich (Discrete Math 140 (1995) Thm 5.1, Lemma 5.2; DCG 48 (2012)), Beeson-Rosu, Beeson.
+-- AUDITED 2026-10-26 (CH6 full read, no defect; was UNAUDITED) (NOTE).  Credit: Laczkovich (Discrete Math 140 (1995) Thm 5.1, Lemma 5.2; DCG 48 (2012)), Beeson-Rosu, Beeson.
 import Erdos634.Draft.LaczFormalUnifA
 import Erdos634.Draft.LaczFormalR1
 import Erdos634.Draft.LaczFormalLem52

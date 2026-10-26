@@ -147,3 +147,5 @@ end Erdos634.BADL2
 #print axioms Erdos634.BADL2.flux_pos_R
 #print axioms Erdos634.BADL2.flux_neg_R
 #print axioms Erdos634.BADL2.mp_injective
+
+-- NOTE 2026-10-26 (audit-fix pass; comment only, UNAUDITED wording): (CH1 N9) Header says UNAUDITED. Read in full 2026-10-26 (internal audit CH1): the 12 Laurent identities are closed by ring; no defect. Stamp left in the docstring (olean cascade, ~740 dependents).

@@ -8,8 +8,8 @@
 -- ONLY the bridge (SSS + a 1/8 homothety) from those to the paper's side lengths.
 -- Side lengths are stated through `HasSides` (some vertex order, sides opposite the vertices),
 -- so no labelling or orientation convention is assumed.
--- STATEMENT MATCH recorded in internal working notes.  UNAUDITED; promotes no label.
--- Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).  No sorry, no native_decide.
+-- STATEMENT MATCH recorded in internal working notes  UNAUDITED; promotes no label.
+-- Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).  No sorry, no native_decide.
 import Erdos634.Draft.E1FamilyFull
 import Erdos634.Draft.CollarInputs
 

@@ -4,7 +4,7 @@
 -- assembled from the local steps of Draft/RowWallLocal.lean.  Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).
 --
 -- Build (scratch oleans; never .lake): RowWallLocal olean in $S, then
---   lake env bash -c 'LEAN_PATH=$S:$LEAN_PATH lean Erdos634/Draft/RowWallInduction.lean'
+--   Build only via the build script
 import Erdos634.Draft.RowWallLocal
 
 namespace Erdos634.Draft.RowWallReal

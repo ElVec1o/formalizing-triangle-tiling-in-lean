@@ -1,5 +1,5 @@
 -- Draft/LemmaCSimilar.lean — `cfig = (1,1,1)` forces `SimilarTM` (the `c ≠ (1,1,1)` input of
--- LemmaCAssemble.lemmaC_geometric).  Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- LemmaCAssemble.lemmaC_geometric).  Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 import Erdos634.Draft.LemmaCAssemble
 import Erdos634.Draft.FluxCRow12
 import Erdos634.Draft.FluxGRow3RP

@@ -299,7 +299,7 @@ theorem ends_coincide (D : RegionDissection N) [HasFansC D] {d : V2} (hd : d ≠
   exact hY
 
 
-#print axioms Erdos634.Draft.LaczFormal.Graph.ends_coincide
+#print axioms Erdos634.Draft.LaczFormal.RG.ends_coincide
 #print axioms Erdos634.Draft.LaczFormal.Graph.ExtFan.ray_left
 #print axioms Erdos634.Draft.LaczFormal.Graph.ExtFan.ray_right
 #print axioms Erdos634.Draft.LaczFormal.Graph.extFan_exists

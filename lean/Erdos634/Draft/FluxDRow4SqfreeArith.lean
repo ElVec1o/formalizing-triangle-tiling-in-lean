@@ -1,7 +1,7 @@
 -- Draft/FluxDRow4SqfreeArith.lean — atom A1 of the squarefree γ=2α route (internal working notes):
 -- the leg-word arithmetic for N = M·M' with gcd(M,M') = 1 (squarefree N), generalising `Row4.L7`.
 -- Pure ℕ arithmetic.  Atoms A2 (real-number layer), A3 (β-pigeonhole on a b-free leg), A4 (assembly)
--- are NOT done.  UNAUDITED.  Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- are NOT done.  UNAUDITED.  Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 import Mathlib
 
 namespace Erdos634.Draft.FluxDRow4SqfreeArith

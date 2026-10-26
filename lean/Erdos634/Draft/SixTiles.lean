@@ -1,7 +1,7 @@
 -- Draft/SixTiles.lean — CongruentDissection 6 (equilateral triangle -> 3 tiles (30,30,120) ->
 -- each cut by its altitude into 2 tiles (30,60,90)), the cevian-split lemma applied via
 -- RefineTiles, and 6k² for all k ≥ 1.  UNAUDITED.
--- Imported via AllNew8.lean:394 → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- Imported via AllNew8.lean:394 → All.lean (stale "NOT imported" header corrected 2026-10-04).
 import Erdos634.Draft.RefineTiles
 import Erdos634.Draft.Equilateral3
 import Erdos634.Draft.RAAssemble

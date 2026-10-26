@@ -2,7 +2,7 @@
 -- (internal working notes §4 and P2): the EQUILATERAL target's two invariants, the
 -- area identity `S² = N·ab`, the product `st = 3N` (`m₁m₂ = 3N`), and the prime pinning
 -- `{s, t} = {3, N}` (`m₁ = N`, `m₂ = 3`), for both branches `γ = 2π/3` and `γ = π/3`, `α ∉ ℚπ`,
--- reflections allowed, NOT necessarily edge-to-edge.  Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- reflections allowed, NOT necessarily edge-to-edge.  Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 --
 -- CONDITIONAL, NOT A RESULT YET: the corpus has NO Lean dissection of an equilateral target by a
 -- `2π/3` or `π/3` tile with `α ∉ ℚπ` (real ones exist on paper, e.g. Herdt's `N = 1944` by

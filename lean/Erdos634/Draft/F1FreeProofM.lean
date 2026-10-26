@@ -16,7 +16,7 @@
 -- PAPER STATUS: PROVED (prop:F1free, PROOF_F1free.md, two hostile reviews HOLD).
 -- LEAN STATUS:  assembly PROVED modulo one named axiom (f1_Tprime_K2_inputs).
 --
--- Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 
 import Erdos634.Draft.F1AlgebraPin
 import Erdos634.Draft.F1BEdgeBoundaryM

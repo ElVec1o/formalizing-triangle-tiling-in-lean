@@ -1,6 +1,6 @@
 -- Draft/LemmaCFigures.lean — generic (tile-angle-agnostic) vertex-figure facts for Lemma C:
 -- (F1) at every non-target-corner tile vertex, the corner figure sums to k·π, k ∈ {1,2}.
--- Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 import Erdos634.CornerAnglePerm
 import Erdos634.VertexFigureReal
 import Erdos634.PinPlumbing

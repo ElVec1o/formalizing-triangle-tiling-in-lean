@@ -2,7 +2,7 @@
 -- 30-60-90 triangle.  Paper argument (own words): each side of T is packed with tile sides, giving 1 = x a + y sqrt3 a, sqrt3 = z a + u sqrt3 a
 -- (irrationality of sqrt 3: xy = zu = 0); so some side is packed with a-edges only, hence the 2pi/3 angle touches it, and two obtuse angles
 -- would meet on that side (the corner angles of T are < 2pi/3): impossible.  Here: `Row2.lemmaR_gen` (Lemma R without similarity), the
--- algebra, and the relabelling glue.  UNAUDITED.  Credit: Laczkovich (1995), Beeson (Lemma 11 of Triangle tiling I = Lemma R).
+-- algebra, and the relabelling glue.  AUDITED 2026-10-26 (CH6 full read, no defect; was UNAUDITED).  Credit: Laczkovich (1995), Beeson (Lemma 11 of Triangle tiling I = Lemma R).
 import Erdos634.Draft.LaczFormalT6
 import Erdos634.Draft.FluxERow2R
 import Erdos634.Draft.LaczFormalL9Wit

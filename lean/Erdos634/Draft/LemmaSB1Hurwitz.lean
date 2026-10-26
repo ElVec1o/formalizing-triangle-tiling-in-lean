@@ -14,7 +14,7 @@
 --      F continuous on the closed disc (M-test); expZeta y is continuous at 1 (Mathlib).
 --  (4) arg(1 − e(x)) = πx − π/2, so sinZeta x 1 = π(1/2 − x).
 --
--- Formalization debt on a paper-level PROVED node; NOT progress on the /goal. Imported into All.lean (All.lean:638; header corrected 2026-10-03).
+-- Formalization debt on a paper-level PROVED node; NOT progress on the /goal. Imported into All.lean (All.lean; header corrected 2026-10-03).
 import Mathlib
 import Erdos634.Draft.LemmaSB1
 

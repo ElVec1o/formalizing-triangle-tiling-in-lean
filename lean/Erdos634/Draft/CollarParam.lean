@@ -1,7 +1,7 @@
 -- Draft/CollarParam.lean — skew lattice coordinates for the (1,2) collar: `Φ(s,t) = s·e₁ + t·e₂`,
 -- `e₁ = (88,0)`, `e₂ = (44, 12√15)`.  `Δ_m = Φ{s,t ≥ 0, s+t ≤ m}`, the unit parallelogram is
 -- `Φ[0,1]²`, and the collar is a union of coordinate rectangles/triangles.
--- Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 import Erdos634.Draft.RegionTiling
 import Erdos634.CertCoord
 

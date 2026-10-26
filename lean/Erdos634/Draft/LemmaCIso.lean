@@ -1,6 +1,6 @@
 -- Draft/LemmaCIso.lean — Lemma C, isosceles tile: an irrational-angle isosceles tile tiling a
 -- triangle ABC forces ABC ~ T (`SimilarTM`).  No lattice/F2 needed: the two-value corner sum and
--- irrationality force the corner totals (2,1).  Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- irrationality force the corner totals (2,1).  Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 import Erdos634.Draft.LemmaCSimilar
 
 open scoped Classical

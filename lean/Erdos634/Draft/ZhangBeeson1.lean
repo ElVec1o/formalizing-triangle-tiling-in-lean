@@ -9,6 +9,8 @@ Targets `(2a,b,a+b)` (Beeson row 14), `(2a,a,2b)` (row 15), and the isosceles ta
 project's rationality rows `Row14/Row15.rational_any_label`, `Row11/12/13.rational_any_label` (Beeson III Thm 3 content, re-proved from the colouring
 and flux theory in Lean) give `a = s c`, `b = (1 - s^2) c` with `s` rational, hence the tile sides are pairwise commensurable.
 NOTE, UNAUDITED.  Credit: Zhang (arXiv 2512.22696v4, Thm 1), Beeson (arXiv 1206.2229, Thms 3, 4, 8, 12), Beeson-Zhang, Laczkovich.
+
+CITATION CORRECTION (audit DEEP_C C1, 2026-10-26): in Beeson III v4 (arXiv 1206.2229v4) Theorem 3 is the COLORING BOUND; the rationality of the tile for these five shapes is Theorem 9, proved from Theorem 5 (targets `(beta,3alpha,beta)`, `(alpha+beta,alpha,alpha+beta)`), Theorem 6 (`(alpha,alpha+2beta,alpha)`, `(2alpha,alpha,2beta)`) and Theorem 8 (`(2alpha,beta,alpha+beta)`). The phrase 'Theorem 3 of [2]' (Zhang, Beeson-Zhang Table 5) is the numbering of an earlier version of that paper. The Lean statements (`a = r c`, `b = (1 - r^2) c`) are equal to or stronger than Beeson III v4 Thm 9.
 -/
 
 open scoped Classical

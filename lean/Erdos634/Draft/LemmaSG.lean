@@ -8,7 +8,7 @@
 -- The general-level statements (`lemmaG_odd_general`, `lemmaG_even_general`) hold for any n with
 -- −1 ≠ 1 (resp. φ(n) ≥ 6) over ALL odd / all nontrivial even characters mod n; for r ≥ 2 the
 -- paper's X_ε (primitive characters only) is a different set and is NOT covered here.
--- Formalization debt on a paper-level PROVED node; NOT progress on the /goal. Imported into All.lean (All.lean:639).
+-- Formalization debt on a paper-level PROVED node; NOT progress on the /goal. Imported into All.lean (All.lean).
 import Mathlib
 
 open scoped BigOperators

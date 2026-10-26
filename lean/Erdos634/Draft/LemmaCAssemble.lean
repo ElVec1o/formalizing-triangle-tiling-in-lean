@@ -1,6 +1,6 @@
 -- Draft/LemmaCAssemble.lean — Lemma C, geometric assembly: (F1)-(F3) for a real
 -- CongruentDissection feed `LemmaCArith.lemmaC_arith`.  Remaining input: `c ≠ (1,1,1)`.
--- Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 import Erdos634.Draft.LemmaCArith
 import Erdos634.Draft.LemmaCFigures
 import Erdos634.CertNode

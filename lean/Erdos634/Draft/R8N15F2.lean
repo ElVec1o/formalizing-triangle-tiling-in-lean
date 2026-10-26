@@ -1,4 +1,4 @@
--- Draft/R8F2Contradiction.lean — No prime N > 3 admits a CongruentDissection with 2π/3 model
+-- Draft/R8F2Contradiction.lean — [audit SL14/15: NOT a prime statement; the theorems assume N = 15, composite] No CongruentDissection 15 admits a CongruentDissection with 2π/3 model
 -- and F2Data target.  ZERO sorry.
 
 import Erdos634.Draft.FluxPaper

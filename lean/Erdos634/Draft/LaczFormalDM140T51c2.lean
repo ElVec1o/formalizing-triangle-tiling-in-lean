@@ -1,4 +1,4 @@
--- Draft/LaczFormalDM140T51c1.lean -- Laczkovich (Discrete Math. 140 (1995) 79-94) Thm 5.1, proof step S8, ingredient A4b:
+-- Draft/LaczFormalDM140T51c2.lean (audit CH4 N1: header text shared with c1) -- Laczkovich (Discrete Math. 140 (1995) 79-94) Thm 5.1, proof step S8, ingredient A4b:
 --   the FINITE CHECK of the printed text (p. 92): "using (5) and (6) with k = 5, 7, 11 or 13, one can check that if a/n = 1/3 or 1/6
 --   and n = 18, 24 or 30, then each triple a/n, b/n, c/n is impossible or leads to one of (i)-(vii), except the triples
 --   (4/24, 6/24, 14/24) and (4/24, 2/24, 18/24)."

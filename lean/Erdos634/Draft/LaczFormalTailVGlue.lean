@@ -1,6 +1,6 @@
 -- Draft/LaczFormalTailVGlue.lean -- tail case (v) of Laczkovich 1995 Thm 5.3 (pp. 93-94): congruent tiles with angles (pi/10, 3pi/10, 6pi/10)
 -- cannot dissect a triangle with angles (3pi/10, 3pi/10, 4pi/10).  Geometric glue (relabelling, law of sines, area identity
--- `abs_det_target`, side words `sideCountT_sum`) turning a hypothetical dissection into the hypotheses of `tail_v_arith`.  UNAUDITED.
+-- `abs_det_target`, side words `sideCountT_sum`) turning a hypothetical dissection into the hypotheses of `tail_v_arith`.  AUDITED 2026-10-26 (CH6 full read, no defect; was UNAUDITED).
 -- Credit: Laczkovich (1995).
 import Erdos634.Draft.LaczFormalTailV
 import Erdos634.Draft.LaczFormalTailIV

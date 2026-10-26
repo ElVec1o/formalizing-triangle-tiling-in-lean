@@ -1,6 +1,6 @@
 -- Draft/RWArith.lean — arithmetic core of Theorem R-W (S4): `N e² = S² (2f² − e²)` with `N` prime
 -- and `gcd(e,f) = 1` forces `N = 2f² − e²`, `S = e` (the paper's `k = 1`).
--- Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 import Mathlib
 
 namespace Erdos634.Draft.RWArith

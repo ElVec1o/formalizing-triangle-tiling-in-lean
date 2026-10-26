@@ -1,5 +1,5 @@
 -- Draft/LaczFormalDM140T51d8.lean -- Laczkovich (Discrete Math. 140 (1995)) Thm 5.1 for SIMILAR pieces, rational angles, assembled modulo the conjugate-tiling data:
---   `thm51_modulo_conj`.  Input: the data of the front lemma `thm51_front` (tile angles m, target angles A = sum c m, vertex condition `hvc`,
+--   `thm51_modulo_conj` [audit CH4 N2: NOT in this file, which has only `nat_eq_of_real` and `gcd_perm`; `thm51_modulo_conj` is in T51d9, `thm51_modulo_conjP` in T51i8].  Input: the data of the front lemma `thm51_front` (tile angles m, target angles A = sum c m, vertex condition `hvc`,
 --   now carrying an abstract "is a tile-vertex vector" predicate `Rz`), a common denominator n with m_l = na_l pi / n, gcd(na) = 1, and
 --   the remaining hypotheses (listed in the theorem docstring).  Output: the printed conclusion `Out` (i)-(vi), or the case E1 (alpha = pi/4, p = 4, q = 0, T isosceles right).
 -- NOTE, UNAUDITED.  Credit: Laczkovich (Discrete Math. 140 (1995) Thm 5.1), Beeson-Zhang.

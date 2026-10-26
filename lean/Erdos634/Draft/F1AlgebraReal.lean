@@ -4,7 +4,7 @@
 -- tactics that work in any commutative ring, and in particular in ℝ.
 --
 -- See internal working notes §5/R2 and §11 ("mechanical port") for the
--- justification.  ZERO sorry.  Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- justification.  ZERO sorry.  Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 
 import Mathlib.Tactic
 

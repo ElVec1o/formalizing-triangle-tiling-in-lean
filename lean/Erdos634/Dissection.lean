@@ -2132,3 +2132,7 @@ end Erdos634.Geometry
 #print axioms Erdos634.Geometry.Dissection.leftDir_antiparallel
 #print axioms Erdos634.Geometry.Dissection.dirSet_horient
 #print axioms Erdos634.Geometry.Dissection.g4_final
+
+-- NOTE 2026-10-26 (audit-fix pass; comment only, UNAUDITED wording): (CH1 N1) The 'Compile status' paragraph in the module header (lines ~93-104) tells the reader to run `lake env lean /path/to/ERDOS/634/lean/Dissection.lean`. That is OBSOLETE and violates the lane rule: never run lake/lean directly; build through `the build script` (internal working notes LEAN/LAKE MEMORY RULE). The in-place wording is left because a docstring edit would change this module's .olean and force a rebuild of ~4,850 dependent modules.
+-- (CH1 N2) `opposite_sides_opposite_dir` and `leftDir_opposite_of_opposite_sides` are pure cross-sign algebra (cross (-u) v = - cross u v); the geometric statement 'left directions point oppositely' is `leftDir_antiparallel`. The names are kept (a rename changes the olean; same cascade). Nothing depends on the wording for soundness (g4_final uses leftDir_antiparallel).
+-- (CH1 N3) `HasAngleSums D angleAt` is a predicate on a FREE function `angleAt`: `exists angleAt, HasAngleSums D angleAt` is trivially satisfiable. NEVER quantify angleAt existentially; consumers take `hasAngleSums` (the localAngle witness).

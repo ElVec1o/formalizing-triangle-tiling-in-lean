@@ -23,7 +23,7 @@ variable {N : ℕ}
 /-- **Conjugate vertex data** (the content of "the conjugate tiling belonging to `k`" for a triangle target `T` and similar pieces), in the
 form used by Laczkovich's count: for conjugate model numerators `a'` (slot order of `σ`), every tile vertex that is not a corner of `T` has
 conjugate angle sum `n` or `2n` (units of `pi/n`), and the three corners of `T` have conjugate angle sums `u''_j` with `∑ u'' = n`.
-NOT proved in Lean for similar pieces on a triangle (needs C1-C5 of THM51_PLAN). -/
+(Audit CH4 N3, 2026-10-26: STALE 'not proved' wording; it IS derived, `T51f8.triConjData_of_geometry` and f9, h3, i2.) -/
 def TriConjData (D : SimRD N) (T : Tri) (σ : Equiv.Perm (Fin 3)) (n : ℕ) (a' : Fin 3 → ℕ) : Prop :=
   ∀ idx : Fin N → Equiv.Perm (Fin 3), (∀ i v, D.model.angleAt (idx i v) = (D.tile i).angleAt v) →
     (∀ X, (∃ j k, (D.tile j).pts k = X) → (∀ j, X ≠ T.pts j) →

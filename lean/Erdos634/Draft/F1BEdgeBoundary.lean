@@ -11,7 +11,7 @@
 -- from this plus the injection argument (each tile has exactly one b-edge, N boundary
 -- b-edges → every tile appears); that injection is BLOCKER for the next file.
 --
--- ZERO sorry.  Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- ZERO sorry.  Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 
 import Erdos634.Draft.F1AlgebraPin
 import Erdos634.Draft.F1IrrationalRatio

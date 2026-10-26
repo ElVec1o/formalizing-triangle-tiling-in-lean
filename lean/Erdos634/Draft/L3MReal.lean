@@ -1,7 +1,7 @@
 -- Draft/L3MReal.lean — THEOREM L3M (the L_b subtree: base S(k+1), the march Λ3M(k, L), Terminal(k))
 -- and THEOREM H ((H) is empty; with R2 inside S4(1), no m = 1 dissection at coprime 2 ≤ e ≤ f − 2),
 -- for REAL `m = 1` dissections in the apex frame.  Statements of record: internal working notes
--- (corrected statement §0.2–0.3), proof_H_empty.md §§5.15, 5.16, 6.  Imported into All.lean (Erdos634/All.lean:432).
+-- (corrected statement §0.2–0.3), proof_H_empty.md §§5.15, 5.16, 6.  Imported into All.lean (Erdos634/All.lean).
 --
 -- Build (scratch oleans; never .lake): LcPhaseReal olean in $S, then
 --   lake env bash -c 'LEAN_PATH=$S:$LEAN_PATH lean Erdos634/Draft/L3MReal.lean'

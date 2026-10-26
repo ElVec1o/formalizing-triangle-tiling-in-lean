@@ -1,5 +1,5 @@
 -- Draft/LaczFormalThm21Area.lean -- Laczkovich DCG 48 (2012), Lemma 4.1 (parallelogram + area), first brick of Theorem 2.1.
--- UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Lemma 4.1; Combinatorica 10 (1990); Discrete Math 140 (1995)), Beeson, Beeson-Zhang.
+-- AUDITED 2026-10-26 (CH6 full read, no defect; was UNAUDITED).  Credit: Laczkovich (DCG 48 (2012), Lemma 4.1; Combinatorica 10 (1990); Discrete Math 140 (1995)), Beeson, Beeson-Zhang.
 import Erdos634.AreaDet
 import Erdos634.CongruentArea
 import Erdos634.TriLawSin

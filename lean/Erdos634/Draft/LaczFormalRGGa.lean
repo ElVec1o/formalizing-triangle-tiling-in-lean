@@ -1,5 +1,5 @@
 -- Draft/LaczFormalRGGa.lean -- S3 of PLAN_THM21: port of LaczFormalGraphGa to `RegionDissection` (dissection-dependent declarations only; the rest is used
--- from the original module).  UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Sect. 4), Beeson, Beeson-Zhang; port of the project's LaczFormalGraphGa.
+-- from the original module).  AUDITED 2026-10-26 (CH6 full read, no defect; was UNAUDITED).  Credit: Laczkovich (DCG 48 (2012), Sect. 4), Beeson, Beeson-Zhang; port of the project's LaczFormalGraphGa.
 import Erdos634.Draft.LaczFormalRGSideStep
 import Erdos634.Draft.LaczFormalGraphGa
 
@@ -362,3 +362,5 @@ theorem ga_edge_of_local (D : CongruentRegionDissection N) [HasFansC D.toRegionD
 
 
 end Erdos634.Draft.LaczFormal.RG
+
+-- NOTE 2026-10-26 (audit-fix pass; comment only, AUDITED 2026-10-26 (CH6 full read, no defect; was UNAUDITED) wording): (CH6 N6, CH5 N2) The docstring of `GaEdge` contains the unfinished clause 'lying in the closure of... see `ExtFan`'; there is no such condition in the definition. Ignore it. Left in place (olean cascade, ~1,150 dependents).

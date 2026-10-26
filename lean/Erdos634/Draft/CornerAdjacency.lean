@@ -1,5 +1,5 @@
 -- Draft/CornerAdjacency.lean — the FLANK-NEIGHBOUR lemma at one vertex (corner adjacency).
--- Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 --
 -- `NearBaseVertex.localFan_of_tiles` proves that the corner wedges / edge half-planes at a point
 -- PARTITION the directions (cover + disjoint open cones).  It does not say WHICH tile lies across a

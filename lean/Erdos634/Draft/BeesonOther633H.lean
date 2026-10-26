@@ -5,6 +5,8 @@ import Erdos634.Draft.BeesonOther633D
 /-!
 # Beeson-Laczkovich-Zhang, "Solution of Erdos Problem 633" (arXiv 2604.03609 v3): Theorem 1, forward direction, assembled (conditional)
 
+SUPERSEDED (2026-10-26, audit gap G8): the hypotheses `hThm4`, `hThm8`, `hrat` named below are discharged in `B633NI`/`B633EG` (`thm1_iff_unc`, `thm3_unc`); statements kept unchanged.
+
 NOTE, UNAUDITED.  Credit: Beeson, Laczkovich, Zhang (2604.03609: statements and printed proofs), Laczkovich (2012, Thm 6 = reptile counts; 1995, Thm 4.1 / 5.3),
 Beeson (arXiv 1206.2229, Thm 4: `N + m^2 = 2k^2`, a HYPOTHESIS here, user caution: that paper may be partly retracted), Beeson-Zhang (Thm 8), Beeson-Rosu, Paliy, Herdt.
 Formalization debt, not progress on the /goal outcomes.

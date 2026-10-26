@@ -77,3 +77,5 @@ end
 end Erdos634.ARA
 
 #print axioms Erdos634.ARA.area_heron
+
+-- NOTE 2026-10-26 (audit-fix pass; comment only, UNAUDITED wording): (CH1 N9) Header says UNAUDITED. Read in full 2026-10-26 (internal audit CH1): `area_heron` is N^2 Hh(model) = Hh(target), faithful; no defect. Stamp in the docstring left (olean cascade, ~500 dependents).

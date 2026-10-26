@@ -12,7 +12,7 @@
 --   so s_T(k) ≡ s_ABC(k) (mod 2), i.e. K1(k).
 -- This is the paper's (ii)+(iii)-consequence "ε = ε_ABC" obtained from the AREA identity alone.
 -- K2 is NOT obtained here (it is not an arithmetic consequence of K1; see the final report).
--- Formalization debt on a paper-level PROVED node; NOT /goal progress.  Imported into All.lean (All.lean:671).
+-- Formalization debt on a paper-level PROVED node; NOT /goal progress.  Imported into All.lean (All.lean).
 -- Hazard H59: no parameter pair (e, f) is evaluated here.
 import Erdos634.Draft.CaseALemmaVDissection
 import Erdos634.Draft.CaseALemmaKStar

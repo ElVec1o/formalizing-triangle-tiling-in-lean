@@ -346,7 +346,7 @@ theorem cone_forces_horizontal (e1x e1y e2x e2y : ℝ)
 The `a`-advance case of the trichotomy moves the question one position along the wall toward its
 far end.  The wall is finite, so the recursion is a descent on the distance to the exit; the
 terminal position is blocked because the wall's end is a boundary point where the advance has no
-space.  This is the induction that consumes the trichotomy, in the same relation to it as
+work item.  This is the induction that consumes the trichotomy, in the same relation to it as
 `MarchStep.march_dies` stands to the chirality split. -/
 
 /-- **Finite descent along the wall.**  If the escape at distance `n + 1` from the exit forces the
@@ -1138,3 +1138,5 @@ theorem EscapeData.ofWall {N : ℕ} (D : Dissection N) (V : Plane) (b : Fin N)
         (habove n0 q (by rw [hn0]; exact hq)).resolve_right (by rw [hn0]; exact hib) }
 
 end Erdos634.RouteOne
+
+-- NOTE 2026-10-26 (audit-fix pass; comment only, UNAUDITED wording): (CH8 N6) The header's 'what is not here: the exactly-filled wedge's last flank lies along the line' is STALE: `flank_along_line'`, `escape_flank`, `route_one_flank_composed`, `EscapeData.ofWall` (later in the file) discharge it under stated hypotheses. Several small lemmas have geometric-sounding names but are trivial arithmetic/logic (`E_interior_of_long` :98, `advance_positions` :553, `produced_edge_blocks` :559, `overshoot_leaves` :531, `descent_step` / `route_one_closes` :573-585, where `route_one_closes` consumes `htri`, the content, as a hypothesis). None is used as a geometric proof; nothing about Route 1 itself is proved by them. In-place docstring/name edits are deferred because they change this module's olean and force a rebuild of ~3,670 dependents.

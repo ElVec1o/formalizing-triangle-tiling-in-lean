@@ -3,7 +3,7 @@
 -- NOTHING here is proved about Theorem 2.1 itself; `Thm21` is a `Prop`, not a theorem.  Case statements `Thm21_V` etc. are the
 -- restrictions to the subcases the proof splits into.  Bridge: a polygon with 4 vertices and v0+v2=v1+v3 has carrier `pgramSet`,
 -- giving Lemma 4.1 for polygon tilings (`lemma41_poly`).
--- UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Thm 2.1, Lemma 4.1; Combinatorica 10 (1990); Discrete Math 140 (1995)), Beeson, Beeson-Zhang.
+-- AUDITED 2026-10-26 (CH6 full read, no defect; was UNAUDITED).  Credit: Laczkovich (DCG 48 (2012), Thm 2.1, Lemma 4.1; Combinatorica 10 (1990); Discrete Math 140 (1995)), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalThm21Area
 
 open MeasureTheory Erdos634.Geometry Erdos634.AreaDet Erdos634.RegionDissection Erdos634.TilePlacement

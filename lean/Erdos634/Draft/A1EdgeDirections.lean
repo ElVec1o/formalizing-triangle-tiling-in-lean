@@ -3,7 +3,7 @@
 -- single coset θ₀ + (π/n)ℤ of Real.Angle, θ₀ the direction of target side 0 (A→B, up to π).
 --
 -- Formalization debt on a paper-level PROVED result (PROOF_row0c.md §3.1(a)); NOT /goal progress.
--- Imported into All.lean (All.lean:648); on the theoremP_6 closure (UNAUDITED).  H59: no (e, f) evaluated.
+-- Imported into All.lean (All.lean); on the theoremP_6 closure (UNAUDITED).  H59: no (e, f) evaluated.
 --
 -- Route.  The paper uses the connectivity of the tile-intersection graph.  That graph is never
 -- built here: connectivity is replaced by the connectedness of ℝ² minus the (finite) vertex set

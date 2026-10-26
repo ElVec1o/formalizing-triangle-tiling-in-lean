@@ -1,7 +1,7 @@
 -- Draft/FluxFRow15Cases.lean — ROW 15 case-split leaves 2–5 of ten
 -- (rationality/rationality_proofs.md §5).  Continuation of Draft/FluxFRow15.lean, which closes
 -- exactly one leaf ("deg 2, P < 0, v ∈ (1, √2)", `k_s_ne_k_v`).  Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).
--- Does not edit FluxFRow14.lean, FluxFRow15.lean, or any other existing file.
+-- Does not edit FluxFRow14.lean, FluxFRow15.lean, or any other existing file.  SUPERSEDED 2026-10-26 (audit CH2): all ten leaves of row 15 are closed; `Row15.rational_real` (FluxFRow15Close) is the end statement, leaf theorems are arithmetic cores with the bridge as hypothesis. The 'NOT closed' / 'running total 5 of 10' lines below are historical.
 --
 -- TEN-LEAF MAP (rationality_proofs.md §5, lines 205–226, confirmed against the case count at
 -- line 334–336, "C21 … row 15: 10 (deg 4; q = 1; deg 3; deg 2 with P ≥ 0: three intervals for v;

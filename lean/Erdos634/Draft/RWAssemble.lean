@@ -1,6 +1,6 @@
 -- Draft/RWAssemble.lean — `Δ₁ = W₁ ⊔ East`: a dissection of the west piece `W₁` by tiles of
 -- model `M` (sides `(ef, f²−e², f²)`) extends to a dissection of `Δ₁(e,f)` with `f²` more tiles.
--- Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 import Erdos634.Draft.RWEast
 
 open scoped Classical

@@ -5,7 +5,7 @@
 --   4C0+10C1+10C2 = 24 and 20C0+2C1+2C2 = 24, i.e. C0 = 1, C1+C2 = 2, so every corner holds exactly one tile angle: the target is a permutation
 --   of (4,10,10), case (i) (the tile itself, isosceles, tiles T).  Hence for a target that is not case (i) it is impossible; for case (i) it is
 --   not a counterexample.  So the print omits it correctly (it is case (i)); the omission is an unstated one-line step, not a gap.
---   Conditional on `T51e.TriConjData` (not in Lean) exactly as `survivor_A/B`.
+--   Conditional on `T51e.TriConjData` exactly as `survivor_A/B` (audit CH4 N4: this is the conditional form; `TriConjData` is discharged, unconditional in `T51h3.kill_4_10_10_unc`).
 -- NOTE, UNAUDITED.  Credit: Laczkovich (Discrete Math. 140 (1995) Thm 5.1; Combinatorica 10 (1990)), Beeson-Zhang.
 import Erdos634.Draft.LaczFormalDM140T51e
 

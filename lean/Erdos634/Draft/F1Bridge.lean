@@ -8,7 +8,7 @@
 -- Pattern mirrors `Draft/ThmIsoShBridge.lean`'s `base_alpha_of_isoTP`.
 --
 -- Key sine identity: sin(2π/3 − α) = sin(π/3 − α) + sin α.
--- ZERO sorry.  Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- ZERO sorry.  Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 
 import Erdos634.Draft.ThmIsoShBridge
 import Erdos634.Draft.FluxE2Pi3Row7

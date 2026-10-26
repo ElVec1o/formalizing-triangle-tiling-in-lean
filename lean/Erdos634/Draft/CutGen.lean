@@ -1,5 +1,5 @@
 -- Draft/CutGen.lean — a cevian cut of a triangle: `ABC = ABP ⊔ APC`, P on BC, general.
--- Coordinate-free; reused by the R-W and R-A gluing (prop:cevianatom).  Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- Coordinate-free; reused by the R-W and R-A gluing (prop:cevianatom).  Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 import Erdos634.CertGeom
 import Erdos634.CertNode
 

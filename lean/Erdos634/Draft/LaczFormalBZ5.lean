@@ -1,8 +1,8 @@
 -- Draft/LaczFormalBZ5.lean -- Beeson-Zhang (arXiv 2604.01314v1) Theorem 5.2, assembly: an equilateral triangle tiled by (alpha, beta, 2 pi/3), alpha not in Q pi, has commensurable sides.
 --   bridge: `exists_convpoly_of_equilateral` (a triangle with equal sides is a convex polygon with all angles pi/3, same carrier);
 --   `bz_lemma35_tri`: NotComb a b c is impossible (LaczFormalBZ4, after relabeling the model by the permutation of `TwoPiThreeData`);
---   `bz_ab_comm`: a, b commensurable (Lemma 3.6: an a-relation and a b-relation, `comm_of_two_combs`);
---   `bz_thm52`: a, b, c pairwise commensurable (with `bz_c_rational` of LaczFormalBZPhi3).
+--   (audit CH3 N3: `bz_ab_comm` and `bz_thm52` are NOT in this file; they are in LaczFormalBZ6.)
+--   this file also has `tpt_swap` and `convPoly3*`.
 -- UNAUDITED.  Credit: Beeson-Zhang (arXiv 2604.01314v1, Thm 5.2), Laczkovich (DCG 48 (2012), Sect. 4, 7: the graphs Gamma_a and the invariant Phi).
 import Erdos634.Draft.LaczFormalBZ4
 import Erdos634.Draft.LaczFormalBZPhi3

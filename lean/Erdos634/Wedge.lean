@@ -123,3 +123,5 @@ theorem sector_eq_halfplanes {θ : ℝ} (h0 : 0 < θ) (hπ : θ < Real.pi) :
   Set.Subset.antisymm (sector_subset_halfplanes hπ) (halfplanes_subset_sector h0 hπ)
 
 end Erdos634.Wedge
+
+-- NOTE 2026-10-26 (audit-fix pass; comment only, UNAUDITED wording): (CH8 N10) The header 'Draft (E2h)' is stale: this file is PROVED, not a draft. `polarBox`/`sector` here (namespace Erdos634.Wedge) duplicate `SectorArea.polarBox`/`sector` (statements equal; `E2Join.volume_wedge` connects them): confusion risk only. In-place docstring/name edits are deferred because they change this module's olean and force a rebuild of ~3,960 dependents.

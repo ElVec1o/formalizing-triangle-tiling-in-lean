@@ -1,5 +1,5 @@
 -- Draft/LaczFormalR2Ext.lean -- R(a) = R0(a) at the further certified 5-smooth denominators n = 5, 80, 81, 90, 96, 100, 108, 120, 125, 128, 135, 144, 150 (chunked light kernel certificates, `LaczFormalR2G_n`);
--- extends `CertN` / `lemmaS_smooth` / `l9_smooth` of `LaczFormalR2`.  UNAUDITED.  Credit: Laczkovich (1995, Lemma S, Thm 5.1/5.3); our CaseACorF, `Lite` chunking.
+-- [audit CH5 N7: n = 160, 162, 180, 192, 200 (`allCert_160..200`, R2G_160..R2G_200) are NOT imported here but by LaczFormalClassifyFinal3] extends `CertN` / `lemmaS_smooth` / `l9_smooth` of `LaczFormalR2`.  UNAUDITED.  Credit: Laczkovich (1995, Lemma S, Thm 5.1/5.3); our CaseACorF, `Lite` chunking.
 import Erdos634.Draft.LaczFormalR2
 import Erdos634.Draft.LaczFormalR2G_5
 import Erdos634.Draft.LaczFormalR2G_80

@@ -222,3 +222,5 @@ end Erdos634.InvariantCore
 #print axioms Erdos634.InvariantCore.tile_value_pm
 #print axioms Erdos634.InvariantCore.tile_value_rotation
 #print axioms Erdos634.InvariantCore.integrality_parity
+
+-- NOTE 2026-10-26 (audit-fix pass; comment only, UNAUDITED wording): (CH8 N5) `tile_value_reflection (v : Z) : -(-v) = v` is `neg_neg`; its docstring ('A reflection reverses the traversal and negates the weight') is not what the statement says: it is trivial, kept as a marker. `integrality_parity` (:204) is only the sign-sum parity; the docstring's 'ratio M integer with M = N mod 2' is the intended use, the statement is about signs only. In-place docstring/name edits are deferred because they change this module's olean and force a rebuild of ~2,960 dependents.

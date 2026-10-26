@@ -1,6 +1,6 @@
 -- Draft/TileCountFamilies.lean — existence side of "all N": the set of tile counts is closed under
 -- N ↦ k²N (Ladder), and contains 1, 3, a²+b² (all a,b ≥ 1), hence every k², 3k², k²(a²+b²);
--- plus 11m² (m ≥ 2).  UNAUDITED.  Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- plus 11m² (m ≥ 2).  UNAUDITED.  Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 import Erdos634.Ladder
 import Erdos634.Draft.PrimeWitness2
 import Erdos634.Draft.Equilateral3

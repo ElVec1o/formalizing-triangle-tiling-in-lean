@@ -1,7 +1,7 @@
 -- Draft/A1CornerLattice.lean — row0c Lemma 1 (b′) (node A1): every tile corner lies in P + L.
 --
 -- Formalization debt on a paper-level PROVED result (PROOF_row0c.md §3.1 with repair (b′) of
--- Paperwork P1 A1); NOT /goal progress.  Imported into All.lean (All.lean:656); on the theoremP_6 closure (UNAUDITED).  H59: no (e, f) evaluated.
+-- Paperwork P1 A1); NOT /goal progress.  Imported into All.lean (All.lean); on the theoremP_6 closure (UNAUDITED).  H59: no (e, f) evaluated.
 --
 -- Statements.
 -- * `corner_mem_edgeSpan` (any `Dissection`, no angle hypothesis): every tile corner, and every

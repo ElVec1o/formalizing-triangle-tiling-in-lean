@@ -7,7 +7,7 @@
 --
 -- Build: ApexLegWord, ApexWitness44, ApexFrameReal (and their deps) oleans in $S, then
 --   (plus ApexR2Frame, MirrorStripR2Glue oleans)
---   lake env bash -c 'LEAN_PATH=$S:$LEAN_PATH lean Erdos634/Draft/ApexNormal.lean'
+--   Build only via the build script
 import Erdos634.Draft.ApexFrameReal
 import Erdos634.Draft.ApexWitness44
 import Erdos634.Draft.ApexR2Frame

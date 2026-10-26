@@ -206,3 +206,5 @@ theorem word_of_chain_sum_witness :
 
 
 end Erdos634.EdgeWordConversion
+
+-- NOTE 2026-10-26 (audit-fix pass; comment only, UNAUDITED wording): (CH8 N1) The docstring placed on `sideLen` (lines ~34-36) is the one belonging to `chain_edge_length_mem_model` (misplaced). CONVENTION TRAP: `sideLen D i = dist (pts i) (pts (i+1)) = sideOpp D (i+2)` (TilePlacement.lean:240); so `sideLen D 0` is the side BETWEEN vertices 0 and 1 (the 'c' side in the sideOpp convention where sideOpp 0 = a), although the docstring calls it `a`. It is NOT sideOpp indexing. No consumer error found (`word_of_chain_sum` uses only the multiset of the three lengths). In-place docstring/name edits are deferred because they change this module's olean and force a rebuild of ~2,850 dependents.

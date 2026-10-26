@@ -12,7 +12,7 @@
 --   • Coprimality argument: u.den = 1, so u.num² = N²+14N+1 in ℤ.
 --   • `disc_not_square_prime` gives the contradiction.
 --
--- ZERO sorry.  Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- ZERO sorry.  Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 
 import Erdos634.Draft.F1AlgebraPin
 import Erdos634.Draft.DiscNotSquarePrime

@@ -4,7 +4,7 @@
 --
 -- This is the F1-analogue of `base_alpha_area_identity` in Draft/ThmIso.lean.
 -- Proof: two det-sq formulas + abs_detTri_target → square-root argument.
--- ZERO sorry. Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04) (formalization debt).
+-- ZERO sorry. Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04) (formalization debt).
 --
 -- Contribution: unlocks the algebraic chain for `F1FreeStatement` (prop:F1free, C8).
 

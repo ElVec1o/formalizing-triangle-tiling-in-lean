@@ -2,7 +2,7 @@
 -- (case `F = (p,0,0)`, `p in {3,4,6,10}`, tile angle `a_i = n/p`): (i) `pick_i`: a small `i0 <= 19` with `p | b + i0` and `gcd(i0,a) = 1`
 -- (decidable case check over the residue of `b` mod `p` and the primes 2,3,5 dividing `a`); (ii) `Q_core`: a unit `k = p t - 1` with `k b = i0 + p a w`.
 -- Replaces Laczkovich's interior-vertex argument ((4) and conjugates k = 5,7,11,13 on p. 92 of Discrete Math 140 (1995)) by the corner equation `F . x'(k) = 1`
--- at one explicit unit.  UNAUDITED (NOTE).  Credit: Laczkovich (Discrete Math 140 (1995) Thm 5.1; DCG 48 (2012)), Beeson-Rosu, Beeson.
+-- at one explicit unit.  AUDITED 2026-10-26 (CH6 full read, no defect; was UNAUDITED) (NOTE).  Credit: Laczkovich (Discrete Math 140 (1995) Thm 5.1; DCG 48 (2012)), Beeson-Rosu, Beeson.
 import Mathlib
 
 namespace Erdos634.Draft.LaczFormal

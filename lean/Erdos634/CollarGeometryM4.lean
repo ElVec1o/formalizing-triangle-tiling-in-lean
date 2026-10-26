@@ -15,7 +15,7 @@ certificate for all `176` translated pieces, built directly (as `Tiling44Bridge`
 `PgramTiling22Bridge` themselves are), using `TranslateDissection`'s placement primitive.
 
 This file checks the exact placement geometry worked out by hand
-(internal working notes's 2026-09-05 entries), against the real coordinate data, **before**
+(`internal working notes`'s 2026-09-05 entries), against the real coordinate data, **before**
 attempting the (much larger) containment/disjointness/area-sum proof for the combined list:
 
 * `pgram_scaled_corners`: `PgramTiling22`'s four corners, rescaled `×2` (to match `Tiling44`'s `×8`
@@ -169,3 +169,5 @@ theorem piece0_scaled_pts :
   · have := key 0 0 0 (by constructor <;> decide); rw [this]; norm_num
   · have := key 1 8 0 (by constructor <;> decide); rw [this]; norm_num
   · have := key 2 11 3 (by constructor <;> decide); rw [this]; push_cast; congr 1 <;> ring
+
+-- NOTE 2026-10-26 (audit-fix pass; comment only, UNAUDITED wording): (CH1 N6) The header sentence 'the collar's other placements ... not yet built' is STALE: CollarContainM4 / CollarAreaM4 build them (CollarAreaM4 does the area sums). In-place wording left (olean cascade, ~2,600 dependents).

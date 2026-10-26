@@ -630,3 +630,5 @@ theorem rtri_subset {Dn : ℝ} (hD : 0 < Dn) {x₀ y₀ x₁ y₁ x₂ y₂ : �
   · exact h2
 
 end Erdos634.CertNode
+
+-- NOTE 2026-10-26 (audit-fix pass; comment only, UNAUDITED wording): (CH1 N13) The header mentions `build23.py` / `gen_tree.py`, Python generators. They are LEGACY (written before the BIG-JOBS-IN-RUST rule); the soundness lemmas in this file are the whole trust base regardless of the generator. Any new generator must be Rust (certgenm/certgens/certgenx). In-place wording left (olean cascade, ~2,860 dependents).

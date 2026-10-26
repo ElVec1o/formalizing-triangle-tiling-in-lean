@@ -429,3 +429,5 @@ theorem volume_stdCarrier_half : volume stdCarrier = 1 / 2 := by
   rw [← h2]; ring
 
 end Erdos634.AreaDet
+
+-- NOTE 2026-10-26 (audit-fix pass; comment only, UNAUDITED wording): (CH1 N4) The paragraph near line 139 ('what remains (not yet done) is showing the two triangles' union is exactly the unit ...') is STALE: the next section proves `volume_stdCarrier_half`, which closes it. In-place wording left (docstring edit would rebuild ~4,400 dependents).

@@ -92,3 +92,5 @@ end Erdos634.BeesonH1
 
 #print axioms Erdos634.BeesonH1.lemma1_of_laczkovich
 #print axioms Erdos634.BeesonH1.lemma6_of_laczkovich
+
+-- NOTE 2026-10-26 (audit-fix pass; comment only, UNAUDITED wording): (CH1 N10) SUPERSEDED: the header says Lacz51/Lacz53 are 'geometry, not in Lean'. They are now in Lean (LaczFormal51*/LaczFormal53) and `lemma1_unconditional` (used by BeesonMap27a, BeesonMap32b) is the unconditional form; this file is the earlier CONDITIONAL form. Its statements are correct (laczList matches Laczkovich 1995 Thm 5.1 (iii)-(vii)). In-place wording left (docstring edit rebuilds ~410 dependents).

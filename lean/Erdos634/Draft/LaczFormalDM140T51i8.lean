@@ -11,7 +11,7 @@ namespace Erdos634.Draft.LaczFormal4
 namespace T51d
 open T51dP
 
-/-- **Theorem 5.1 (DM 140, p. 89-90), the printed output** for tile angles `(alpha, beta, gamma)` (in this order) and target angles `(a0, a1, a2)` in some order. -/
+/-- **WARNING (audit CH4 N5): clause (iii) here has the bare first alternative `alpha = pi/3`, strictly WEAKER than the printed list; the exact statement is `T51n.Out51x` / `T51p.Out51p`.**  **Theorem 5.1 (DM 140, p. 89-90), the printed output** for tile angles `(alpha, beta, gamma)` (in this order) and target angles `(a0, a1, a2)` in some order. -/
 def Out51 (α β γ a0 a1 a2 : ℝ) : Prop :=
   T3 a0 a1 a2 α β γ ∨ (γ = Real.pi / 2 ∧ T3 a0 a1 a2 α α (2 * β)) ∨
   (T3 a0 a1 a2 (Real.pi / 3) (Real.pi / 3) (Real.pi / 3) ∧
@@ -130,10 +130,10 @@ theorem outP_realP {n : ℕ} (hn : 0 < n) (m A : Fin 3 → ℝ) (na : Fin 3 → 
 Hypotheses beyond the geometric front-lemma data (`hpos`..`hvc`, all consequences of a similar dissection of a triangle via `RG.stile_identity`):
 * `hna`, `hmin`: a least common denominator `n` of the tile angles (`m l = na l * pi / n`, `gcd(na) = 1`);
 * `Rz`: an abstract predicate "this vector is the angle-count vector of a vertex of the tiling" carried by `hvc`;
-* `hconj` (the content of `TriConjData` + the conjugate angle rule, ingredients C1-C5 of THM51_PLAN, NOT proved in Lean): for the front-lemma
+* `hconj` (the content of `TriConjData` + the conjugate angle rule, ingredients C1-C5 of THM51_PLAN, proved in Lean since: `T51i2.conjTile_geo`; audit CH4 N5): for the front-lemma
   role assignment `(a, b, l)` (zero column `l`), the conjugate tilings belonging to all `k` prime to `2n` exist: `ConjTile`;
 * `hkill` (for the roles `(a, b, l)` of the front lemma, zero column `l`): the three residue tiles (4,6,14)/24, (4,2,18)/24, (4,10,10)/24 force the target to be a permutation of the tile
-  (`T51e.thm51_survivors_dead_of_conj`, `T51g.kill_4_10_10`, conditional on `TriConjData`).
+  (`T51e.thm51_survivors_dead_of_conj`, `T51g.kill_4_10_10`, conditional on `TriConjData`; discharged by `T51i3.hkill_geo`, audit CH4 N5).
 Conclusion: the printed `Out` (i)-(vi) for some ordering of the tile angles, or the case E1 (`m a = pi/4`, `p = 4`, `q = 0`, target `(pi/4,pi/4,pi/2)`:
 T is the isosceles right triangle; the printed case (vii) via "Theorem 2.3 and Corollary 10 of [Combinatorica 1990]", NOT formalized here). -/
 theorem thm51_modulo_conjP

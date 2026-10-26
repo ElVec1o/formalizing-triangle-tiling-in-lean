@@ -1,6 +1,6 @@
 -- Draft/RAAssemble.lean — `Δ₁ = West ⊔ A₁ ⊔ East`: a dissection of the atom `A₁ = (A,Q,P)`
 -- (obtained from the target `ABC` by thm:ladder at ratio σ) plus the two `f·T` pieces gives a
--- dissection of `Δ₁(e,f)`.  Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- dissection of `Δ₁(e,f)`.  Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 import Erdos634.Draft.RAPieces
 import Erdos634.Draft.RWAssemble
 

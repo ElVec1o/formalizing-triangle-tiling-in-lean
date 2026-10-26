@@ -1,8 +1,8 @@
--- Draft/FluxE2Pi3Row8F2.lean — ROW 8, "Lemma W for F2" (internal working notes,
+-- Draft/FluxE2Pi3Row8F2.lean — ROW 8, "Lemma W for F2" (`internal working notes`,
 -- §3): the boundary closed forms `Φ_{f_α}(∂F2) = ±ν(c²−a(a+2b)−b(2a+b))`,
 -- `Φ_{f_β}(∂F2) = ±ν(c²−a(a+2b)−b(2a+b))` (same expression for both characters) on the F2
 -- target (shape (2α, 2β, π/3), paper `sub:shapes`), from `Draft/FluxE2Pi3Boundary.lean`.
--- Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 --
 -- Note: the expression c²−a(a+2b)−b(2a+b) = c²−a²−4ab−b² equals −3ab only when
 -- c²=a²+ab+b² (the 120°-tile identity).  The lemmas here state the raw form to avoid

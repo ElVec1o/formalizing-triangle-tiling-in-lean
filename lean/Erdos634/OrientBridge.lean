@@ -287,3 +287,5 @@ theorem edgePos_injOn_of_disjoint {N : ℕ} (D : Dissection N) (dir : Plane →�
   exact Erdos634.Contiguity.distinct_left_endpoints (hnd e he) (hnd e' he') h heq
 
 end Erdos634.OrientBridge
+
+-- NOTE 2026-10-26 (audit-fix pass; comment only, UNAUDITED wording): (CH8 N3) The header sentence 'the indexing map is not built here, so the combinatorial theorems still do not yet apply' and the docstring of `edgePos_injOn_of_disjoint` (':275-276', 'remaining geometric obligation') are SUPERSEDED: the section note at :258-262 and `WallInjective.shadows_disjoint` discharge it. In-place docstring/name edits are deferred because they change this module's olean and force a rebuild of ~3,880 dependents.

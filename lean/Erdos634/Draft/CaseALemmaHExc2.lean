@@ -5,7 +5,7 @@
 -- equations in A = (y − ix)/2, B = (y + ix)/2, whose only solutions give 2X² ∈ {2r², 3x², 10r², …},
 -- never a prime ≥ 5.  (This replaces LEMMA_H.md step 6's conductor fact / square-class tables.)
 -- Then `lemmaH` : Lemma H as written, unconditional.
--- Formalization debt; NOT /goal progress.  Imported into All.lean (All.lean:634); on the theoremP_6 closure (UNAUDITED).  H59: no (e, f) evaluated.
+-- Formalization debt; NOT /goal progress.  Imported into All.lean (All.lean); on the theoremP_6 closure (UNAUDITED).  H59: no (e, f) evaluated.
 import Erdos634.Draft.CaseALemmaHGlue
 
 namespace Erdos634.Geometry.CaseA.LemmaH

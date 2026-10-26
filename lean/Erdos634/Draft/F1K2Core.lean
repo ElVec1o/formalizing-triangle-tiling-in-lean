@@ -9,7 +9,7 @@
 -- Together with `tri_adjacent_edges_inter_vertex` (BLOCKER-K2, F1BoundaryK2.lean) this
 -- closes Lemma K₂: T′ cannot have its γ-vertex at V₂ (or any corner), so T′ cannot exist.
 --
--- Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).  ZERO sorry.
+-- Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).  ZERO sorry.
 
 import Erdos634.Draft.F1V2Corner
 

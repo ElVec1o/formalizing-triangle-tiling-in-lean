@@ -1,6 +1,6 @@
 -- Draft/RegionTiling.lean — tilings of arbitrary closed regions by congruent triangles, with union
 -- and transport.  The collar induction (thm:realize12) glues non-triangular pieces (parallelogram
--- columns), which `Dissection` (triangle targets only) cannot express.  Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- columns), which `Dissection` (triangle targets only) cannot express.  Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 import Erdos634.Draft.RWGlue
 
 open scoped Classical

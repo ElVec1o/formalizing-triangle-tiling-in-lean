@@ -1,6 +1,6 @@
 -- Draft/WBrick.lean — step (a) of the 7m² plan: in the W-frame, the parallelogram
 -- Φ[0,A]×[0,B] is two triangles cut along its diagonal.  Generic in (A,B); the (3,2) and (2,3)
--- bricks (tile (16,24,32), diagonal 32) are the instances.  UNAUDITED.  Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- bricks (tile (16,24,32), diagonal 32) are the instances.  UNAUDITED.  Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 import Erdos634.Draft.WFrame
 import Erdos634.SssCongruent
 import Erdos634.Draft.SumTwoSquares

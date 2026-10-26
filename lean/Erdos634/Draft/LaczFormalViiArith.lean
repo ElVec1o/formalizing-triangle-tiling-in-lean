@@ -1,7 +1,7 @@
 -- Draft/LaczFormalViiArith.lean -- exact arithmetic for case (vii) of Laczkovich 1995 Thm 5.1 (isosceles right target (pi/4,pi/4,pi/2)):
 --   * Q-independence of 1, sqrt2, sqrt3, sqrt6 and of 1, sqrt2, b (b = sin(pi/8), b^2 = (2-sqrt2)/4);
 --   * the three arithmetic contradictions (n = 8 (1,2,5); n = 12 (3,4,5); n = 12 (1,3,8)) from the leg word, the hypotenuse word and the area identity.
--- UNAUDITED.  Credit: Laczkovich (1995; "similar arguments" p. 94).  The obstructions were found by exact computation (internal working notes).
+-- AUDITED 2026-10-26 (CH6 full read, no defect; was UNAUDITED).  Credit: Laczkovich (1995; "similar arguments" p. 94).  The obstructions were found by exact computation (internal working notes).
 import Mathlib
 
 namespace Erdos634.Draft.LaczFormal

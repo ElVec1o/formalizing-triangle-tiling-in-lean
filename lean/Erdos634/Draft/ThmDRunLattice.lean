@@ -3,9 +3,9 @@ import Erdos634.Draft.ThmDRunConst
 
 /-!
 Credit: the method (rigidity window, Lemmas 30-34, row induction, Theorem 37) is adapted from M. Beeson and G. Rosu, 'Tiling a triangle into a prime number of congruent triangles' (preprint, 16 Oct 2026); the transfer to the tile with gamma = 2 alpha (fan lemma at straight points, windows u and v, Lemma K) is ours. Here: the row induction on a run (their Lemmas 32-34, Theorem 37).
-# Theorem D' run port, module 2: the lattice over a side for the gamma = 2 alpha tile  (DRAFT, NOT COMPILED, UNAUDITED)
+# Theorem D' run port, module 2: the lattice over a side for the gamma = 2 alpha tile  (compiled 2026-10-18, oleans present; UNAUDITED; not in All) [audit SL9/SL10 D1, 2026-10-26: the earlier "NOT COMPILED" header was false]
 
-Written 2026-10-18 while the Lean slot was busy; never run through `lake`/`lean`.  Not in `All`.
+Written 2026-10-18 while the Lean slot was busy; (stale, see title) was believed never run through `lake`/`lean`.  Not in `All`.
 
 Port of `Draft/SideRunGLattice.lean`, sections 1-2 (lattice points, side functionals, levels, the quadratic form, segments),
 to the tile `(a, b, c) = (u^2, v^2 - u^2, u v)`.  Everything there that is free of a `SetupG` is re-stated with the constants

@@ -4,7 +4,7 @@
 --   Wt (m1+m2) = Sh(A m2,0)(Wt m1) ∪ Rect(A m2..A(m1+m2), B m1..B(m1+m2)) ∪ Sh(0,B m1)(Wt m2).
 -- Count: N1 + 2B m1 m2 + N2, so N = B m² ((2f²-1)m²) is closed under sums.  f=2: A=6,B=7 (WAdd.Wt).
 -- `WClosed` records the closure; NO base case is claimed here (W_1 itself is L7/L8).  UNAUDITED.
--- Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 import Erdos634.Draft.WGridF
 
 open scoped Classical

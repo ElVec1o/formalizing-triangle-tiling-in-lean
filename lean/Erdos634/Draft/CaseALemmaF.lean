@@ -14,7 +14,7 @@
 --   * With `F·a = n`, the right-isosceles exclusion is unnecessary too (`lemmaF_all`).
 --
 -- `saw/relSpace/trivSpace` (CaseACorF) and `uu/FF/ev/K1/K2/lemmaKStar` (CaseALemmaKStar) are reused.
--- Formalization debt on a paper-level PROVED node; NOT /goal progress.  Imported into All.lean (All.lean:650).
+-- Formalization debt on a paper-level PROVED node; NOT /goal progress.  Imported into All.lean (All.lean).
 import Erdos634.Draft.CaseALemmaKStar
 
 open scoped BigOperators

@@ -5,7 +5,7 @@
 --     unless n ∈ {5, 6, 8, 10, 12, 16, 20, 24}  ⇒ HCore θ by `hcore_of_primitive`;
 --   * exceptional branch: θ is one of the eleven angles; HCore there from π/4, π/6, π/3 (proved)
 --     and π/8, π/12, π/10, π/5 (HYPOTHESES `hexc`, with their complements via `hcore_compl`).
--- Formalization debt; NOT /goal progress.  Imported into All.lean (All.lean:633).  H59: no (e, f) evaluated.
+-- Formalization debt; NOT /goal progress.  Imported into All.lean (All.lean).  H59: no (e, f) evaluated.
 import Erdos634.Draft.CaseALemmaHExc
 
 namespace Erdos634.Geometry.CaseA.LemmaH

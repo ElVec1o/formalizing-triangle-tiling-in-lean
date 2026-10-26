@@ -1,6 +1,6 @@
 -- Draft/RefineTiles.lean — refine every tile of a CongruentDissection by the same congruent
 -- dissection: if D has N tiles congruent to D.model, and E has M tiles with D.model ≅ E.target,
--- then there is a CongruentDissection (N*M) of D.target with model E.model.
+-- then there is a CongruentDissection (N*M) with model E.model (audit SL13: the Lean statement does NOT assert F.target = D.target).
 -- (cevian split lemma: E = a 2-tile dissection of D.model.)  UNAUDITED.  NOT in All.lean.
 import Erdos634.Compose
 import Erdos634.DissectionMap

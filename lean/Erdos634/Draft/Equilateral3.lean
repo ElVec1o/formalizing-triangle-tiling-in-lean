@@ -1,6 +1,6 @@
 -- Draft/Equilateral3.lean — `CongruentDissection 3`: the equilateral triangle cut into three
 -- (30°,30°,120°) triangles from its centre.
--- Imported via AllNew8.lean:183 → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- Imported via AllNew8.lean:183 → All.lean (stale "NOT imported" header corrected 2026-10-04).
 import Erdos634.Draft.CentroidSplit
 import Erdos634.Draft.SumTwoSquares
 

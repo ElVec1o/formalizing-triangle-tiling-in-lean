@@ -242,3 +242,5 @@ theorem witness_T_P1 : (0 : ℂ) = 0 ∧ (((1 : ℂ) = 0 ∧ (-1 : ℂ) = 0) ∨
 #print axioms Erdos634.LemmaSEvenT.witness_T_P1
 
 end Erdos634.LemmaSEvenT
+
+-- NOTE 2026-10-26 (audit-fix pass; comment only, UNAUDITED wording): (CH7 N1) The header says 'No `decide` is needed'. True for `key1`/`theoremT`; only the ZMod 7 witnesses `witness_T_P2`/`witness_T_P1` (lines ~226-237) use `by decide`. Docstring left (olean cascade, ~2,390 dependents).

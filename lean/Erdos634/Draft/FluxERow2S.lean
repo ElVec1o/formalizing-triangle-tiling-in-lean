@@ -1,6 +1,6 @@
 -- Draft/FluxERow2S.lean — ROW 2, THEOREM S ASSEMBLED (internal working notes §5 "Proof of
 -- Theorem S"): a `CongruentDissection` whose target is similar to its model has a prime tile count
--- `N ≢ 3 (mod 4)` or `N = 3`.  Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- `N ≢ 3 (mod 4)` or `N = 3`.  Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 --
 -- Chain (all cited, none re-derived here):
 --   Lemma W  `Row2.lemmaW_not_prime` (Draft/FluxCRow2)            — so `π ∈ 2Λ`;

@@ -11,7 +11,7 @@
 --      → y_q = νb > 0
 --   6. no_prime_F4_form  →  N prime contradicts N = (xa + y_q)(2xa + y_q)  →  False.
 --
--- ZERO sorry.  Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- ZERO sorry.  Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 
 import Erdos634.Draft.FluxPaper
 import Erdos634.Draft.FluxE2Pi3Row8F4

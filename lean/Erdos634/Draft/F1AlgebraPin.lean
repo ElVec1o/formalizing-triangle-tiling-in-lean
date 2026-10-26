@@ -9,7 +9,7 @@
 -- This is a COMPONENT of the full F1FreeStatement (C8 / prop:F1free); the geometric
 -- Steps 3–5 (side-word separation, ℚ-independence of b, corner argument) are NOT here.
 --
--- ZERO sorry.  Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- ZERO sorry.  Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 
 import Erdos634.Draft.FluxPaper
 import Erdos634.Draft.FluxE2Pi3Row7

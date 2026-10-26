@@ -1,7 +1,7 @@
 -- Draft/RWStatementProof.lean — S4 / `RWStatement` (Theorem R-W): proof.
 -- Route: relabel target → Row14.setup → N e² = S²(2f²−e²) → `w_arith` (k = 1) → sides of the target
 -- (law of cosines) → scale by f²/c → SSS to `W₁(e,f)` → `rw_tiled`.
--- Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 import Erdos634.Draft.RWAssemble
 import Erdos634.Draft.RWArith
 import Erdos634.Draft.ScaleBaseBetaFull

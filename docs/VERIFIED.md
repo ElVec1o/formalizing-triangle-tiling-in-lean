@@ -1,4 +1,4 @@
-# The nine VERIFIED (internal) statements
+# The nine VERIFIED (internal) statements (unchanged in version 3.0)
 
 ## What the label means, and what it does not
 
@@ -219,3 +219,17 @@ DCG 48 Theorem 3.4 parts (i) and (iii) (not covered).
   coordinate sqrt 2 - 1) was added to address this; it is NOTE/UNAUDITED and has not been read by a second reader.
 * **Caveats.** Two internal readers, no outside check. Reflections are not an issue here (no congruence notion
   occurs in the statement).
+
+
+## Version 3.0: no new VERIFIED label
+
+Version 3.0 adds no statement to this list, and none of the nine changed: the modules behind them are byte-identical or comment-only changed since 2.0 (the two modules with code changes, `LaczFormalRGEnds` and `LaczFormalRGSideStep`, differ only in `#print axioms` lines; see `RELEASE_NOTES_v3.0.md`). The checks V1 to V4 were **not** completed for any new statement. What exists for the new families is a project-internal audit (AI readers): its verdicts are in `COVERAGE_V3_UPDATE.md`, section 2, and read "SOUND WITH GAPS" or "SOUND WITH MINOR GAPS", meaning named closing tasks and no error found. In particular:
+
+| family | internal audit verdict | V1 (statement vs print) | V2 (axioms) | V3 (definitions) | V4 (witnesses) | label |
+|---|---|---|---|---|---|---|
+| `L95C*` (Laczkovich 1995, constructions) | SOUND WITH GAPS, re-audit SOUND WITH MINOR GAPS | done by internal readers on page images; pictures are readings | standard axioms (48 + 31 names, then 41 in the re-audit) | read, no unfaithful definition found | witnesses for each block | NOTE/UNAUDITED |
+| `BRPFW4*` (Beeson-Roșu Lemmas 32 to 34) | SOUND, with one statement-strength item found and fixed | done by internal readers; statement changes listed in `PRINTED_GAPS.md` item 71 | standard axioms | read | witnesses on tilings 99 and 126, controls; five hypotheses without control are named blockers B1 to B5 | NOTE/UNAUDITED |
+| `BRPFOwn*`, `BRPFApex*`, `W1L*`, `BRPFA..I` (Theorem 42, own route, printed route for Theorems 37, 41) | SOUND WITH GAPS (provenance wording, scan coverage, per-leaf witnesses) | done by internal readers | standard axioms (closure scan) | read | partial (see COVERAGE_V3_UPDATE section 4) | NOTE/UNAUDITED |
+| `B633N*`, `B633E*` (Erdős 633) | SOUND for the listed rows; chain SOUND WITH GAPS (upstream audits G9) | done by internal readers | standard axioms (73 names) | read | real tilings 143, 28, 3575, N = 100 | NOTE/UNAUDITED |
+
+**Nothing in the new modules has been compared with the print by anyone outside the project.** A label VERIFIED (internal) for any of them is intended for version 4.0 at the earliest, after the V1 to V4 gate has been completed for the particular statement.

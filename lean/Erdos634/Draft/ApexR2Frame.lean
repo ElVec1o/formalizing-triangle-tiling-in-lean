@@ -15,7 +15,7 @@
 -- fixed coordinates (P32); here they are re-derived for the frame of an arbitrary real dissection.
 --
 -- Build: ApexFrameReal, MirrorStripR2Glue oleans in $S, then
---   lake env bash -c 'LEAN_PATH=$S:$LEAN_PATH lean Erdos634/Draft/ApexR2Frame.lean'
+--   Build only via the build script
 import Erdos634.Draft.ApexFrameReal
 import Erdos634.Draft.MirrorStripR2Glue
 

@@ -1,6 +1,6 @@
 -- Draft/LaczFormalClassifyAll.lean -- CLASSIFICATION THEOREM for commensurable-angle tiles (Laczkovich 1995 Thm 5.1/5.3, congruent case), for the covered denominators n:
 --   `Covered n` := n has a prime factor >= 7 (`l9_generic`), or n is one of the 16 certified smooth n (`l9_smooth`), or n is one of the exceptional
---   n = 6, 8, 10, 12, 18, 24, 30, 60 (`R(a) = R0(a)` off the 27 exceptional triples by `allCertEx`; on them the table-driven `classify_*`).
+--   n = 3, 4 (`exc_dispatch_3/4`; audit CH4 N8), 6, 8, 10, 12, 18, 24, 30, 60 (`R(a) = R0(a)` off the 27 exceptional triples by `allCertEx`; on them the table-driven `classify_*`).
 --   Conclusion: the target is SIMILAR to the tile, or the tile is right-angled and the target is isosceles with an acute tile angle as base angle (`l9_generic` shape),
 --   or `ExcPair D`: one of six (tile, target) shapes: three valid ones at n = 6 and three tiles at n = 12, 30 with an equilateral target NOT excluded here.
 -- UNAUDITED.  Credit: Laczkovich (1995, 2012, 2020), Beeson-Rosu, Beeson.

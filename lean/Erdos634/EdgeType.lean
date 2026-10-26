@@ -563,3 +563,5 @@ theorem c_edge_endpoints (D : CongruentDissection N) (α β γ : ℝ)
     exact hval_inj (σ k) (σ (k + 1)) hne01
 
 end Erdos634.Geometry
+
+-- NOTE 2026-10-26 (audit-fix pass; comment only, UNAUDITED wording): (CH8 N12) The header's 'is not attempted here' (thm:chain / prop:gammatrap induction) is true for this file; GammaTrap.lean does it. `b_edge_endpoints` (:367) has no docstring.

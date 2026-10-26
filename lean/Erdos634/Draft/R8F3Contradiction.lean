@@ -12,7 +12,7 @@
 --   6. M := N+2s²−3z²; M² = s²(s²+4N); s | M; m := M/s;
 --      k := m−2s; k² = 3(4z²−s²) → 3|k → 3|N → N=3, contradicts N>3.
 --
--- ZERO sorry.  Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- ZERO sorry.  Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 
 import Erdos634.Draft.FluxPaper
 import Erdos634.Draft.FluxE2Pi3Row8F3

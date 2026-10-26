@@ -2,7 +2,7 @@
 -- Port of LaczFormalGraphLocal/Gen from `Dissection N` (target a triangle) to `RegionDissection N` (target a set).  The only place the target entered
 -- was (a) its local cone `Tgt` near the vertex and (b) the angle sum `sum tile localAngle = target.localAngle`; (b) is replaced by the hypothesis
 -- `sum tile localAngle + sum virtual widths = 2 pi` of `vertex_fan_ext`, proved for regions from volumes (`sum_localAngle_of_vol`).
--- UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Sect. 4), Beeson, Beeson-Zhang; port of the project's own LaczFormalGraph* modules.
+-- AUDITED 2026-10-26 (CH6 full read, no defect; was UNAUDITED).  Credit: Laczkovich (DCG 48 (2012), Sect. 4), Beeson, Beeson-Zhang; port of the project's own LaczFormalGraph* modules.
 import Erdos634.Draft.LaczFormalGraphGen
 import Erdos634.RegionDissection
 

@@ -3,7 +3,7 @@
 --   * `E_kill_dec` : okCert = true => no congruent dissection has these angles (via `E_kill`);
 --   * `tgt_nums` : the target angles of a dissection by a rational tile are u_j pi/n with natural u_j (sum n, each a nonneg integer combination of the tile angles);
 --   * `wire_tile` : table-checked classification step: the sorted target numerators equal the tile's own sorted triple (similar) or lie in the survivor list.
--- UNAUDITED.  Credit: Laczkovich (1995, Condition (E) of 2020); Beeson-Rosu.
+-- AUDITED 2026-10-26 (CH6 full read, no defect; was UNAUDITED).  Credit: Laczkovich (1995, Condition (E) of 2020); Beeson-Rosu.
 import Erdos634.Draft.LaczFormalCondE3
 
 open scoped BigOperators Classical

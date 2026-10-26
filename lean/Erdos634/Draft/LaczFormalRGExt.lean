@@ -1,7 +1,7 @@
 -- Draft/LaczFormalRGExt.lean -- S2 of PLAN_THM21: the UNIFORM fan `ExtFan` at any vertex of a dissection of a POLYGON (convex region), and the ray principle.
 -- Port of LaczFormalGraphExt (`Dissection N`, triangle target) to `RegionDissection N`.  The target's local cone and angle come from a LOCAL TRIANGLE
 -- (`ConvPoly.polygon_local`): a vertex/side-point of the polygon is a vertex/side-point of a triangle equal to the polygon near it.
--- UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Sect. 4: maximal segments; the vertices of A), Beeson, Beeson-Zhang; port of the project's LaczFormalGraphExt.
+-- AUDITED 2026-10-26 (CH6 full read, no defect; was UNAUDITED).  Credit: Laczkovich (DCG 48 (2012), Sect. 4: maximal segments; the vertices of A), Beeson, Beeson-Zhang; port of the project's LaczFormalGraphExt.
 import Erdos634.Draft.LaczFormalGraphExt
 import Erdos634.Draft.LaczFormalRGLoc
 import Erdos634.Draft.LaczFormalThm21Loc

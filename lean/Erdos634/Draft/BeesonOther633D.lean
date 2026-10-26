@@ -3,6 +3,8 @@ import Mathlib
 /-!
 # Beeson-Laczkovich-Zhang, "Solution of Erdos Problem 633" (arXiv 2604.03609 v3): Prop 29, arithmetic part (2)
 
+SUPERSEDED (2026-10-26, audit gap G8): the hypotheses named below (Beeson Thm 4 `hThm4` etc.) are discharged in the unconditional chain `B633NC`..`B633NI`, `B633EG`; this file is kept unchanged as a historical step.
+
 NOTE, UNAUDITED.  Credit: Beeson, Laczkovich, Zhang (statement and printed proof); Beeson (arXiv 1206.2229, Thm 4: `m^2 + N = 2k^2`, used here ONLY as a
 HYPOTHESIS `hThm4`, user caution: that paper is not fully trusted); Laczkovich (Thm 2.4, the existence part (1), NOT formalized); Zhang, Beeson-Rosu,
 Paliy, Herdt.  Formalization debt, not progress on the /goal outcomes.

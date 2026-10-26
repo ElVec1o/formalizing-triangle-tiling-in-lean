@@ -1,5 +1,5 @@
 -- Draft/RWPieces.lean — coordinates and side lengths of the cevian cut of the base-β target
--- `Δ₁(e,f)`: `Δ₁ = W₁ ⊔ East` (prop:cevianatom, Steps 1-2).  Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- `Δ₁(e,f)`: `Δ₁ = W₁ ⊔ East` (prop:cevianatom, Steps 1-2).  Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 import Erdos634.BaseBetaTargetCoord
 import Erdos634.CertCoord
 import Erdos634.Draft.RWGlue

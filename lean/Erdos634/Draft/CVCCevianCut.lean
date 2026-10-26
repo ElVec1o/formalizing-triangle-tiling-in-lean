@@ -6,7 +6,7 @@
 -- Here: from ANY atom tiling DA of A_{4k} (apex W, base U V) we build the genuine union
 -- CongruentDissection of Delta_{4k}, with all three carriers shown to cover Delta_{4k} and to have
 -- pairwise disjoint interiors, vertex-free (no Z[sqrt 15] coordinates): pure vector/inner-product algebra.
--- UNAUDITED; promotes no label.  Imported via AllNew6.lean → All.lean:851 (stale "NOT imported" header corrected 2026-10-04).  No sorry, no native_decide.
+-- UNAUDITED; promotes no label.  Imported via AllNew6.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).  No sorry, no native_decide.
 import Erdos634.Draft.FDCCevianAtom
 import Erdos634.UnionDissection
 import Erdos634.SssCongruent

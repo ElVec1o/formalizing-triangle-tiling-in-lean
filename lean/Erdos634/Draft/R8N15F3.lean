@@ -1,4 +1,4 @@
--- Draft/R8F3Contradiction.lean — No prime N > 3 admits a CongruentDissection with 2π/3 model
+-- Draft/R8F3Contradiction.lean — [audit SL14/15: NOT a prime statement; the theorems assume N = 15, composite] No CongruentDissection 15 admits a CongruentDissection with 2π/3 model
 -- and F3Data target (angles α, 2α, 3β; sides νc², νc(a+2b), 3νb(a+b)).
 --
 -- Proof route (PROOF_row8.md §3, F3 case):
@@ -12,7 +12,7 @@
 --   6. M := N+2s²−3z²; M² = s²(s²+4N); s | M; m := M/s;
 --      k := m−2s; k² = 3(4z²−s²) → 3|k → 3|N → N=3, contradicts N>3.
 --
--- ZERO sorry.  Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- ZERO sorry.  Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 
 import Erdos634.Draft.FluxPaper
 import Erdos634.Draft.FluxE2Pi3Row8F3

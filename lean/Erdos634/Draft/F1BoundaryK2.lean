@@ -6,7 +6,7 @@
 --
 -- This is BLOCKER-K2 of `prop:F1free` / `F1FreeStatement`.
 -- Pure geometry from AffineBasis; no dissection machinery.
--- Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).  ZERO sorry.
+-- Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).  ZERO sorry.
 
 import Erdos634.SideWall
 

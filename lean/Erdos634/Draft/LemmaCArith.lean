@@ -1,7 +1,7 @@
 -- Draft/LemmaCArith.lean — arithmetic core of Lemma C (C1), Steps 0–4 of
 -- internal working notes §1.
 -- Pure integer/real arithmetic: no geometry.  The geometric inputs (F1)-(F3) are hypotheses here.
--- Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 import Mathlib
 
 open scoped BigOperators

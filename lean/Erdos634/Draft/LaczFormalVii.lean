@@ -3,7 +3,7 @@
 --     rho * (sqrt2/2) = X0 sin x + X1 sin y + X2 sin z   (leg is packed by tile sides),
 --     rho            = Z0 sin x + Z1 sin y + Z2 sin z    (hypotenuse),
 --     rho^2          = 2 N sin x sin y sin z             (area identity).
--- Then the three (vii) triples are killed by arithmetic in `LaczFormalViiArith`.  UNAUDITED.  Credit: Laczkovich (1995).
+-- Then the three (vii) triples are killed by arithmetic in `LaczFormalViiArith`.  AUDITED 2026-10-26 (CH6 full read, no defect; was UNAUDITED).  Credit: Laczkovich (1995).
 import Erdos634.Draft.LaczFormalCaseVI
 
 open scoped Classical

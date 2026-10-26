@@ -21,7 +21,7 @@
 -- CaseALemmaHPiFour.lean.
 --
 -- Formalization debt on a paper-level PROVED node; NOT progress on the three /goal outcomes.
--- Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).  Hazard H59: no parameter pair (e, f) is evaluated here.
+-- Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).  Hazard H59: no parameter pair (e, f) is evaluated here.
 import Mathlib
 import Erdos634.Draft.FluxGRow3RPAnyLabel
 import Erdos634.Draft.FluxDSideWord

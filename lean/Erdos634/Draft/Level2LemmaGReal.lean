@@ -3,7 +3,7 @@
 -- apex frame.  Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).
 --
 -- Build (scratch oleans; never .lake): HalfTurnR4Real olean in $S, then
---   lake env bash -c 'LEAN_PATH=$S:$LEAN_PATH lean Erdos634/Draft/Level2LemmaGReal.lean'
+--   Build only via the build script
 import Erdos634.Draft.HalfTurnR4Real
 
 namespace Erdos634.Draft.Level2LemmaGReal

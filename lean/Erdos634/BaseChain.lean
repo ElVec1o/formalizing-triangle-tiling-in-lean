@@ -136,3 +136,5 @@ theorem base_chain_consecutive_meet {N : ℕ} (hN : 0 < N) (D : Dissection N)
     base_chain_reach D g c dir hwall a b hab hbase hline hface E hmono hmem hsurj k hk1⟩
 
 end Erdos634.BaseChain
+
+-- NOTE 2026-10-26 (audit-fix pass; comment only, UNAUDITED wording): (CH1 N5) `base_chain_consecutive_meet` is VACUOUS (its own docstring says so; ZZVacuityProbe proves it). No consumer uses it (grep 2026-10-26: only docstring mentions in WallEndpoints/OrientWord/AEdgeReading/MarchRunObject). Do NOT cite it. Not renamed/deleted: that changes the olean and forces a rebuild of ~3,760 dependents.

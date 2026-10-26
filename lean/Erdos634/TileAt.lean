@@ -752,3 +752,5 @@ theorem congruentDissection_boundary_figure_cases_at_vertex (D : CongruentDissec
   · exact Or.inr h
 
 end Erdos634.Geometry.Dissection
+
+-- NOTE 2026-10-26 (audit-fix pass; comment only, UNAUDITED wording): (CH8 N7) The header's 'Four blockers recur ...' list is the STALE blocker list that internal working notes warns about (partly corrected inside the same header). Authoritative status: lean/PAPER_MAP.md. Also the proof-comments near :500 and :527 and the docstring of `congruentDissection_endpoints_of_chain` (:480) speak of tiles 'presenting `a`/`b`' where a, b are TARGET VERTICES, not side lengths. In-place docstring/name edits are deferred because they change this module's olean and force a rebuild of ~3,720 dependents.

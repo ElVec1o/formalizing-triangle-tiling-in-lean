@@ -5,7 +5,7 @@
 --      to isosceles models;  its conclusion is `2*gamma = pi` when the side AB carries no gamma-length edge;
 --  (2) the base row of the side matrix at the model (1, 1, sqrt 3): `X + Y*sqrt 3 = mu*sqrt 3`, `mu^2 = N`, `mu` irrational
 --      force `Y = 0`, i.e. the base carries no `c`-edge;  then `2*(2pi/3) = pi` is absurd.
--- UNAUDITED.  Credit: Snover-Waiveris-Williams, Beeson (Triangle tiling I, Lemma 11 = Lemma R), Beeson-Rosu.
+-- AUDITED 2026-10-26 (CH6 full read, no defect; was UNAUDITED).  Credit: Snover-Waiveris-Williams, Beeson (Triangle tiling I, Lemma 11 = Lemma R), Beeson-Rosu.
 import Erdos634.Draft.LaczFormalT5
 import Erdos634.Draft.FluxERow2R
 

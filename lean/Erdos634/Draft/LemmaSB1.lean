@@ -18,7 +18,7 @@
 --     imported into All.lean, proves `hurwitzOddZero` with no hypothesis; note added 2026-10-03); it is proved in Draft/LemmaSB1Hurwitz.lean (`hurwitzOddZero`).
 --
 -- Formalization debt on a paper-level PROVED node; NOT progress on the three /goal outcomes.
--- Reuses `Erdos634.LemmaS.saw` from Draft/CaseACorF.lean (not redefined).  Imported into All.lean (All.lean:637).
+-- Reuses `Erdos634.LemmaS.saw` from Draft/CaseACorF.lean (not redefined).  Imported into All.lean (All.lean).
 import Mathlib
 import Erdos634.Draft.CaseACorF
 

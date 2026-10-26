@@ -1,6 +1,6 @@
 -- Draft/CollarInputs.lean — instantiating the collar induction: unit square from `PgramTiling22`,
 -- `Δ₂` from `Tiling44Bridge`, `Δ₃` from `Tiling99Bridge` (halved), common model.
--- Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 import Erdos634.Draft.CollarParam
 import Erdos634.PgramTiling22Bridge
 import Erdos634.Tiling44Bridge

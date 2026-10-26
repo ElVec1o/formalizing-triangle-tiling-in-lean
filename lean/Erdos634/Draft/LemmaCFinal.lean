@@ -1,5 +1,5 @@
 -- Draft/LemmaCFinal.lean — Lemma C / Corollary C′ assembly: `LemmaCStatement`.
--- Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 import Erdos634.Draft.LemmaCShapes
 import Erdos634.Draft.LemmaCIso
 import Erdos634.Draft.LemmaCArith

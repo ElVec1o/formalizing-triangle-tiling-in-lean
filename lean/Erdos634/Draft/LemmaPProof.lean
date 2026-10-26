@@ -632,3 +632,5 @@ theorem lemmaP_general {N : ℕ} (D : CongruentDissection N) (α a b c : ℝ) (h
 #print axioms lemmaPStatement
 
 end Erdos634.Draft.LemmaPProof
+
+-- NOTE 2026-10-26 (audit-fix pass; comment only, UNAUDITED wording): (CH6 N3) `lemmaPStatement` (line ~129) and `lemmaP_general` (line ~381) are two verbatim copies of a ~250-line proof (the statements differ only by the unused binders hNp h4 h3). Intended one-line fix: `theorem lemmaPStatement : LemmaPStatement := fun N D _ _ _ a0 a b c h1 h2 h3 => lemmaP_general D a0 a b c h1 h2 h3` placed after lemmaP_general, deleting the first body. NOT applied: a proof-body change alters the olean and forces a rebuild of ~1,760 dependents; maintenance risk only.

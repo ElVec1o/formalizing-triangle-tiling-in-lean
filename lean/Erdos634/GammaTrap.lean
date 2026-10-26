@@ -678,3 +678,5 @@ theorem congruentDissection_gammatrap_apexstart (hN : 0 < N) (D : CongruentDisse
   exact cascade n hn0 place hplace hinj hends
 
 end Erdos634.Geometry.Dissection
+
+-- NOTE 2026-10-26 (audit-fix pass; comment only, UNAUDITED wording): (CH8 N9) The duplicated comment '-- assemble cascade' (:209) is harmless. The three theorems are copy-paste variants whose corner hypotheses differ ((beta,3a), (beta,beta), (3a,beta)). The hypothesis hirr (alpha/pi irrational) restricts all of them to the irrational branch (the rational case is handled elsewhere). Read the docstring 'Every side carries at least one c-edge' as 'under hcornerbase/hcornerapex for side k'. In-place docstring/name edits are deferred because they change this module's olean and force a rebuild of ~2,690 dependents.

@@ -428,3 +428,5 @@ theorem p_le_of_bounds (p e f : ℕ) (he : 1 ≤ e) (h : p * e + 1 ≤ f) : p �
   exact Nat.le_div_iff_mul_le (by omega) |>.mpr h1
 
 end Erdos634.TilePlacement
+
+-- NOTE 2026-10-26 (audit-fix pass; comment only, UNAUDITED wording): (CH8 N8) The docstring of `base_corner_single_tile` (:73-77) claims 'every other tile presents 0'; the statement is only the Nat multiplicities (p,q,r,s) = (0,1,0,0); the 'others present 0' part is in `base_corner_counts` + hvals. The header (:10-23, 'starts the layer with three notions ... first consumer') is stale scope: the file also has the ordering lemmas. In-place docstring/name edits are deferred because they change this module's olean and force a rebuild of ~3,830 dependents.

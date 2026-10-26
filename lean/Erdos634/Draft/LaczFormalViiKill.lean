@@ -1,7 +1,7 @@
 -- Draft/LaczFormalViiKill.lean -- the three cases (vii) of Laczkovich 1995 Thm 5.1 for CONGRUENT tiles (Thm 5.3, "similar arguments", p. 94):
 -- no congruent dissection of the isosceles right triangle has tiles with angles  (1,2,5)π/8,  (3,4,5)π/12  or  (1,3,8)π/12.
 -- Method (as in tails (iv),(v) and case (vi)): leg word, hypotenuse word and area identity of `iso_right_extract`, then exact arithmetic
--- (`LaczFormalViiArith`).  UNAUDITED.  Credit: Laczkovich (1995).
+-- (`LaczFormalViiArith`).  AUDITED 2026-10-26 (CH6 full read, no defect; was UNAUDITED).  Credit: Laczkovich (1995).
 import Erdos634.Draft.LaczFormalVii
 import Erdos634.Draft.LaczFormalViiArith
 

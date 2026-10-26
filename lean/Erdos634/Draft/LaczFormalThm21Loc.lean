@@ -2,7 +2,7 @@
 -- Every point of the polygon is interior (all edge constraints strict), or has a LOCAL TRIANGLE: a `Tri` equal to the polygon near it, with the point
 -- a vertex of the triangle (polygon vertex) or an interior point of one of its sides (polygon edge).  Used to build the fan with virtual sectors at
 -- boundary vertices of a dissection of the polygon (S2).
--- UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Sect. 4: the angular domains at a vertex of the tiling and of A), Beeson, Beeson-Zhang.
+-- AUDITED 2026-10-26 (CH6 full read, no defect; was UNAUDITED).  Credit: Laczkovich (DCG 48 (2012), Sect. 4: the angular domains at a vertex of the tiling and of A), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalThm21Def
 import Erdos634.CertGeom
 

@@ -1,6 +1,6 @@
 -- Draft/RASetup.lean — Row 13 with the area identity: on the base-(α+β) target `(α+β, α+β, α)`,
 -- `s = a/c`, an integer `K` with `K c (1−s) = X` (the leg) and `N (1+s) = K² (1−s)`.
--- The setup of Theorem R-A (S5).  Imported via AllNew8.lean → All.lean:853 (stale "NOT imported" header corrected 2026-10-04).
+-- The setup of Theorem R-A (S5).  Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 import Erdos634.Draft.FluxDRow13
 import Erdos634.Draft.FluxDRow12b
 

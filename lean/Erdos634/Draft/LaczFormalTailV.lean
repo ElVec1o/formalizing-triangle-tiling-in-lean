@@ -6,7 +6,7 @@
 -- The paper derives a contradiction in Q(sqrt5); here is that contradiction as a theorem (`tail_v_arith`).  Its ROLE: the hypotheses are
 -- exactly what a hypothetical congruent dissection of case (v) would supply (the geometric glue -- relabelling, law of sines, area
 -- identity `abs_det_target`, side counts `sideCountT_sum` -- is NOT in this file; see PLAN_L9_L7.md); individually the hypotheses
--- are satisfiable (e.g. rho b = x a + y b needs only numbers).  Proof in my own words; credit Laczkovich (1995).  UNAUDITED.
+-- are satisfiable (e.g. rho b = x a + y b needs only numbers).  Proof in my own words; credit Laczkovich (1995).  AUDITED 2026-10-26 (CH6 full read, no defect; was UNAUDITED).
 import Mathlib
 
 open scoped Classical

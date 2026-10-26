@@ -9,6 +9,8 @@ import Erdos634.Draft.LaczFormal1990Z
 
 NOTE, UNAUDITED.  Credit: Miklos Laczkovich (Combinatorica 10 (1990), Theorem 23, p.300; Lemmas 6, 12, 22), Beeson-Zhang.
 
+(Audit CH3 N2, 2026-10-26: this file proves `exists_p`, `rat_angles_S`, `conj_data_S`; `thm23_similar_unit` and `thm23_similar` are assembled in part ZA, `LaczFormal23ZA`.)
+
 `thm23_similar_unit`: a `SimilarRegionDissection` of `[0,1] x [0,H]` (tiles equiangular to a model, arbitrary scales): the model has a
 right angle or its angles are, in some order, `(pi/12, pi/4, 2pi/3)`, `(pi/8, pi/4, 5pi/8)`, `(pi/6, pi/6, 2pi/3)`, `(pi/4, pi/3, 5pi/12)`.
 `thm23_similar`: the same for an arbitrary rectangle.  This is the full printed Theorem 23 (a triangle tiles a rectangle by similar pieces).

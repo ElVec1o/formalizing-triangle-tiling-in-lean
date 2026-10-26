@@ -102,3 +102,5 @@ end Erdos634.BeesonColoring
 
 #print axioms Erdos634.BeesonColoring.model_a_eq
 #print axioms Erdos634.BeesonColoring.thm13
+
+-- NOTE 2026-10-26 (audit-fix pass; comment only, UNAUDITED wording): (CH1 N11) The hypothesis h_alpha (alpha not in Q pi) is carried as a hypothesis; since `BeesonH1.lemma1_unconditional` exists it could now be derived. M here is the flux integer S, not Beeson's black-minus-white count (as the header says).
