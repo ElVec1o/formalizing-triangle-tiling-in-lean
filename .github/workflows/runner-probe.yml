@@ -15,8 +15,7 @@
 #     the whole release set are about 3.3 GB, Mathlib's about 2.4 GB (restored by `lake exe cache get`, not by our cache).
 #   * Larger runners are only for Team / Enterprise Cloud organisations, so the 16 GB runner is the ceiling here.
 #   * workflow_dispatch only runs workflows present on the DEFAULT branch, so this probe triggers on a push to the
-#     branch `ci-probe` instead. Pushing that branch to the public repository publishes the v4.0 sources it carries:
-#     the author decides when (it is part of publishing).
+#     branch `release-4.0`.
 #
 # Cost: hardware job ~1 min. Peak job: GA2OC75a is module 1,727 of the 2,360 in the core list (dependencies first),
 # about 4.8 h of serial build on the development Mac; the runner may be slower, so it is split into two chained jobs
@@ -24,7 +23,7 @@
 name: runner-probe
 on:
   push:
-    branches: [ci-probe]
+    branches: [release-4.0]
 jobs:
   hardware:
     runs-on: ubuntu-latest

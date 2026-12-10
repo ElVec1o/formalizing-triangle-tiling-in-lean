@@ -8,7 +8,7 @@ name: build-parts
 on:
   workflow_dispatch:
   push:
-    tags: ['v*']
+    branches: [ci-build]   # push the commit to test as branch ci-build to start a full build
 jobs:
   core-1:
     uses: ./.github/workflows/build-chunk.yml
