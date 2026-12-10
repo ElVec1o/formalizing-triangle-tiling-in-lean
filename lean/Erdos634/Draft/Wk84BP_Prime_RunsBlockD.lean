@@ -1,7 +1,7 @@
-/- ADAPTED COPY (Wk84, 2026-11-28). Author of every declaration in this file: M. Beeson (statements credited to M. Beeson and E. Rosu
+/- ADAPTED COPY (2026-11-28). Author of every declaration in this file: M. Beeson (statements credited to M. Beeson and G. Roșu
    where the source says so). Source: github repository TriangleTilingPrimeLean, file TriangleTiling/Prime/RunsBlockD.lean, commit 7880520e81b39e48af61ebf59548ccccfe2d8371,
    Apache License 2.0 (copy: Erdos634/Draft/Wk84BP_LICENSE-Apache-2.0.txt). Changes: this header; import lines renamed to the Wk84BP_ copies.
-   Used with the author's permission, with citation (relayed by the project user 2026-11-28). NOTE, UNAUDITED by us beyond the build. -/
+   Used with the author's permission, with citation. Not audited by us beyond the build. -/
 /-
 The trapezoid lemma (`lemma:block`), fourth step: at `x(s - j, j)`, `1 ≤ j ≤ r - 1`, the five tiles
 `Δ_{s-j-1,j}`, `Δ_{s-j,j-1}`, `∇_{s-j-1,j-1}`, `∇_{s-j-1,j}`, `∇_{s-j,j-1}` leave a sector of angle

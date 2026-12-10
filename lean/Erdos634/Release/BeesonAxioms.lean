@@ -166,3 +166,4 @@ import Erdos634.Release.Beeson
 #print axioms Erdos634.Wk32.t710_v_printed  -- I-T7.10
 #print axioms Erdos634.Wk32.thm78_printed  -- I-T7.8
 #print axioms Erdos634.Wk34.l75_printed_ii  -- I-L7.5
+#print axioms Erdos634.Draft.BeesonT14Printed.beeson_thm14_printed  -- T-T14 (printed form)

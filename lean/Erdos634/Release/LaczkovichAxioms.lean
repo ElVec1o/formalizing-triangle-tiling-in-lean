@@ -101,3 +101,4 @@ import Erdos634.Release.Laczkovich
 #print axioms Erdos634.Laczkovich9.thm24_2012_csym  -- A-Thm2.4
 #print axioms Erdos634.Laczkovich9.thm34ii_2012  -- A-Thm3.4(ii)
 #print axioms Erdos634.Laczkovich9z4.thm22  -- A-Thm2.2
+#print axioms Erdos634.Laczkovich9.thm24_witness_oct  -- A-Thm2.4 (witness, M = 8)

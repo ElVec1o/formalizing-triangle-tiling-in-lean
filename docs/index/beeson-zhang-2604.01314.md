@@ -6,7 +6,7 @@ Item numbers follow arXiv version 1.
 
 | Item | Status | Statement read | Lean declarations | Axioms | Witness | Pending (not yet approved) | Remarks |
 |---|---|---|---|---|---|---|---|
-| Theorem 1.1<br><sub>commensurability theorem</sub> | DONE | internal read recorded | `Erdos634.Draft.BeesonMap25b.z_t11` | all standard | `Erdos634.Draft.BeesonMap25b.witness_143_t53`<br>`Erdos634.Draft.BeesonMap25b.hyp_143` (not checked)<br>Limited: The declaration witness_143_t53 states only a conclusion. Erdos634.Draft.BeesonMap25b.hyp_143 states the hypotheses on a 143-tile tiling; that it matches every hypothesis needs a Lean type check. Caution (automatic text check): no listed witness has a dissection or tiling structure in its type (checked in Lean, through three levels of project definitions), although a listed theorem is about tilings. Such a declaration may state only a conclusion, an instance of part of the hypotheses, or hide the tiling inside a definition: read it and its proof before treating it as a witness. |  |  |
+| Theorem 1.1<br><sub>commensurability theorem</sub> | DONE | internal read recorded | `Erdos634.Draft.BeesonMap25b.z_t11` | all standard | `Erdos634.Draft.BeesonMap25b.witness_143_t53`<br>`Erdos634.Draft.BeesonMap25b.hyp_143`<br>Limited: The declaration witness_143_t53 states only a conclusion. Erdos634.Draft.BeesonMap25b.hyp_143 states the hypotheses on a 143-tile tiling; that it matches every hypothesis needs a Lean type check. Caution (automatic text check): no listed witness has a dissection or tiling structure in its type (checked in Lean, through three levels of project definitions), although a listed theorem is about tilings. Such a declaration may state only a conclusion, an instance of part of the hypotheses, or hide the tiling inside a definition: read it and its proof before treating it as a witness. |  |  |
 | Theorem 1.2 | DONE | internal read recorded | `Erdos634.Draft.ZhangRat9Printed.zhang_thm1_printed`<br>`Erdos634.Draft.ZhangThm1Full.zhang_thm1` | all standard | `Erdos634.Draft.ZhangRat9Printed.zhang_thm1_printed_wit` |  |  |
 | Lemma 3.1<br><sub>parity at a flat vertex</sub> | PARTIAL | internal read recorded | `Erdos634.Draft.BeesonRF21.lemma31`<br>`Erdos634.Draft.BeesonRF21.parity_step`<br>`Erdos634.Draft.BeesonRF21.xcount_c`<br>`Erdos634.Draft.BeesonRF21.simpleFan_concl`<br>`Erdos634.Draft.BeesonRF21.c_count_even`<br>`Erdos634.Draft.BeesonRF25.lemma122_fan_v`<br>`Erdos634.Draft.BeesonRF25.lemma34_real_w`<br>`Erdos634.Draft.Wk84Z31.z_l31_interior`<br>`Erdos634.Draft.Wk86G.z_l31_boundary` | all standard | Limited: Records: no real-vertex witness was extracted for the fan-level form. |  |  |
 | Lemma 3.2<br><sub>parity at a simple vertex</sub> | PARTIAL | none recorded | `Erdos634.Draft.BeesonRF21.lemma32`<br>`Erdos634.Draft.BeesonRF21.star_a_count_odd`<br>`Erdos634.Draft.BeesonRF21.starFan_counterexample`<br>`Erdos634.Draft.BeesonRF21.simpleFan2_hyp` | all standard | none recorded |  |  |
@@ -19,8 +19,8 @@ Item numbers follow arXiv version 1.
 | Lemma 4.3 | DONE | internal read recorded | `Erdos634.Draft.BeesonMap18b.phi_mul` | all standard | none recorded |  |  |
 | Lemma 4.4 | DONE | internal read recorded | `Erdos634.Draft.BeesonMap30aZ.lemma44_poly`<br>`Erdos634.Draft.BeesonMap30aZ.lemma44_cd` | all standard | `Erdos634.Draft.BeesonMap30aZ.wit_lemma44` |  |  |
 | Lemma 5.1<br><sub>parallelograms and kites carry zero invariant</sub> | PARTIAL | none recorded | `Erdos634.Draft.BeesonZ51.tile_pair_zero` | all standard | none recorded | New Lean theorems (modules Wk22Z51*): paired tiles only; the summation and Theorems 5.2, 5.3 are not done. No statement read yet; the status stays PARTIAL. |  |
-| Theorem 5.2<br><sub>commensurable sides, 2 pi/3 tile</sub> | DONE<br>VERIFIED (internal) | internal read recorded | `Erdos634.Draft.Wk24Z52Print.z_t52`<br>`Erdos634.Draft.E120Irr.twoPiThree_commensurable` (not checked)<br>`Erdos634.Draft.LaczFormal.RG.bz_thm52` | 2 of 3 checked | `Erdos634.Draft.Wk24Z52Print.witness_1215_t52`<br>`Erdos634.Draft.Wk24Z52Print.hyp_1215` (not checked)<br>`Erdos634.Draft.E120Witness.witness_commensurable` (not checked)<br>Limited: witness_1215_t52 states only a conclusion. Wk24Z52Print.hyp_1215 states the hypotheses on a 1215-tile tiling, and E120Witness.witness_commensurable applies the second listed theorem to it; both need a Lean type check. Caution (automatic text check): no listed witness has a dissection or tiling structure in its type (checked in Lean, through three levels of project definitions), although a listed theorem is about tilings. Such a declaration may state only a conclusion, an instance of part of the hypotheses, or hide the tiling inside a definition: read it and its proof before treating it as a witness. |  | names follow the later record |
-| Theorem 5.3<br><sub>main consequence of Section 5</sub> | DONE | internal read recorded | `Erdos634.Draft.BeesonMap25b.z_t53` | all standard | `Erdos634.Draft.BeesonMap25b.hyp_143` (not checked)<br>`Erdos634.Draft.BeesonMap25b.witness_143_t53`<br>Limited: hyp_143 (hypotheses on a 143-tile tiling) and witness_143_t53 (conclusion) are listed; the match with every hypothesis needs a Lean type check. Caution (automatic text check): no listed witness has a dissection or tiling structure in its type (checked in Lean, through three levels of project definitions), although a listed theorem is about tilings. Such a declaration may state only a conclusion, an instance of part of the hypotheses, or hide the tiling inside a definition: read it and its proof before treating it as a witness. |  |  |
+| Theorem 5.2<br><sub>commensurable sides, 2 pi/3 tile</sub> | DONE<br>VERIFIED (internal) | internal read recorded | `Erdos634.Draft.Wk24Z52Print.z_t52`<br>`Erdos634.Draft.E120Irr.twoPiThree_commensurable` (in the optional asset, not in this repository)<br>`Erdos634.Draft.LaczFormal.RG.bz_thm52` | all standard | `Erdos634.Draft.Wk24Z52Print.witness_1215_t52`<br>`Erdos634.Draft.Wk24Z52Print.hyp_1215`<br>`Erdos634.Draft.E120Witness.witness_commensurable` (in the optional asset, not in this repository)<br>Limited: witness_1215_t52 states only a conclusion. Wk24Z52Print.hyp_1215 states the hypotheses on a 1215-tile tiling, and E120Witness.witness_commensurable applies the second listed theorem to it; both need a Lean type check. Caution (automatic text check): no listed witness has a dissection or tiling structure in its type (checked in Lean, through three levels of project definitions), although a listed theorem is about tilings. Such a declaration may state only a conclusion, an instance of part of the hypotheses, or hide the tiling inside a definition: read it and its proof before treating it as a witness. |  | names follow the later record |
+| Theorem 5.3<br><sub>main consequence of Section 5</sub> | DONE | internal read recorded | `Erdos634.Draft.BeesonMap25b.z_t53` | all standard | `Erdos634.Draft.BeesonMap25b.hyp_143`<br>`Erdos634.Draft.BeesonMap25b.witness_143_t53`<br>Limited: hyp_143 (hypotheses on a 143-tile tiling) and witness_143_t53 (conclusion) are listed; the match with every hypothesis needs a Lean type check. Caution (automatic text check): no listed witness has a dissection or tiling structure in its type (checked in Lean, through three levels of project definitions), although a listed theorem is about tilings. Such a declaration may state only a conclusion, an instance of part of the hypotheses, or hide the tiling inside a definition: read it and its proof before treating it as a witness. |  |  |
 | Lemma 3.5(1) | PARTIAL | internal read recorded | `Erdos634.Draft.BeesonZ22.balance`<br>`Erdos634.Draft.BeesonZ22.table3` | all standard | `Erdos634.Draft.BeesonZ22.wit_one_center`<br>`Erdos634.Draft.BeesonZ22.wit_star_centers` |  |  |
 | Lemma 3.5b<br><sub>contradiction step of Lemma 3.5</sub> | PARTIAL | none recorded | `Erdos634.Draft.BeesonZ35.sum_f_zero`<br>`Erdos634.Draft.BeesonZ35.lemma35_contra` | all standard | `Erdos634.Draft.BeesonZ35.wit_hb` |  |  |
 
@@ -32,8 +32,7 @@ Given for theorems, for every entry with a restriction, and for entries with not
 
 * Entry `Z-T1.1`. Status: DONE. Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
-* Witness: `Erdos634.Draft.BeesonMap25b.witness_143_t53`; `Erdos634.Draft.BeesonMap25b.hyp_143` (not checked); Limited: The declaration witness_143_t53 states only a conclusion. Erdos634.Draft.BeesonMap25b.hyp_143 states the hypotheses on a 143-tile tiling; that it matches every hypothesis needs a Lean type check. Caution (automatic text check): no listed witness has a dissection or tiling structure in its type (checked in Lean, through three levels of project definitions), although a listed theorem is about tilings. Such a declaration may state only a conclusion, an instance of part of the hypotheses, or hide the tiling inside a definition: read it and its proof before treating it as a witness.
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
+* Witness: `Erdos634.Draft.BeesonMap25b.witness_143_t53`; `Erdos634.Draft.BeesonMap25b.hyp_143`; Limited: The declaration witness_143_t53 states only a conclusion. Erdos634.Draft.BeesonMap25b.hyp_143 states the hypotheses on a 143-tile tiling; that it matches every hypothesis needs a Lean type check. Caution (automatic text check): no listed witness has a dissection or tiling structure in its type (checked in Lean, through three levels of project definitions), although a listed theorem is about tilings. Such a declaration may state only a conclusion, an instance of part of the hypotheses, or hide the tiling inside a definition: read it and its proof before treating it as a witness.
 
 `Erdos634.Draft.BeesonMap25b.z_t11` in `lean/Erdos634/Draft/BeesonMap25b.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -51,7 +50,6 @@ conclusion:
 * Entry `Z-T1.2`. Status: DONE. Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: `Erdos634.Draft.ZhangRat9Printed.zhang_thm1_printed_wit`
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.ZhangRat9Printed.zhang_thm1_printed` in `lean/Erdos634/Draft/ZhangRat9Printed.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -82,7 +80,6 @@ conclusion:
 * Entry `Z-L3.1`. Status: PARTIAL. Statement read: internal read recorded.
 * Assumptions and limits: Partial: the parity step in an abstract fan, and real-dissection forms at interior and boundary points under the stated local edge data (alpha irrational). The extension to a maximal segment as printed is not complete.
 * Witness: Limited: Records: no real-vertex witness was extracted for the fan-level form.
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.BeesonRF21.lemma31` in `lean/Erdos634/Draft/BeesonRF21A.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -246,7 +243,6 @@ conclusion:
 * Assumptions and limits: Records: proved by another route than the paper's.
 * Witness: `Erdos634.Draft.Wk86A.z_witness_143`
 * Names: The project's status table lists other (different, weaker or abbreviated) declarations for this entry; the names given here are those of the later record.
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.Wk84Z.z_t37` in `lean/Erdos634/Draft/Wk84Z.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -265,7 +261,6 @@ conclusion:
 * Assumptions and limits: Partial: for an abstract family of supported edges satisfying the side-length balance on each segment; that a tiling supplies such a family is a hypothesis.
 * Witness: `Erdos634.Draft.BeesonZ41.wit41`
 * **Pending (not yet approved; does not change the status above):** New Lean theorems (modules Wk22Z41*) address the recorded blocker. No statement read yet; the status stays PARTIAL.
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.BeesonZ41.c_count_eq` in `lean/Erdos634/Draft/BeesonZ41.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -305,11 +300,11 @@ conclusion:
   ∃ σ, ∀ (u : U), kind u = 2 → kind (σ u) = 2 ∧ σ (σ u) = u ∧ seg (σ u) = seg u ∧ side (σ u) ≠ side u
 ```
 
-`Erdos634.Draft.Wk22Z41Tiles.lemma41_tiles` [pending] in `lean/Erdos634/Draft/Wk22Z41Tiles.lean`: hypotheses not extracted, axioms not checked.
+`Erdos634.Draft.Wk22Z41Tiles.lemma41_tiles` [pending] in `lean/Erdos634/Draft/Wk22Z41Tiles.lean`: hypotheses not extracted; axioms printed by Lean (2026-12-10): Classical.choice, Quot.sound, propext.
 
-`Erdos634.Draft.Wk22Z41Real.lemma41_edges` [pending] in `lean/Erdos634/Draft/Wk22Z41Real.lean`: hypotheses not extracted, axioms not checked.
+`Erdos634.Draft.Wk22Z41Real.lemma41_edges` [pending] in `lean/Erdos634/Draft/Wk22Z41Real.lean`: hypotheses not extracted; axioms printed by Lean (2026-12-10): Classical.choice, Quot.sound, propext.
 
-`Erdos634.Draft.Wk22Z41Tiles.lemma41_witness` [pending] in `lean/Erdos634/Draft/Wk22Z41Tiles.lean`: hypotheses not extracted, axioms not checked.
+`Erdos634.Draft.Wk22Z41Tiles.lemma41_witness` [pending] in `lean/Erdos634/Draft/Wk22Z41Tiles.lean`: hypotheses not extracted; axioms printed by Lean (2026-12-10): Classical.choice, Quot.sound, propext.
 
 ### Lemma 4.2 (form of segment directions)
 
@@ -339,11 +334,11 @@ conclusion:
   ∃! p, ∃ m, θ = ↑↑p.1 * (Real.pi / 3) + ↑p.2 * α + 2 * Real.pi * ↑m
 ```
 
-`Erdos634.Draft.Wk22Z42Real.lemma42_triangle` [pending] in `lean/Erdos634/Draft/Wk22Z42Real.lean`: hypotheses not extracted, axioms not checked.
+`Erdos634.Draft.Wk22Z42Real.lemma42_triangle` [pending] in `lean/Erdos634/Draft/Wk22Z42Real.lean`: hypotheses not extracted; axioms printed by Lean (2026-12-10): Classical.choice, Quot.sound, propext.
 
-`Erdos634.Draft.Wk22Z42Real.lemma42_region` [pending] in `lean/Erdos634/Draft/Wk22Z42Real.lean`: hypotheses not extracted, axioms not checked.
+`Erdos634.Draft.Wk22Z42Real.lemma42_region` [pending] in `lean/Erdos634/Draft/Wk22Z42Real.lean`: hypotheses not extracted; axioms printed by Lean (2026-12-10): Classical.choice, Quot.sound, propext.
 
-`Erdos634.Draft.Wk22Z42Real.lemma42_witness` [pending] in `lean/Erdos634/Draft/Wk22Z42Real.lean`: hypotheses not extracted, axioms not checked.
+`Erdos634.Draft.Wk22Z42Real.lemma42_witness` [pending] in `lean/Erdos634/Draft/Wk22Z42Real.lean`: hypotheses not extracted; axioms printed by Lean (2026-12-10): Classical.choice, Quot.sound, propext.
 
 ### Lemma 5.1 (parallelograms and kites carry zero invariant)
 
@@ -351,7 +346,6 @@ conclusion:
 * Assumptions and limits: Partial: the cancellation for one glued pair of tile orientations.
 * Witness: none recorded
 * **Pending (not yet approved; does not change the status above):** New Lean theorems (modules Wk22Z51*): paired tiles only; the summation and Theorems 5.2, 5.3 are not done. No statement read yet; the status stays PARTIAL.
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.BeesonZ51.tile_pair_zero` in `lean/Erdos634/Draft/BeesonZ51.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -362,19 +356,18 @@ conclusion:
   Erdos634.Draft.BeesonZ51.tilePhi α hα a b c o₁ θ + Erdos634.Draft.BeesonZ51.tilePhi α hα a b c o₂ (θ + ↑Real.pi) = 0
 ```
 
-`Erdos634.Draft.Wk22Z51Real.z51_pair` [pending] in `lean/Erdos634/Draft/Wk22Z51Real.lean`: hypotheses not extracted, axioms not checked.
+`Erdos634.Draft.Wk22Z51Real.z51_pair` [pending] in `lean/Erdos634/Draft/Wk22Z51Real.lean`: hypotheses not extracted; axioms printed by Lean (2026-12-10): Classical.choice, Quot.sound, propext.
 
-`Erdos634.Draft.Wk22Z51Real.phi_exists` [pending] in `lean/Erdos634/Draft/Wk22Z51Real.lean`: hypotheses not extracted, axioms not checked.
+`Erdos634.Draft.Wk22Z51Real.phi_exists` [pending] in `lean/Erdos634/Draft/Wk22Z51Real.lean`: hypotheses not extracted; axioms printed by Lean (2026-12-10): Classical.choice, Quot.sound, propext.
 
-`Erdos634.Draft.Wk22Z51Wit.z51_witness` [pending] in `lean/Erdos634/Draft/Wk22Z51Wit.lean`: hypotheses not extracted, axioms not checked.
+`Erdos634.Draft.Wk22Z51Wit.z51_witness` [pending] in `lean/Erdos634/Draft/Wk22Z51Wit.lean`: hypotheses not extracted; axioms printed by Lean (2026-12-10): Classical.choice, Quot.sound, propext.
 
 ### Theorem 5.2 (commensurable sides, 2 pi/3 tile)
 
 * Entry `Z-T5.2`. Status: DONE; VERIFIED (internal). Statement read: internal read recorded.
 * Assumptions and limits: Records: Wk24Z52Print.z_t52 is the printed-form statement; its proof uses an invariant argument instead of the paper's.
-* Witness: `Erdos634.Draft.Wk24Z52Print.witness_1215_t52`; `Erdos634.Draft.Wk24Z52Print.hyp_1215` (not checked); `Erdos634.Draft.E120Witness.witness_commensurable` (not checked); Limited: witness_1215_t52 states only a conclusion. Wk24Z52Print.hyp_1215 states the hypotheses on a 1215-tile tiling, and E120Witness.witness_commensurable applies the second listed theorem to it; both need a Lean type check. Caution (automatic text check): no listed witness has a dissection or tiling structure in its type (checked in Lean, through three levels of project definitions), although a listed theorem is about tilings. Such a declaration may state only a conclusion, an instance of part of the hypotheses, or hide the tiling inside a definition: read it and its proof before treating it as a witness.
+* Witness: `Erdos634.Draft.Wk24Z52Print.witness_1215_t52`; `Erdos634.Draft.Wk24Z52Print.hyp_1215`; `Erdos634.Draft.E120Witness.witness_commensurable` (in the optional asset, not in this repository); Limited: witness_1215_t52 states only a conclusion. Wk24Z52Print.hyp_1215 states the hypotheses on a 1215-tile tiling, and E120Witness.witness_commensurable applies the second listed theorem to it; both need a Lean type check. Caution (automatic text check): no listed witness has a dissection or tiling structure in its type (checked in Lean, through three levels of project definitions), although a listed theorem is about tilings. Such a declaration may state only a conclusion, an instance of part of the hypotheses, or hide the tiling inside a definition: read it and its proof before treating it as a witness.
 * Names: The project's status table lists other (different, weaker or abbreviated) declarations for this entry; the names given here are those of the later record.
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.Wk24Z52Print.z_t52` in `lean/Erdos634/Draft/Wk24Z52Print.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -387,7 +380,7 @@ conclusion:
   Erdos634.Draft.LaczFormal.Thm21.Comm a b ∧ Erdos634.Draft.LaczFormal.Thm21.Comm a c ∧ Erdos634.Draft.LaczFormal.Thm21.Comm b c
 ```
 
-`Erdos634.Draft.E120Irr.twoPiThree_commensurable` in `lean/Erdos634/Draft/E120Irr.lean`: hypotheses not extracted, axioms not checked.
+`Erdos634.Draft.E120Irr.twoPiThree_commensurable` in `lean/Erdos634/Draft/E120Irr.lean` (in the optional asset, not in this repository): hypotheses not extracted; axioms printed by Lean (2026-12-10): Classical.choice, Quot.sound, propext.
 
 `Erdos634.Draft.LaczFormal.RG.bz_thm52` in `lean/Erdos634/Draft/LaczFormalBZ6.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -404,8 +397,7 @@ conclusion:
 
 * Entry `Z-T5.3`. Status: DONE. Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
-* Witness: `Erdos634.Draft.BeesonMap25b.hyp_143` (not checked); `Erdos634.Draft.BeesonMap25b.witness_143_t53`; Limited: hyp_143 (hypotheses on a 143-tile tiling) and witness_143_t53 (conclusion) are listed; the match with every hypothesis needs a Lean type check. Caution (automatic text check): no listed witness has a dissection or tiling structure in its type (checked in Lean, through three levels of project definitions), although a listed theorem is about tilings. Such a declaration may state only a conclusion, an instance of part of the hypotheses, or hide the tiling inside a definition: read it and its proof before treating it as a witness.
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
+* Witness: `Erdos634.Draft.BeesonMap25b.hyp_143`; `Erdos634.Draft.BeesonMap25b.witness_143_t53`; Limited: hyp_143 (hypotheses on a 143-tile tiling) and witness_143_t53 (conclusion) are listed; the match with every hypothesis needs a Lean type check. Caution (automatic text check): no listed witness has a dissection or tiling structure in its type (checked in Lean, through three levels of project definitions), although a listed theorem is about tilings. Such a declaration may state only a conclusion, an instance of part of the hypotheses, or hide the tiling inside a definition: read it and its proof before treating it as a witness.
 
 `Erdos634.Draft.BeesonMap25b.z_t53` in `lean/Erdos634/Draft/BeesonMap25b.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 

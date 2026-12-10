@@ -22,7 +22,6 @@ Given for theorems, for every entry with a restriction, and for entries with not
 * Entry `B-L12-edges`. Status: DONE-WITH-HYPOTHESIS. Statement read: none recorded.
 * Assumptions and limits: Covers interior vertices and boundary non-corner vertices; corner vertices and the parity of paths are not included.
 * Witness: `Erdos634.BeesonColoring3.lemma12_even_edges_wit77`; Limited: Only a parity form of the hypotheses is witnessed.
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.BeesonFan.interior_spokes_eq_edgeCnt` in `lean/Erdos634/Draft/BeesonFanLemma12.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 

@@ -21,7 +21,7 @@
 | Lemma 2.2 | DONE<br>VERIFIED (internal) | internal read recorded | `Erdos634.Draft.LaczWrapLem22.lemma22_printed` | all standard | `Erdos634.L95C.l95c_lemma22_i_instance`<br>`Erdos634.Draft.LaczWrapLem22.lemma22_witness_ii`<br>`Erdos634.Draft.LaczWrapLem22.lemma22_witness_iii` |  | names follow the later record |
 | Theorem 2.6 | DONE<br>VERIFIED (internal) | internal read recorded | `Erdos634.Draft.Wk74.thm26_shapes`<br>`Erdos634.Draft.Wk74.thm26_every_admissible` | all standard | none recorded |  | names follow the later record |
 | Intro-a | DONE<br>VERIFIED (internal) | internal read recorded | `Erdos634.Draft.Wk74.dm_intro` | all standard | none recorded |  |  |
-| Intro-b | DONE<br>VERIFIED (internal) | internal read recorded | `Erdos634.Draft.Wk74.dm_intro`<br>`Erdos634.Draft.Wk22EquiInf.equilateral_c_infinite` (not checked) | 1 of 2 checked | `Erdos634.Draft.Wk22EquiInf.equilateral_c_infinite_witness` (not checked) |  | names follow the later record |
+| Intro-b | DONE<br>VERIFIED (internal) | internal read recorded | `Erdos634.Draft.Wk74.dm_intro`<br>`Erdos634.Draft.Wk22EquiInf.equilateral_c_infinite` | all standard | `Erdos634.Draft.Wk22EquiInf.equilateral_c_infinite_witness` |  | names follow the later record |
 
 ## Details
 
@@ -109,7 +109,6 @@ definition:
 * Entry `DM-Thm3.3`. Status: DONE; VERIFIED (internal). Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: none recorded
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Laczkovich9.dm140_thm33` in `lean/Erdos634/Draft/LaczFormal9c.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -128,7 +127,6 @@ conclusion:
 * Entry `DM-Thm3.4`. Status: DONE; VERIFIED (internal). Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: `Erdos634.Laczkovich9.thm34_witness`
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Laczkovich9.dm140_thm34` in `lean/Erdos634/Draft/LaczFormal9d.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -144,7 +142,6 @@ conclusion:
 * Entry `DM-Thm4.1`. Status: DONE; VERIFIED (internal). Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: none recorded
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.LaczFormal4.thm41_sim` in `lean/Erdos634/Draft/LaczFormal4e.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -161,7 +158,6 @@ conclusion:
 * Entry `DM-Thm4.2`. Status: DONE; VERIFIED (internal). Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: none recorded
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.LaczFormal.T42A.thm42` in `lean/Erdos634/Draft/LaczFormalDM140Thm42D4.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -177,7 +173,6 @@ conclusion:
 * Entry `DM-Thm5.1`. Status: DONE; VERIFIED (internal). Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: `Erdos634.Draft.LaczFormal.T51p.witness_printed`
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.LaczFormal.T51p.thm51_similar_printed` in `lean/Erdos634/Draft/LaczFormalDM140T51p0.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -194,7 +189,6 @@ conclusion:
 * Entry `DM-Thm5.3`. Status: DONE; VERIFIED (internal). Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: `Erdos634.Draft.LaczFormal.T51i15.witness_thm51_thm53`
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.LaczFormal.T51i15.thm53_full` in `lean/Erdos634/Draft/LaczFormalDM140T51i15.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -211,7 +205,6 @@ conclusion:
 * Entry `DM-Thm5.4`. Status: DONE; VERIFIED (internal). Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: none recorded
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.LaczFormal.T51i5.thm54_similar` in `lean/Erdos634/Draft/LaczFormalDM140T51i5.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -228,7 +221,6 @@ conclusion:
 * Entry `DM-Thm3.1`. Status: DONE; VERIFIED (internal). Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: `Erdos634.Laczkovich9.thm31_witness_357`
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.Wk24DMThm31Print.thm31_print` in `lean/Erdos634/Draft/Wk24DMThm31Print.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -245,7 +237,6 @@ conclusion:
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: none recorded
 * Names: The project's status table lists other (different, weaker or abbreviated) declarations for this entry; the names given here are those of the later record.
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.Wk74.thm26_shapes` in `lean/Erdos634/Draft/Wk74D.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 

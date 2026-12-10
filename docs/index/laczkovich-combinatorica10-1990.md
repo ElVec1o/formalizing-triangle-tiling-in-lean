@@ -30,7 +30,6 @@ Given for theorems, for every entry with a restriction, and for entries with not
 * Assumptions and limits: The status record lists the ingredient theorems. The version 3.0 documents cite the single statement for simple polygons (laczkovich1990_thm1_simplePolygon), which is also listed here.
 * Witness: `Erdos634.Laczkovich.L1990L.witness_one_tile`; `Erdos634.Laczkovich.L1990L.ladder_dirRel`
 * Names: The project's status table lists other (different, weaker or abbreviated) declarations for this entry; the names given here are those of the later record.
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Laczkovich.L1990F6c.abscissas_in_field` in `lean/Erdos634/Draft/LaczFormal1990F6c.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -155,7 +154,6 @@ conclusion:
 * Entry `L1990-Thm5`. Status: DONE; VERIFIED (internal). Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: none recorded
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.Wk89.thm5_straight_print` in `lean/Erdos634/Draft/Wk89D.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -173,7 +171,6 @@ conclusion:
 * Entry `L1990-Thm14`. Status: DONE; VERIFIED (internal). Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: none recorded
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.Wk57A.thm14_straight` in `lean/Erdos634/Draft/Wk57A.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -190,7 +187,6 @@ conclusion:
 * Entry `L1990-Thm20`. Status: DONE; VERIFIED (internal). Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: none recorded
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.Wk42C.thm20_i` in `lean/Erdos634/Draft/Wk42C.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 

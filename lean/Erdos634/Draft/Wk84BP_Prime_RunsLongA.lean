@@ -1,7 +1,7 @@
-/- ADAPTED COPY (Wk84, 2026-11-28). Author of every declaration in this file: M. Beeson (statements credited to M. Beeson and E. Rosu
+/- ADAPTED COPY (2026-11-28). Author of every declaration in this file: M. Beeson (statements credited to M. Beeson and G. Roșu
    where the source says so). Source: github repository TriangleTilingPrimeLean, file TriangleTiling/Prime/RunsLongA.lean, commit 7880520e81b39e48af61ebf59548ccccfe2d8371,
    Apache License 2.0 (copy: Erdos634/Draft/Wk84BP_LICENSE-Apache-2.0.txt). Changes: this header; import lines renamed to the Wk84BP_ copies.
-   Used with the author's permission, with citation (relayed by the project user 2026-11-28). NOTE, UNAUDITED by us beyond the build. -/
+   Used with the author's permission, with citation. Not audited by us beyond the build. -/
 /-
 `lemma:longrun` of Beeson–Roșu, Section 11, first part: some maximal run on the side `S` is stopped
 at both ends. Every edge on `S` that is not a `c` edge has its tile's `γ` angle at one of its ends;

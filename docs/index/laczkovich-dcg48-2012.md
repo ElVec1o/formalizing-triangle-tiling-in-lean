@@ -4,11 +4,11 @@
 
 | Item | Status | Statement read | Lean declarations | Axioms | Witness | Pending (not yet approved) | Remarks |
 |---|---|---|---|---|---|---|---|
-| Theorem 2.4<br><sub>consequences when two angle counts agree</sub> | DONE<br>VERIFIED (internal) | internal read recorded | `Erdos634.Laczkovich9.thm24_2012_csym` | all standard | `Erdos634.Laczkovich9.thm24_witness`<br>`Erdos634.Laczkovich9.csym_octagon`<br>Caution (automatic text check): no listed witness has a dissection or tiling structure in its type (checked in Lean, through three levels of project definitions), although a listed theorem is about tilings. Such a declaration may state only a conclusion, an instance of part of the hypotheses, or hide the tiling inside a definition: read it and its proof before treating it as a witness. |  |  |
+| Theorem 2.4<br><sub>consequences when two angle counts agree</sub> | DONE<br>VERIFIED (internal) | internal read recorded | `Erdos634.Laczkovich9.thm24_2012_csym` | all standard | `Erdos634.Laczkovich9.thm24_witness`<br>`Erdos634.Laczkovich9.csym_octagon`<br>`Erdos634.Laczkovich9.thm24_witness_oct`<br>The witness `thm24_witness_oct` (added 2026-12-10) applies the theorem to the regular octagon tiled from its centre by 8 congruent isosceles triangles (`octTiling : PolyTiling 8 8`, M = 8), so the disjunct M <= 6 is excluded and one of the non-trivial conclusions holds. The earlier witness `thm24_witness` exercises only the case M = 4 <= 6. |  |  |
 | Theorem 3.4(ii)<br><sub>regular polygons: the angles of a regular tiling</sub> | DONE<br>VERIFIED (internal) | internal read recorded | `Erdos634.Laczkovich9.thm34ii_2012` | all standard | `Erdos634.Laczkovich9.thm34ii_witness` |  |  |
 | Lemma 3.2 | DONE<br>VERIFIED (internal) | internal read recorded | `Erdos634.Draft.LaczFormal.RG.lemma32_tiling` | all standard | `Erdos634.Draft.LaczFormal.RG.witness_lemma32_tri`<br>`Erdos634.Draft.LaczFormal.lemma32_alg_witness` |  |  |
 | Theorem 3.3<br><sub>tiles of the equilateral triangle</sub> | DONE<br>VERIFIED (internal) | internal read recorded | `Erdos634.LaczThm33If.thm33_iff` | all standard | `Erdos634.Draft.LaczFormal.RG.sincomm_irr_family_wit_1215`<br>`Erdos634.Draft.LaczFormal.RG.thm33_only_if_wit` |  |  |
-| Lemma 3.8<br><sub>rectangle tiled by right triangles</sub> | DONE<br>VERIFIED (unordered reading only) (internal) | internal read recorded | `Erdos634.Laczkovich.L2B7F.lemma38` | all standard | `Erdos634.Laczkovich.L2B7G.lemma38_witness` (not checked)<br>`Erdos634.Laczkovich.L2B7G.lemma38_witness_square` (not checked)<br>`Erdos634.Laczkovich.Hyg2.lemma38_irregular_witness` (not checked)<br>Limited: The witnesses lemma38_witness, lemma38_witness_square and lemma38_irregular_witness apply the theorem to region dissections; they need a Lean type check for this release. core345 is an arithmetic sub-lemma, not a witness. |  |  |
+| Lemma 3.8<br><sub>rectangle tiled by right triangles</sub> | DONE<br>VERIFIED (unordered reading only) (internal) | internal read recorded | `Erdos634.Laczkovich.L2B7F.lemma38` | all standard | `Erdos634.Laczkovich.L2B7G.lemma38_witness`<br>`Erdos634.Laczkovich.L2B7G.lemma38_witness_square`<br>`Erdos634.Laczkovich.Hyg2.lemma38_irregular_witness`<br>Limited: The witnesses lemma38_witness, lemma38_witness_square and lemma38_irregular_witness apply the theorem to region dissections; they need a Lean type check for this release. core345 is an arithmetic sub-lemma, not a witness. |  |  |
 | Lemma 3.9 | DONE<br>VERIFIED (internal) | internal read recorded | `Erdos634.Laczkovich.L1990Z3.lem39_no_rectangle` | all standard | none recorded |  |  |
 | Corollary 3.7 | DONE<br>VERIFIED (internal) | internal read recorded | `Erdos634.Laczkovich.L3xxB.cor37_iff` | all standard | `Erdos634.Laczkovich.L3xxB.witness_cor37_iff`<br>`Erdos634.Laczkovich.L3xxA.witness_square_hyps` |  |  |
 | Lemma 4.1 | DONE<br>VERIFIED (internal) | internal read recorded | `Erdos634.Draft.LaczFormal.Thm21.lemma41` | all standard | `Erdos634.Draft.LaczFormal.Thm21.lemma41_witness` |  |  |
@@ -18,7 +18,7 @@
 | Lemma 4.8 | DONE<br>VERIFIED (internal) | internal read recorded | `Erdos634.Draft.Wk26L4678Print.lemma48_print` | all standard | `Erdos634.Draft.Wk26L4678Print.lemma48_witness_print`<br>Limited: The kite branch is unwitnessed. |  |  |
 | Theorem 2.1 (main)<br><sub>classification of convex polygons with regular tilings, nine cases</sub> | PRINT-FALSE-REPAIRED | internal read recorded | `Erdos634.Draft.LaczFormal.RG.theorem21_unconditional`<br>`Erdos634.Draft.LaczFormal.RG.theorem21_unconditional_printed_v` | all standard | `Erdos634.Draft.LaczFormal.RG.assembly_witness_unc` | A Lean proof that the printed statement, with the labels alpha and beta fixed, is false as stated (clause (v); explicit instance). Context that belongs to this finding: the paper's own proof of Lemma 6.3, the step that produces (v), interchanges alpha and beta, saying their roles are symmetric; so the corrected form (alpha and beta possibly interchanged), which is proved, is plausibly what was meant. |  |
 | Theorem 2.1 (v) orientation<br><sub>the orientation in clause (v)</sub> | DONE<br>VERIFIED (internal) | internal read recorded | `Erdos634.Draft.LaczFormal.RG.thm21_v_orientation`<br>`Erdos634.Draft.LaczFormal.RG.theorem21_unconditional_printed_v` | all standard | none recorded |  |  |
-| Theorem 2.1 (v),(vi) central symmetry<br><sub>central symmetry in clauses (v), (vi)</sub> | DONE<br>VERIFIED (internal) | internal read recorded | `Erdos634.Draft.LaczFormal.CS.theorem21_unconditional_geometric`<br>`Erdos634.Draft.LaczFormal.CS.theorem21_unconditional_geometric_v`<br>`Erdos634.Draft.LaczFormal.CS.theorem21_unconditional_geometric_vi` | all standard | `Erdos634.Draft.LaczFormal.CS.pgPoly_centrallySymmetric`<br>`Erdos634.Draft.LaczFormal.RG.rDiss_regular` (not checked)<br>Limited: rDiss_regular gives the hypotheses on a tiling that lands in conclusion (i) or (iv); the (v)/(vi) branch is exercised only on a parallelogram polygon. No tiling in case (v) or (vi) is recorded. Caution (automatic text check): no listed witness has a dissection or tiling structure in its type (checked in Lean, through three levels of project definitions), although a listed theorem is about tilings. Such a declaration may state only a conclusion, an instance of part of the hypotheses, or hide the tiling inside a definition: read it and its proof before treating it as a witness. |  |  |
+| Theorem 2.1 (v),(vi) central symmetry<br><sub>central symmetry in clauses (v), (vi)</sub> | DONE<br>VERIFIED (internal) | internal read recorded | `Erdos634.Draft.LaczFormal.CS.theorem21_unconditional_geometric`<br>`Erdos634.Draft.LaczFormal.CS.theorem21_unconditional_geometric_v`<br>`Erdos634.Draft.LaczFormal.CS.theorem21_unconditional_geometric_vi` | all standard | `Erdos634.Draft.LaczFormal.CS.pgPoly_centrallySymmetric`<br>`Erdos634.Draft.LaczFormal.RG.rDiss_regular`<br>Limited: rDiss_regular gives the hypotheses on a tiling that lands in conclusion (i) or (iv); the (v)/(vi) branch is exercised only on a parallelogram polygon. No tiling in case (v) or (vi) is recorded. Caution (automatic text check): no listed witness has a dissection or tiling structure in its type (checked in Lean, through three levels of project definitions), although a listed theorem is about tilings. Such a declaration may state only a conclusion, an instance of part of the hypotheses, or hide the tiling inside a definition: read it and its proof before treating it as a witness. |  |  |
 | Theorem 2.1 existence (i)-(viii)<br><sub>existence of each case (the ninth is excepted in the paper)</sub> | DONE<br>VERIFIED (internal) | internal read recorded | `Erdos634.Draft.Wk89.thm21_exist_i_printed`<br>`Erdos634.Draft.Wk87.exist_ii_reg_all`<br>`Erdos634.Draft.Wk87.exist_iii_reg_all`<br>`Erdos634.Draft.Wk40.thm21_exist_iv`<br>`Erdos634.Draft.Wk59.thm21_exist_v_both`<br>`Erdos634.Draft.Wk36.thm21_exist_vi`<br>`Erdos634.Draft.Wk35.thm21_exist_vii`<br>`Erdos634.Draft.Wk43.thm21_exist_viii` | all standard | the listed theorems are existence statements |  |  |
 | Remark 2.3 | DONE | internal read recorded | `Erdos634.Draft.LaczWrap3Rem23Set.remark23_set` | all standard | `Erdos634.Draft.L32FanN.remark23_N5`<br>Limited: The named instance is the case N = 5. Irregularity is stated in Lean for one labelling of the angles; for all labellings it is a hand check. |  | names follow the later record |
 | Theorem 3.1<br><sub>polygons with infinitely many tile shapes</sub> | DONE<br>VERIFIED (internal) | internal read recorded | `Erdos634.Draft.Wk69.thm31_printed` | all standard | none recorded |  |  |
@@ -46,8 +46,7 @@ Given for theorems, for every entry with a restriction, and for entries with not
 
 * Entry `A-Thm2.4`. Status: DONE; VERIFIED (internal). Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
-* Witness: `Erdos634.Laczkovich9.thm24_witness`; `Erdos634.Laczkovich9.csym_octagon`; Caution (automatic text check): no listed witness has a dissection or tiling structure in its type (checked in Lean, through three levels of project definitions), although a listed theorem is about tilings. Such a declaration may state only a conclusion, an instance of part of the hypotheses, or hide the tiling inside a definition: read it and its proof before treating it as a witness.
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
+* Witness: `Erdos634.Laczkovich9.thm24_witness`; `Erdos634.Laczkovich9.csym_octagon`; `Erdos634.Laczkovich9.thm24_witness_oct`; The witness `thm24_witness_oct` (added 2026-12-10) applies the theorem to the regular octagon tiled from its centre by 8 congruent isosceles triangles (`octTiling : PolyTiling 8 8`, M = 8), so the disjunct M <= 6 is excluded and one of the non-trivial conclusions holds. The earlier witness `thm24_witness` exercises only the case M = 4 <= 6.
 
 `Erdos634.Laczkovich9.thm24_2012_csym` in `lean/Erdos634/Draft/LaczFormal9m.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -63,7 +62,6 @@ conclusion:
 * Entry `A-Thm3.4(ii)`. Status: DONE; VERIFIED (internal). Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: `Erdos634.Laczkovich9.thm34ii_witness`
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Laczkovich9.thm34ii_2012` in `lean/Erdos634/Draft/LaczFormal9g.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -82,7 +80,6 @@ conclusion:
 * Entry `A-Thm3.3`. Status: DONE; VERIFIED (internal). Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: `Erdos634.Draft.LaczFormal.RG.sincomm_irr_family_wit_1215`; `Erdos634.Draft.LaczFormal.RG.thm33_only_if_wit`
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.LaczThm33If.thm33_iff` in `lean/Erdos634/Draft/LaczFormalThm33if5.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -100,7 +97,7 @@ conclusion:
 
 * Entry `A-Lem3.8`. Status: DONE; VERIFIED (unordered reading only) (internal). Statement read: internal read recorded.
 * Assumptions and limits: Records: the leg ratio is concluded up to inversion (unordered reading), which is weaker than the literal wording.
-* Witness: `Erdos634.Laczkovich.L2B7G.lemma38_witness` (not checked); `Erdos634.Laczkovich.L2B7G.lemma38_witness_square` (not checked); `Erdos634.Laczkovich.Hyg2.lemma38_irregular_witness` (not checked); Limited: The witnesses lemma38_witness, lemma38_witness_square and lemma38_irregular_witness apply the theorem to region dissections; they need a Lean type check for this release. core345 is an arithmetic sub-lemma, not a witness.
+* Witness: `Erdos634.Laczkovich.L2B7G.lemma38_witness`; `Erdos634.Laczkovich.L2B7G.lemma38_witness_square`; `Erdos634.Laczkovich.Hyg2.lemma38_irregular_witness`; Limited: The witnesses lemma38_witness, lemma38_witness_square and lemma38_irregular_witness apply the theorem to region dissections; they need a Lean type check for this release. core345 is an arithmetic sub-lemma, not a witness.
 
 `Erdos634.Laczkovich.L2B7F.lemma38` in `lean/Erdos634/Draft/LaczFormal2B7F.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -140,7 +137,6 @@ conclusion:
 * Entry `A-Thm2.2`. Status: DONE; VERIFIED (internal). Statement read: internal read recorded.
 * Assumptions and limits: Both readings of similarity are stated (orientation preserving: thm22_pres; with reflections: thm22_refl). Records: the witnesses do not exhibit two non-similar polygons.
 * Witness: `Erdos634.Draft.Wk23Thm22Wit.thm22_pres_nonvacuous`; `Erdos634.Draft.Wk23Thm22Wit.regPoly_nonempty`; Limited: Records flag: the witness does not exhibit a pair of non-similar polygons.
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.Wk23Thm22Wit.thm22_pres` in `lean/Erdos634/Draft/Wk23Thm22Wit.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -172,7 +168,6 @@ conclusion:
 * Assumptions and limits: theorem21_unconditional assumes only a regular tiling, but in clause (v) it allows either ratio sin(alpha)/sin(beta) or its inverse. With the labels of alpha and beta fixed the printed wording of (v) is false as stated; the corrected form, allowing alpha and beta to be interchanged, is theorem21_unconditional_printed_v. 'Regular' is read with labelled angles. The recorded status rests on a hand argument together with a Lean existence theorem (a later Lean proof of the falsity is listed as pending). Context: the paper'''s own proof of Lemma 6.3, the step that produces (v), interchanges alpha and beta by symmetry, so the corrected form is plausibly what was meant.
 * Witness: `Erdos634.Draft.LaczFormal.RG.assembly_witness_unc`
 * **Pending (not yet approved; does not change the status above):** A Lean proof that the printed statement, with the labels alpha and beta fixed, is false as stated (clause (v); explicit instance). Context that belongs to this finding: the paper's own proof of Lemma 6.3, the step that produces (v), interchanges alpha and beta, saying their roles are symmetric; so the corrected form (alpha and beta possibly interchanged), which is proved, is plausibly what was meant.
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.LaczFormal.RG.theorem21_unconditional` in `lean/Erdos634/Draft/LaczFormalThm21Final.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -254,7 +249,7 @@ conclusion:
 
 * Entry `A-Thm2.1 (v),(vi) central symmetry`. Status: DONE; VERIFIED (internal). Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
-* Witness: `Erdos634.Draft.LaczFormal.CS.pgPoly_centrallySymmetric`; `Erdos634.Draft.LaczFormal.RG.rDiss_regular` (not checked); Limited: rDiss_regular gives the hypotheses on a tiling that lands in conclusion (i) or (iv); the (v)/(vi) branch is exercised only on a parallelogram polygon. No tiling in case (v) or (vi) is recorded. Caution (automatic text check): no listed witness has a dissection or tiling structure in its type (checked in Lean, through three levels of project definitions), although a listed theorem is about tilings. Such a declaration may state only a conclusion, an instance of part of the hypotheses, or hide the tiling inside a definition: read it and its proof before treating it as a witness.
+* Witness: `Erdos634.Draft.LaczFormal.CS.pgPoly_centrallySymmetric`; `Erdos634.Draft.LaczFormal.RG.rDiss_regular`; Limited: rDiss_regular gives the hypotheses on a tiling that lands in conclusion (i) or (iv); the (v)/(vi) branch is exercised only on a parallelogram polygon. No tiling in case (v) or (vi) is recorded. Caution (automatic text check): no listed witness has a dissection or tiling structure in its type (checked in Lean, through three levels of project definitions), although a listed theorem is about tilings. Such a declaration may state only a conclusion, an instance of part of the hypotheses, or hide the tiling inside a definition: read it and its proof before treating it as a witness.
 
 `Erdos634.Draft.LaczFormal.CS.theorem21_unconditional_geometric` in `lean/Erdos634/Draft/LaczFormalThm21cs.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -288,7 +283,6 @@ conclusion:
 * Entry `A-Thm2.1 existence (i)-(viii)`. Status: DONE; VERIFIED (internal). Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: the listed theorems are existence statements
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.Wk89.thm21_exist_i_printed` in `lean/Erdos634/Draft/Wk89F.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -429,7 +423,6 @@ conclusion:
 * Entry `A-Thm3.1`. Status: DONE; VERIFIED (internal). Statement read: internal read recorded.
 * Assumptions and limits: Records: the counting is of unordered angle triples.
 * Witness: none recorded
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.Wk69.thm31_printed` in `lean/Erdos634/Draft/Wk69H.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -446,7 +439,6 @@ definition:
 * Entry `A-Thm3.4(i)`. Status: DONE; VERIFIED (internal). Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: none recorded
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.Wk67.thm34i` in `lean/Erdos634/Draft/Wk67D.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 

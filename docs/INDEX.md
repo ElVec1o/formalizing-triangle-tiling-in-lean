@@ -61,7 +61,8 @@ In the notes, a sentence introduced by "Records:" is taken from the project's in
 ## Coverage of the machine check
 
 * Declarations named in the index whose full name and file were confirmed by Lean, with an axiom print: 766.
-* Declarations not loaded in that run (their imports include large search certificates); found by a source scan only, no axiom check: 62.
+* Declarations not loaded in that run, whose axioms were printed separately on 2026-12-10 (all print only `propext`, `Classical.choice`, `Quot.sound`; hypotheses not extracted): 64.
+* Declarations with no axiom print: 0.
 
 ## Statements that are false as stated, and related notes
 

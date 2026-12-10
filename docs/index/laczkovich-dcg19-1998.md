@@ -27,7 +27,6 @@ Given for theorems, for every entry with a restriction, and for entries with not
 * Entry `DCG19-Thm2`. Status: PARTIAL. Statement read: internal read of part of the entry.
 * Assumptions and limits: Partial: the status column covers a range of n only. Each listed theorem proves the statement Thm2Stmt for one n. For n of 19 or more the construction used here was not reproduced; nothing is claimed against the paper.
 * Witness: none recorded
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.Wk56.thm2_n3` in `lean/Erdos634/Draft/Wk56E.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -180,7 +179,6 @@ conclusion:
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: Limited: Records: witnesses for some branches only.
 * Names: The project's status table lists other (different, weaker or abbreviated) declarations for this entry; the names given here are those of the later record.
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.Wk87.thm3_printed` in `lean/Erdos634/Draft/Wk87A.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -198,7 +196,6 @@ conclusion:
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: none recorded
 * Names: The project's status table lists other (different, weaker or abbreviated) declarations for this entry; the names given here are those of the later record.
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.LaczFormal4E.thm4_true_vertices` in `lean/Erdos634/Draft/LaczDCG19T4N10.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 

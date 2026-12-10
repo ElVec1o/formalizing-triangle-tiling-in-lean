@@ -49,17 +49,17 @@ Item numbers follow arXiv version 7. Some later entries were compared with versi
 | Lemma 11.16 | DONE | internal read recorded | `Erdos634.Draft.Wk86B.l11_16_printed` | all standard | `Erdos634.Draft.Wk86B.l11_16_printed_witness`<br>`Erdos634.Draft.BeesonMap18f.wit_pbt_20` |  | imports Lean code copied from M. Beeson (Apache-2.0) |
 | Lemma 11.17<br><sub>boundary tiling lemma</sub> | DONE-WITH-HYPOTHESIS | none recorded (the record marks it unaudited) | `Erdos634.Draft.LaczFormal.RG.beeson_l11_17`<br>`Erdos634.Draft.LaczFormal.RG.l11_17_poly` | all standard | none recorded |  |  |
 | Theorem 11.18<br><sub>lower bound for one tile family</sub> | DONE | internal read recorded | `Erdos634.Draft.Wk84B1.t11_18`<br>`Erdos634.Draft.BeesonRF24A.t1118_repaired`<br>`Erdos634.Draft.BeesonRF24B.t1118_conditional`<br>`Erdos634.Draft.LaczFormal.RG.walk_l_last`<br>`Erdos634.Draft.LaczFormal.RG.walk_l_first`<br>`Erdos634.Draft.LaczFormal.RG.apex_same_tile`<br>`Erdos634.Draft.BeesonRF27A.t1118_weak`<br>`Erdos634.Draft.BeesonRF27B.t1118_cond_weak` | all standard | `Erdos634.Draft.Wk86B.gamma2alpha_witness` |  | imports Lean code copied from M. Beeson (Apache-2.0) |
-| Lemma 12.2<br><sub>segment lemma for the 2 pi/3 tile</sub> | PARTIAL | none recorded (the record marks it unaudited) | `Erdos634.Draft.BeesonL71.lemma122_fan_data`<br>`Erdos634.Draft.BeesonL71.lemma122_fan`<br>`Erdos634.Draft.BeesonL71.vertex_pattern_obt`<br>`Erdos634.Draft.BeesonL71.even_nonright_obt`<br>`Erdos634.Draft.BeesonL71.legs_lt_c_obt` | all standard | `Erdos634.Draft.BeesonL71.lemma122_tile_witness` (not checked)<br>Limited: Only tile-level hypotheses are witnessed; the fan-level hypotheses are not witnessed at a real vertex. |  |  |
-| Lemma 12.3 | DONE | internal read recorded | `Erdos634.Draft.BeesonIso2a.beeson_l12_3` | all standard | `Erdos634.BeesonMap20a.l12_3_on_witness`<br>`Erdos634.BeesonMap20a.iso_hyps_witness`<br>Limited: The listed declaration l12_3_on_witness states only the conclusion for fixed numbers. An instance of all four hypotheses together is Erdos634.BeesonMap20a.iso_hyps_witness, now listed (the worked example in CHECKING.md compiles this check). |  |  |
-| Lemma 12.4 | DONE | internal read recorded | `Erdos634.Draft.BeesonIso2a.beeson_l12_4` | all standard | `Erdos634.BeesonMap20a.l12_4_on_witness`<br>`Erdos634.BeesonMap20a.iso_hyps_witness`<br>Limited: The declaration l12_4_on_witness states a conclusion for fixed numbers. Erdos634.BeesonMap20a.iso_hyps_witness, now listed, states the hypotheses; the match for this entry needs a Lean type check. |  |  |
+| Lemma 12.2<br><sub>segment lemma for the 2 pi/3 tile</sub> | PARTIAL | none recorded (the record marks it unaudited) | `Erdos634.Draft.BeesonL71.lemma122_fan_data`<br>`Erdos634.Draft.BeesonL71.lemma122_fan`<br>`Erdos634.Draft.BeesonL71.vertex_pattern_obt`<br>`Erdos634.Draft.BeesonL71.even_nonright_obt`<br>`Erdos634.Draft.BeesonL71.legs_lt_c_obt` | all standard | `Erdos634.Draft.BeesonL71.lemma122_tile_witness` (in the optional asset, not in this repository)<br>Limited: Only tile-level hypotheses are witnessed; the fan-level hypotheses are not witnessed at a real vertex. |  |  |
+| Lemma 12.3 | DONE | internal read recorded | `Erdos634.Draft.BeesonIso2a.beeson_l12_3` | all standard | `Erdos634.BeesonMap20a.l12_3_on_witness` (in the optional asset, not in this repository)<br>`Erdos634.BeesonMap20a.iso_hyps_witness` (in the optional asset, not in this repository)<br>Limited: The listed declaration l12_3_on_witness states only the conclusion for fixed numbers. An instance of all four hypotheses together is Erdos634.BeesonMap20a.iso_hyps_witness, now listed (the worked example in CHECKING.md compiles this check). |  |  |
+| Lemma 12.4 | DONE | internal read recorded | `Erdos634.Draft.BeesonIso2a.beeson_l12_4` | all standard | `Erdos634.BeesonMap20a.l12_4_on_witness` (in the optional asset, not in this repository)<br>`Erdos634.BeesonMap20a.iso_hyps_witness` (in the optional asset, not in this repository)<br>Limited: The declaration l12_4_on_witness states a conclusion for fixed numbers. Erdos634.BeesonMap20a.iso_hyps_witness, now listed, states the hypotheses; the match for this entry needs a Lean type check. |  |  |
 | Theorem 12.5<br><sub>the 2 pi/3 tile has rational side ratios</sub> | DONE-WITH-HYPOTHESIS | none recorded | `Erdos634.Draft.BeesonIso2a.beeson_t12_5` | all standard | Possibly vacuous: Records: the hypothesis on the target is unwitnessed; only the arithmetic part has an instance. |  |  |
 | Lemma 12.6 | DONE | internal read recorded | `Erdos634.Draft.BeesonIsoArith.l12_6` | all standard | none recorded |  |  |
 | Lemma 12.7 | DONE | internal read recorded | `Erdos634.Draft.BeesonIsoArith.l12_7` | all standard | none recorded |  |  |
-| Lemma 12.8 | DONE | internal read recorded | `Erdos634.Draft.BeesonIso2c.beeson_l12_8_geo` | all standard | `Erdos634.BeesonMap20a.l12_8_on_witness`<br>Limited: The listed declaration states a conclusion for fixed numbers, not the hypotheses; compare with Erdos634.BeesonMap20a.iso_hyps_witness (not separately tested for this entry). |  |  |
+| Lemma 12.8 | DONE | internal read recorded | `Erdos634.Draft.BeesonIso2c.beeson_l12_8_geo` | all standard | `Erdos634.BeesonMap20a.l12_8_on_witness` (in the optional asset, not in this repository)<br>Limited: The listed declaration states a conclusion for fixed numbers, not the hypotheses; compare with Erdos634.BeesonMap20a.iso_hyps_witness (not separately tested for this entry). |  |  |
 | Lemma 12.9<br><sub>side formulae, 2 pi/3 isosceles case</sub> | DONE-WITH-HYPOTHESIS | none recorded (the record marks it unaudited) | `Erdos634.Draft.BeesonMap19c.l12_9_arith`<br>`Erdos634.Draft.BeesonMap19c.l12_9_geo` | all standard | `Erdos634.Draft.BeesonMap19c.l12_9_wit` |  |  |
-| Theorem 12.10<br><sub>lower bound for the 2 pi/3 isosceles case</sub> | DONE | internal read recorded | `Erdos634.Draft.Wk84B1.t12_10` | all standard | `Erdos634.Draft.Wk86C.t12_10_hyps_witness` |  | imports Lean code copied from M. Beeson (Apache-2.0) |
-| Theorem 12.11 | DONE | internal read recorded | `Erdos634.Draft.BeesonIsoT1211.beeson_12_11` | all standard | `Erdos634.BeesonMap20a.iso_hyps_witness` |  |  |
-| Theorem 12.12<br><sub>finite candidate list for given N</sub> | DONE-WITH-HYPOTHESIS | none recorded | `Erdos634.BeesonMap20c.delta12`<br>`Erdos634.BeesonMap20c.delta12_complete_geo` | all standard | none recorded |  |  |
+| Theorem 12.10<br><sub>lower bound for the 2 pi/3 isosceles case</sub> | DONE | internal read recorded | `Erdos634.Draft.Wk84B1.t12_10` | all standard | `Erdos634.Draft.Wk86C.t12_10_hyps_witness` (in the optional asset, not in this repository) |  | imports Lean code copied from M. Beeson (Apache-2.0) |
+| Theorem 12.11 | DONE | internal read recorded | `Erdos634.Draft.BeesonIsoT1211.beeson_12_11` | all standard | `Erdos634.BeesonMap20a.iso_hyps_witness` (in the optional asset, not in this repository) |  |  |
+| Theorem 12.12<br><sub>finite candidate list for given N</sub> | DONE-WITH-HYPOTHESIS | none recorded | `Erdos634.BeesonMap20c.delta12` (in the optional asset, not in this repository)<br>`Erdos634.BeesonMap20c.delta12_complete_geo` (in the optional asset, not in this repository) | all standard | none recorded |  |  |
 | Definition 6.1 | NOT-APPLICABLE | none recorded | `Erdos634.Draft.BeesonL71.LinkC` | all standard | - |  |  |
 | Lemma 7.1c | NOT-APPLICABLE | none recorded | `Erdos634.Draft.BeesonFan.tile_one_c_spoke` | all standard | - |  |  |
 | Lemma 7.2a | NOT-APPLICABLE | none recorded (the record marks it unaudited) | `Erdos634.Draft.BeesonL72.wall_counts` | all standard | - |  |  |
@@ -111,7 +111,6 @@ conclusion:
 * Entry `I-T3.1`. Status: DONE. Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: `Erdos634.BeesonMap34.table3_witness`
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.BeesonMap34.table3` in `lean/Erdos634/Draft/BeesonMap34a.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -195,7 +194,6 @@ conclusion:
 * Entry `I-L7.1`. Status: PARTIAL. Statement read: none recorded (the record marks it unaudited).
 * Assumptions and limits: Assumes a link of the project's LinkC (or LinkUse) form, and, unless the two acute angles are equal, the condition L71Hyp on those angles. Records: the Lean link definition is not word for word the printed definition.
 * Witness: `Erdos634.Draft.BeesonL71.iso_witness`; No full witness recorded: No instance of the link hypothesis on a real tiling exists in Lean. A real right-isosceles dissection (BeesonFan2.witD) is a partial candidate for the other hypotheses (needs a Lean type check). Caution (automatic text check): no listed witness has a dissection or tiling structure in its type (checked in Lean, through three levels of project definitions), although a listed theorem is about tilings. Such a declaration may state only a conclusion, an instance of part of the hypotheses, or hide the tiling inside a definition: read it and its proof before treating it as a witness.
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.BeesonL71.lemma71_real` in `lean/Erdos634/Draft/BeesonL71N.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -251,7 +249,6 @@ conclusion:
 * Entry `I-L7.2`. Status: PARTIAL. Statement read: none recorded (the record marks it unaudited).
 * Assumptions and limits: Not the whole lemma. The degree statements are for an abstract directed graph with in-degree at most 1 and a successor at every head. The geometric steps assume NoRelation and further local data (a wall segment, interior point, no straddling, left-maximality) that are not derived. Records: boundary case, starting link and termination are open.
 * Witness: `Erdos634.BeesonL72.witness_cycle`; No full witness recorded: The lemmas that conclude False cannot have a witness of their full hypothesis set (by design). Applying BeesonL84.noRelation_of_Qlam to BeesonFan2.witD would give the no-relation hypothesis on a real dissection; no single declaration states this. Caution (automatic text check): no listed witness has a dissection or tiling structure in its type (checked in Lean, through three levels of project definitions), although a listed theorem is about tilings. Such a declaration may state only a conclusion, an instance of part of the hypotheses, or hide the tiling inside a definition: read it and its proof before treating it as a witness.
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.BeesonL72.in_eq_out` in `lean/Erdos634/Draft/BeesonL72Graph.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -378,7 +375,6 @@ conclusion:
 * Entry `I-C7.3`. Status: PARTIAL. Statement read: none recorded (the record marks it unaudited).
 * Assumptions and limits: Only the branch with the angle model.angleAt 2 an irrational multiple of pi (IrrPi), right angle at model vertex 1, and under NoRelation. Records: the rational branch is not covered.
 * Witness: `Erdos634.Draft.BeesonRF18.cor73_real_witness`; `Erdos634.Draft.BeesonL88.witness_instance`
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.BeesonRF18.cor73_real` in `lean/Erdos634/Draft/BeesonRF18A.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -399,7 +395,6 @@ conclusion:
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: `Erdos634.BeesonMap36.wit_branch_angles`; Limited: The later read records an instance for clause (ii) only; there is no real instance for clause (iii) in the cited file.
 * Names: The project's status table lists other (different, weaker or abbreviated) declarations for this entry; the names given here are those of the later record.
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Wk31.thm76_printed` in `lean/Erdos634/Draft/Wk31T76Print.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -428,7 +423,6 @@ conclusion:
 * Entry `I-T7.8`. Status: DONE. Statement read: internal read recorded.
 * Assumptions and limits: Records: the Lean statement is more general than the paper's and uses a different proof route.
 * Witness: `Erdos634.Wk32.t710_witness_N10`
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Wk32.thm78_printed` in `lean/Erdos634/Draft/Wk32T78Print.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -470,7 +464,6 @@ definition:
 * Entry `I-T7.10`. Status: DONE. Statement read: internal read recorded.
 * Assumptions and limits: Records: matched under the theorem's right-tile scope; the last sentence read on its own ('any tile') is false as a bare sentence (hand argument), and an older arXiv version of clause (ii) was corrected by the author.
 * Witness: `Erdos634.Wk34.t710_iv_only_if_witness`
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.BeesonT710.thm710_i` in `lean/Erdos634/Draft/BeesonT710F.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -619,7 +612,6 @@ conclusion:
 * Entry `I-L10.4`. Status: PARTIAL. Statement read: none recorded (the record marks it unaudited).
 * Assumptions and limits: Partial: a relation among the side lengths is derived for a maximal segment only when its two one-sided count vectors differ (the hypothesis of essential_segment_relation). Records: selecting such segments from the graphs of the paper is not formalised.
 * Witness: none recorded
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.BeesonRF23.nu_orth` in `lean/Erdos634/Draft/BeesonRF23E.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -750,7 +742,6 @@ conclusion:
 * Entry `I-L10.6`. Status: PARTIAL. Statement read: none recorded (the record marks it unaudited).
 * Assumptions and limits: Partial: gives only the three-way alternative of relations for a segment with unequal count vectors. Records: that the segment comes from the relevant graph, and the boundary clauses, are not proved here.
 * Witness: none recorded
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.BeesonRF23.essential_segment_relation` in `lean/Erdos634/Draft/BeesonRF23E.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -774,7 +765,6 @@ conclusion:
 * Entry `I-T10.7`. Status: DONE. Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: `Erdos634.Draft.ZhangRat10Wit107.beeson_thm107_tri_wit`; `Erdos634.Draft.BeesonRF18.thm107_printed_wit`
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.ZhangRat8Tri.beeson_thm107_tri` in `lean/Erdos634/Draft/ZhangRat8Tri.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -893,7 +883,6 @@ conclusion:
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: `Erdos634.Draft.Wk86B.gamma2alpha_witness`
 * Code credit: a listed module imports Lean code copied from M. Beeson's repositories (Apache-2.0; see the file headers and licence files).
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.Wk84B1.t11_7` in `lean/Erdos634/Draft/Wk84B1.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -1691,7 +1680,7 @@ conclusion:
 
 * Entry `I-L12.2`. Status: PARTIAL. Statement read: none recorded (the record marks it unaudited).
 * Assumptions and limits: Partial: proved for an abstract fan of tiles at a vertex with the stated end conditions; the passage from the printed segment definition is not done.
-* Witness: `Erdos634.Draft.BeesonL71.lemma122_tile_witness` (not checked); Limited: Only tile-level hypotheses are witnessed; the fan-level hypotheses are not witnessed at a real vertex.
+* Witness: `Erdos634.Draft.BeesonL71.lemma122_tile_witness` (in the optional asset, not in this repository); Limited: Only tile-level hypotheses are witnessed; the fan-level hypotheses are not witnessed at a real vertex.
 * Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.BeesonL71.lemma122_fan_data` in `lean/Erdos634/Draft/BeesonRF18D.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
@@ -1763,7 +1752,6 @@ conclusion:
 * Entry `I-T12.5`. Status: DONE-WITH-HYPOTHESIS. Statement read: none recorded.
 * Assumptions and limits: Assumes alpha irrational, TwoPiThreeData, both base angles alpha. Conclusion: side lengths pairwise commensurable.
 * Witness: Possibly vacuous: Records: the hypothesis on the target is unwitnessed; only the arithmetic part has an instance.
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.BeesonIso2a.beeson_t12_5` in `lean/Erdos634/Draft/BeesonIso2a.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -1819,7 +1807,7 @@ conclusion:
 
 * Entry `I-T12.10`. Status: DONE. Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
-* Witness: `Erdos634.Draft.Wk86C.t12_10_hyps_witness`
+* Witness: `Erdos634.Draft.Wk86C.t12_10_hyps_witness` (in the optional asset, not in this repository)
 * Code credit: a listed module imports Lean code copied from M. Beeson's repositories (Apache-2.0; see the file headers and licence files).
 * Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
@@ -1839,7 +1827,7 @@ conclusion:
 
 * Entry `I-T12.11`. Status: DONE. Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
-* Witness: `Erdos634.BeesonMap20a.iso_hyps_witness`
+* Witness: `Erdos634.BeesonMap20a.iso_hyps_witness` (in the optional asset, not in this repository)
 * Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.BeesonIsoT1211.beeson_12_11` in `lean/Erdos634/Draft/BeesonIsoT1211.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
@@ -1890,7 +1878,6 @@ conclusion:
 * Entry `I-T7.10(i)`. Status: NOT-APPLICABLE. Statement read: none recorded (the record marks it unaudited).
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: -
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.BeesonT710.thm710_i` in `lean/Erdos634/Draft/BeesonT710F.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -1908,7 +1895,6 @@ conclusion:
 * Entry `I-T7.10(ii-if)`. Status: NOT-APPLICABLE. Statement read: none recorded (the record marks it unaudited).
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: -
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.BeesonT710.thm710_ii_if` in `lean/Erdos634/Draft/BeesonT710F.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -1925,7 +1911,6 @@ conclusion:
 * Entry `I-T7.10(iii)`. Status: NOT-APPLICABLE. Statement read: none recorded (the record marks it unaudited).
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: -
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.BeesonT710.thm710_iii` in `lean/Erdos634/Draft/BeesonT710F.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -1941,7 +1926,6 @@ conclusion:
 * Entry `I-T7.10(iv)`. Status: NOT-APPLICABLE. Statement read: none recorded (the record marks it unaudited).
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: `Erdos634.Wk34.t710_iv_only_if_witness`
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.BeesonT710.thm710_iv` in `lean/Erdos634/Draft/BeesonT710H.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 

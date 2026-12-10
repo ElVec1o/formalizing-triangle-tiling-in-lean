@@ -14,20 +14,20 @@
 | Cor 7 | DONE | internal read recorded | `Erdos634.Draft.B633NH.cor7` | all standard | none recorded |  |  |
 | Thm 8 (Beeson-Zhang Thm 1.2) | DONE | internal read recorded | `Erdos634.Draft.BeesonOther633I.comm_of_zhang` | all standard | none recorded |  |  |
 | Prop 9 | DONE | internal read recorded | `Erdos634.Draft.BeesonOther633B.prop9` | all standard | none recorded |  |  |
-| Prop 10 | DONE | internal read recorded | `Erdos634.Draft.B633NL10.prop10` (not checked) | 0 of 1 checked | none recorded |  |  |
+| Prop 10 | DONE | internal read recorded | `Erdos634.Draft.B633NL10.prop10` | all standard | none recorded |  |  |
 | Thm 11 (Laczkovich Thm 4.1 corollary) | DONE | internal read recorded | `Erdos634.Draft.BeesonOther633F.thm11` | all standard | none recorded |  |  |
 | Lemma 12 | DONE | internal read recorded | `Erdos634.Draft.BeesonOther633B.lemma12` | all standard | none recorded |  |  |
 | Prop 13 | DONE | internal read recorded | `Erdos634.Draft.B633NL1.prop13` | all standard | none recorded |  |  |
-| Prop 14 | DONE | internal read recorded | `Erdos634.Draft.B633NL9.prop14` (not checked) | 0 of 1 checked | none recorded |  |  |
-| Prop 15 | DONE | internal read recorded | `Erdos634.Draft.B633NL9.prop15` (not checked) | 0 of 1 checked | none recorded |  |  |
-| Prop 16 | DONE | internal read recorded | `Erdos634.Draft.B633NL9.prop16` (not checked) | 0 of 1 checked | none recorded |  |  |
-| Prop 17 | DONE | internal read recorded | `Erdos634.Draft.B633NL9.prop17` (not checked) | 0 of 1 checked | none recorded |  |  |
+| Prop 14 | DONE | internal read recorded | `Erdos634.Draft.B633NL9.prop14` | all standard | none recorded |  |  |
+| Prop 15 | DONE | internal read recorded | `Erdos634.Draft.B633NL9.prop15` | all standard | none recorded |  |  |
+| Prop 16 | DONE | internal read recorded | `Erdos634.Draft.B633NL9.prop16` | all standard | none recorded |  |  |
+| Prop 17 | DONE | internal read recorded | `Erdos634.Draft.B633NL9.prop17` | all standard | none recorded |  |  |
 | Thm 1 (left to right) | DONE | internal read recorded | `Erdos634.Draft.B633NA.thm1_forward_unc` | all standard | none recorded |  |  |
 | Lemma 18 | DONE | internal read recorded | `Erdos634.Draft.B633NB.lemma18` | all standard | none recorded |  |  |
-| Prop 19 | DONE | internal read recorded | `Erdos634.Draft.B633EF.E19_proved` (not checked) | 0 of 1 checked | none recorded |  |  |
-| Prop 20 | DONE | internal read recorded | `Erdos634.Draft.B633ED.E20_proved` (not checked) | 0 of 1 checked | none recorded |  |  |
-| Prop 21 | DONE | internal read recorded | `Erdos634.Draft.B633EE.E21_proved` (not checked) | 0 of 1 checked | none recorded |  |  |
-| Prop 22 | DONE | internal read recorded | `Erdos634.Draft.B633EC.E22_proved` (not checked) | 0 of 1 checked | none recorded |  |  |
+| Prop 19 | DONE | internal read recorded | `Erdos634.Draft.B633EF.E19_proved` | all standard | none recorded |  |  |
+| Prop 20 | DONE | internal read recorded | `Erdos634.Draft.B633ED.E20_proved` | all standard | none recorded |  |  |
+| Prop 21 | DONE | internal read recorded | `Erdos634.Draft.B633EE.E21_proved` | all standard | none recorded |  |  |
+| Prop 22 | DONE | internal read recorded | `Erdos634.Draft.B633EC.E22_proved` | all standard | none recorded |  |  |
 | Lemma 23, Lemma 24 | DONE | internal read recorded | `Erdos634.Draft.B633NB.lemma23`<br>`Erdos634.Draft.B633NB.lemma24` | all standard | none recorded |  |  |
 | Thm 1 (right to left) | DONE | internal read recorded | `Erdos634.Draft.B633EG.thm1_backward_unc` | all standard | none recorded |  |  |
 | Lemma 25 | DONE | internal read recorded | `Erdos634.Draft.B633NB.lemma25` | all standard | none recorded |  |  |
@@ -51,7 +51,6 @@ Given for theorems, for every entry with a restriction, and for entries with not
 * Entry `E633-Thm_1`. Status: DONE. Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: none recorded
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.B633EG.thm1_iff_unc` in `lean/Erdos634/Draft/B633EG.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -79,7 +78,6 @@ definition:
 * Entry `E633-Thm_3`. Status: DONE. Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: none recorded
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.B633EG.thm3_unc` in `lean/Erdos634/Draft/B633EG.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -96,7 +94,6 @@ conclusion:
 * Entry `E633-Thm_5`. Status: DONE. Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: none recorded
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.BeesonOther633I.thm5_bridge` in `lean/Erdos634/Draft/BeesonOther633I.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -113,7 +110,6 @@ conclusion:
 * Entry `E633-Thm_6_(Snover_et_al.)`. Status: DONE. Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: none recorded
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.BeesonOther633I.thm6_bridge` in `lean/Erdos634/Draft/BeesonOther633I.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -132,7 +128,6 @@ definition:
 * Entry `E633-Thm_8_(Beeson-Zhang_Thm_1.2)`. Status: DONE. Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: none recorded
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.BeesonOther633I.comm_of_zhang` in `lean/Erdos634/Draft/BeesonOther633I.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -165,14 +160,13 @@ conclusion:
   Real.cos α = (1 - 3 * t ^ 2) / (1 + 3 * t ^ 2) ∧ Real.sin α = 2 * √3 * t / (1 + 3 * t ^ 2)
 ```
 
-`Erdos634.Draft.B633NL10.prop10` in `lean/Erdos634/Draft/B633NL10.lean`: hypotheses not extracted, axioms not checked.
+`Erdos634.Draft.B633NL10.prop10` in `lean/Erdos634/Draft/B633NL10.lean`: hypotheses not extracted; axioms printed by Lean (2026-12-10): Classical.choice, Quot.sound, propext.
 
 ### Thm 11 (Laczkovich Thm 4.1 corollary)
 
 * Entry `E633-Thm_11_(Laczkovich_Thm_4.1_corollary)`. Status: DONE. Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: none recorded
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.BeesonOther633F.thm11` in `lean/Erdos634/Draft/BeesonOther633F.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -190,7 +184,6 @@ conclusion:
 * Entry `E633-Prop_14`. Status: DONE. Statement read: internal read recorded.
 * Assumptions and limits: Records 2026-12-10: B633NL9.prop14 has had one internal statement read only (no audit).
 * Witness: none recorded
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.BeesonOther633B.prop14_group2` [auxiliary: helper, ingredient or statement definition; not the printed statement] in `lean/Erdos634/Draft/BeesonOther633B.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -203,14 +196,13 @@ conclusion:
   [A, B].Perm [α, α + 2 * β] ∨ [A, B].Perm [2 * α, 2 * β]
 ```
 
-`Erdos634.Draft.B633NL9.prop14` in `lean/Erdos634/Draft/B633NL9.lean`: hypotheses not extracted, axioms not checked.
+`Erdos634.Draft.B633NL9.prop14` in `lean/Erdos634/Draft/B633NL9.lean`: hypotheses not extracted; axioms printed by Lean (2026-12-10): Classical.choice, Quot.sound, propext.
 
 ### Prop 15
 
 * Entry `E633-Prop_15`. Status: DONE. Statement read: internal read recorded.
 * Assumptions and limits: Records 2026-12-10: B633NL9.prop15 has had one internal statement read only (no audit); disjuncts in reverse order, extra tile-angle data.
 * Witness: none recorded
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.BeesonOther633C.prop15_angles` [auxiliary: helper, ingredient or statement definition; not the printed statement] in `lean/Erdos634/Draft/BeesonOther633C.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -222,14 +214,13 @@ conclusion:
   3 * α + 2 * β = Real.pi ∧ A = α ∧ Real.pi - 3 * A = 2 * β ∨ 3 * α + 3 * β = Real.pi ∧ A = α ∧ Real.pi - 3 * A = 3 * β
 ```
 
-`Erdos634.Draft.B633NL9.prop15` in `lean/Erdos634/Draft/B633NL9.lean`: hypotheses not extracted, axioms not checked.
+`Erdos634.Draft.B633NL9.prop15` in `lean/Erdos634/Draft/B633NL9.lean`: hypotheses not extracted; axioms printed by Lean (2026-12-10): Classical.choice, Quot.sound, propext.
 
 ### Prop 16
 
 * Entry `E633-Prop_16`. Status: DONE. Statement read: internal read recorded.
 * Assumptions and limits: Records 2026-12-10: B633NL9.prop16 has had one internal statement read only (no audit).
 * Witness: none recorded
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.BeesonOther633C.prop16_angles` [auxiliary: helper, ingredient or statement definition; not the printed statement] in `lean/Erdos634/Draft/BeesonOther633C.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -241,14 +232,13 @@ conclusion:
   3 * α + 2 * β = Real.pi ∧ A = 2 * α ∧ B = β
 ```
 
-`Erdos634.Draft.B633NL9.prop16` in `lean/Erdos634/Draft/B633NL9.lean`: hypotheses not extracted, axioms not checked.
+`Erdos634.Draft.B633NL9.prop16` in `lean/Erdos634/Draft/B633NL9.lean`: hypotheses not extracted; axioms printed by Lean (2026-12-10): Classical.choice, Quot.sound, propext.
 
 ### Prop 17
 
 * Entry `E633-Prop_17`. Status: DONE. Statement read: internal read recorded.
 * Assumptions and limits: Records 2026-12-10: B633NL9.prop17 has had one internal statement read only (no audit).
 * Witness: none recorded
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.BeesonOther633C.prop17_angles` [auxiliary: helper, ingredient or statement definition; not the printed statement] in `lean/Erdos634/Draft/BeesonOther633C.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -260,14 +250,13 @@ conclusion:
   3 * α + 3 * β = Real.pi ∧ A = α ∧ B = 2 * β
 ```
 
-`Erdos634.Draft.B633NL9.prop17` in `lean/Erdos634/Draft/B633NL9.lean`: hypotheses not extracted, axioms not checked.
+`Erdos634.Draft.B633NL9.prop17` in `lean/Erdos634/Draft/B633NL9.lean`: hypotheses not extracted; axioms printed by Lean (2026-12-10): Classical.choice, Quot.sound, propext.
 
 ### Thm 1 (left to right)
 
 * Entry `E633-Thm_1_(left_to_right)`. Status: DONE. Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: none recorded
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.B633NA.thm1_forward_unc` in `lean/Erdos634/Draft/B633NA.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -285,7 +274,6 @@ definition:
 * Entry `E633-Thm_1_(right_to_left)`. Status: DONE. Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: none recorded
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.B633EG.thm1_backward_unc` in `lean/Erdos634/Draft/B633EG.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -303,7 +291,6 @@ definition:
 * Entry `E633-Thm_32`. Status: DONE-WITH-HYPOTHESIS. Statement read: none recorded (the record marks it unaudited).
 * Assumptions and limits: Split into several theorems (uniqueness, two existence families, a three-row classification); each has the hypotheses shown. Records: one hypothesis could still be derived inside the proof.
 * Witness: none recorded
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.B633NK.thm32_unique` in `lean/Erdos634/Draft/B633NK.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -358,7 +345,6 @@ conclusion:
 * Entry `E633-Thm_3_(proof)`. Status: DONE. Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: none recorded
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.B633EG.thm3_unc` in `lean/Erdos634/Draft/B633EG.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 

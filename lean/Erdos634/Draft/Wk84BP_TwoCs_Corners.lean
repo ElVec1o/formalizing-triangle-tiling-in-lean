@@ -1,7 +1,7 @@
-/- ADAPTED COPY (Wk84, 2026-11-28). Author of every declaration in this file: M. Beeson (statements credited to M. Beeson and E. Rosu
+/- ADAPTED COPY (2026-11-28). Author of every declaration in this file: M. Beeson (statements credited to M. Beeson and G. Roșu
    where the source says so). Source: github repository TriangleTilingPrimeLean, file TriangleTiling/TwoCs/Corners.lean, commit 7880520e81b39e48af61ebf59548ccccfe2d8371,
    Apache License 2.0 (copy: Erdos634/Draft/Wk84BP_LICENSE-Apache-2.0.txt). Changes: this header; import lines renamed to the Wk84BP_ copies.
-   Used with the author's permission, with citation (relayed by the project user 2026-11-28). NOTE, UNAUDITED by us beyond the build. -/
+   Used with the author's permission, with citation. Not audited by us beyond the build. -/
 /-
 Corners and edges of a single tile, for `lemma:twocs`: each tile has one corner of each of the
 angles `α, β, γ`, and its edge opposite the angle `θ` has the length of the model's side opposite

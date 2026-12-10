@@ -17,11 +17,12 @@ each paper statement to its Lean declarations, and adds the work done since 3.0.
 
 ## Read this first
 
-* **Kernel-checked, not externally reviewed.** Every theorem here is checked by the Lean kernel. The headline theorems
-  depend only on the axioms `propext`, `Classical.choice` and `Quot.sound` (766 declarations printed;
-  27 entries have no axiom print yet and are marked so in the index). Banned-token scan of the
+* **Kernel-checked, not externally reviewed.** Every theorem here is checked by the Lean kernel. Every declaration named in
+  the index has an axiom print, and each depends on no axiom other than `propext`, `Classical.choice` and `Quot.sound`
+  (830 declarations: 766 printed with their statements, 64 more printed separately on 2026-12-10; no entry is without an
+  axiom print). Banned-token scan of the
   release set, comments stripped (`sorry`, `admit`, `native_decide`, `axiom`, `unsafe`, `implemented_by`, ...):
-  no occurrence in the code (comments removed) of the 4,643 Lean files: 0 each for `sorry`, `admit`, `axiom` declarations, `native_decide`, `ofReduceBool`, `#eval`, `unsafe`, `implemented_by`, `@[extern]`.
+  no occurrence in the code (comments removed) of the 4,645 Lean files: 0 each for `sorry`, `admit`, `axiom` declarations, `native_decide`, `ofReduceBool`, `#eval`, `unsafe`, `implemented_by`, `@[extern]`.
   **Nobody outside the project has checked any of it.**
 * **A Lean theorem proves what its statement says.** Whether that statement is the printed theorem is a separate
   question. The index says, for each entry, whether a comparison of the Lean statement with the paper is recorded.
@@ -39,12 +40,12 @@ each paper statement to its Lean declarations, and adds the work done since 3.0.
 
 | Path | What |
 |---|---|
-| `lean/` | the Lean library, split into parts: Core (2,360 modules), Laczkovich (1,659), BeesonRosuZhang (239), Beeson (236), ThirdPartyBeeson (102) and Erdos633 (34), 4,630 modules in all |
+| `lean/` | the Lean library, split into parts: Core (2,360 modules), Laczkovich (1,660), BeesonRosuZhang (239), Beeson (237), ThirdPartyBeeson (102) and Erdos633 (34), 4,632 modules in all |
 | `lean/Erdos634/Draft/Wk84BP_*.lean` (and `lean/Erdos634/Draft/Wk84BP_LICENSE-Apache-2.0.txt`) | Lean code by M. Beeson, Apache-2.0 (see `THIRD_PARTY.md`) |
 | `docs/INDEX.md`, `docs/index/*.md` | the index: one page per paper, each statement with its Lean declarations, status, statement read, witness and axioms |
 | `docs/index.tsv` | the same, machine-readable (one line per entry and declaration) |
 | `docs/CHECKING.md` | how to check an entry yourself: find the declaration, print its statement and axioms, test its hypotheses |
-| `docs/UNAVAILABLE.md` | statements that are not formalized, only partly formalized, or open, with the reason |
+| `docs/UNAVAILABLE.md` | every entry not marked DONE (not formalized, partial, with a hypothesis, printed form false, auxiliary, open), with the reason; generated from `docs/index.tsv` |
 | `docs/PRINTED_GAPS.md` | points where a printed argument needed repair, stated neutrally (from earlier versions, updated) |
 | `docs/RELEASE_NOTES_v4.0.md` | what changed since 3.0 |
 | `NOTICE`, `THIRD_PARTY.md`, `LICENSE` | licences and third-party code |

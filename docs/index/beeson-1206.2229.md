@@ -20,7 +20,7 @@ Item numbers follow arXiv version 4 as used in the project records.
 | Lemma 12 | DONE | internal read recorded | `Erdos634.BeesonColoring2.lemma12_printed_h1unc` | all standard | `Erdos634.BeesonColoring2.lemma12_wit77` |  |  |
 | Theorem 1 | DONE | internal read recorded | `Erdos634.BeesonColoring.thm1`<br>`Erdos634.BeesonColoring.thm1_colouring` | all standard | none recorded |  |  |
 | Lemma 13 | DONE | internal read recorded | `Erdos634.BeesonColoring.thm1_colouring` | all standard | none recorded |  |  |
-| Lemma 14 | DONE | internal read recorded | `Erdos634.Draft.BeesonRF19.linkC_head_interior`<br>`Erdos634.Draft.BeesonRF19.linkCPrint_head_interior`<br>`Erdos634.Draft.BeesonRF19.linkC_head_notMem_frontier` (not checked)<br>`Erdos634.Draft.BeesonRF19.linkCPrint_head_notMem_frontier` (not checked) | 2 of 4 checked | `Erdos634.Draft.BeesonRF19.core_witness`<br>No full witness recorded: Only the convex core has a witness. No declaration exhibits a link on a real tiling. Caution (automatic text check): no listed witness has a dissection or tiling structure in its type (checked in Lean, through three levels of project definitions), although a listed theorem is about tilings. Such a declaration may state only a conclusion, an instance of part of the hypotheses, or hide the tiling inside a definition: read it and its proof before treating it as a witness. |  |  |
+| Lemma 14 | DONE | internal read recorded | `Erdos634.Draft.BeesonRF19.linkC_head_interior`<br>`Erdos634.Draft.BeesonRF19.linkCPrint_head_interior`<br>`Erdos634.Draft.BeesonRF19.linkC_head_notMem_frontier`<br>`Erdos634.Draft.BeesonRF19.linkCPrint_head_notMem_frontier` | all standard | `Erdos634.Draft.BeesonRF19.core_witness`<br>No full witness recorded: Only the convex core has a witness. No declaration exhibits a link on a real tiling. Caution (automatic text check): no listed witness has a dissection or tiling structure in its type (checked in Lean, through three levels of project definitions), although a listed theorem is about tilings. Such a declaration may state only a conclusion, an instance of part of the hypotheses, or hide the tiling inside a definition: read it and its proof before treating it as a witness. |  |  |
 | Lemma 15 | DONE | internal read recorded | `Erdos634.Draft.BeesonRF20.link_next_a`<br>`Erdos634.Draft.BeesonRF20.link_next_a_print`<br>`Erdos634.Draft.BeesonRF20.hnext_a`<br>`Erdos634.Draft.BeesonRF20.lemma15_degrees_a`<br>`Erdos634.Draft.BeesonRF20.lemma15_no_boundary_start_a`<br>`Erdos634.Draft.BeesonRF19.lemma15_indeg` | all standard | Limited: The angle hypotheses are witnessed on a 44-tiling; the full hypothesis set is not recorded as witnessed. |  |  |
 | Lemma 16<br><sub>end of a reverse arrow</sub> | PARTIAL | none recorded (the record marks it unaudited) | `Erdos634.Draft.BeesonRF20.fan_type`<br>`Erdos634.Draft.BeesonRF20.tail_interior`<br>`Erdos634.Draft.BeesonRF20.arrow_spokes`<br>`Erdos634.Draft.BeesonRF20.tail_no_mismatch`<br>`Erdos634.Draft.BeesonRF20.hatchet_core`<br>`Erdos634.Draft.BeesonRF20.mace_core`<br>`Erdos634.Draft.BeesonRF20.lemma16_pattern` | all standard | No full witness recorded: No instance of the arrow hypotheses on a real tiling. |  |  |
 | Theorem 2<br><sub>a graph-theoretic exclusion theorem</sub> | NOT-FORMALIZED | none recorded | `Erdos634.BeesonGraph.beeson_thm2_skeleton`<br>`Erdos634.ExclusionCriterion.leg_exclusion_iff` | all standard | - |  |  |
@@ -31,15 +31,15 @@ Item numbers follow arXiv version 4 as used in the project records.
 | Lemma 21<br><sub>signs of two direction invariants on tile edges</sub> | DONE-WITH-HYPOTHESIS | none recorded | `Erdos634.BeesonFan4.tile_vals`<br>`Erdos634.BeesonFan4.mkCode` | all standard | `Erdos634.Draft.BeesonMap32a.theorem3_free_reflected_witness` |  |  |
 | Lemma 22 | DONE | internal read recorded | `Erdos634.Draft.BeesonMap29a.lemma22` | all standard | `Erdos634.Draft.BeesonMap29a.wit_lemma22` |  |  |
 | Theorem 3<br><sub>invariants of a tiling</sub> | DONE | internal read recorded | `Erdos634.Draft.BeesonMap32b.theorem3_printed`<br>`Erdos634.BeesonFan4.theorem3_free` | all standard | `Erdos634.BeesonFan4.theorem3_free_witness`<br>`Erdos634.Draft.BeesonMap32a.theorem3_free_reflected_witness` |  |  |
-| Lemma 23<br><sub>values of the invariants at the target sides</sub> | DONE-WITH-HYPOTHESIS | none recorded | `Erdos634.BeesonFan4.side_vals`<br>`Erdos634.BeesonFan4.lemma23_row1` (not checked)<br>`Erdos634.BeesonFan4.lemma23_row2` (not checked)<br>`Erdos634.BeesonFan4.lemma23_row3` (not checked)<br>`Erdos634.BeesonFan4.lemma23_row4` (not checked)<br>`Erdos634.BeesonFan4.lemma23_row5` (not checked) | 1 of 6 checked | `Erdos634.BeesonFan4.lemma23_witness`<br>Limited: Only the first of the five rows of the table has a real instance. |  |  |
+| Lemma 23<br><sub>values of the invariants at the target sides</sub> | DONE-WITH-HYPOTHESIS | none recorded | `Erdos634.BeesonFan4.side_vals`<br>`Erdos634.BeesonFan4.lemma23_row1`<br>`Erdos634.BeesonFan4.lemma23_row2`<br>`Erdos634.BeesonFan4.lemma23_row3`<br>`Erdos634.BeesonFan4.lemma23_row4`<br>`Erdos634.BeesonFan4.lemma23_row5` | all standard | `Erdos634.BeesonFan4.lemma23_witness`<br>Limited: Only the first of the five rows of the table has a real instance. |  |  |
 | Lemma 24 | DONE | internal read recorded | `Erdos634.BeesonColoring.sin_table` | all standard | none recorded |  |  |
 | Theorem 4<br><sub>invariant values for the five shapes</sub> | DONE | internal read recorded | `Erdos634.BeesonColoring.t4_M1`<br>`Erdos634.BeesonColoring.t4_M2_T5`<br>`Erdos634.BeesonColoring.t4_M2_rows45`<br>`Erdos634.BeesonColoring.t4_final` | all standard | none recorded |  |  |
-| Lemma 25<br><sub>boundary formula</sub> | PARTIAL | none recorded (the record marks it unaudited) | `Erdos634.Draft.BeesonRF23.lemma25_maxseg`<br>`Erdos634.Draft.BeesonRF23.interior_sum_by_segment`<br>`Erdos634.Draft.BeesonRF23.class_balance`<br>`Erdos634.Draft.BeesonRF23.eDir_par` | all standard | `Erdos634.Draft.BeesonRF19.lemma25_witness` (not checked)<br>Limited: Witnessed only with the zero weight function. |  |  |
+| Lemma 25<br><sub>boundary formula</sub> | PARTIAL | none recorded (the record marks it unaudited) | `Erdos634.Draft.BeesonRF23.lemma25_maxseg`<br>`Erdos634.Draft.BeesonRF23.interior_sum_by_segment`<br>`Erdos634.Draft.BeesonRF23.class_balance`<br>`Erdos634.Draft.BeesonRF23.eDir_par` | all standard | `Erdos634.Draft.BeesonRF19.lemma25_witness`<br>Limited: Witnessed only with the zero weight function. |  |  |
 | Lemma 26 | DONE | internal read recorded | `Erdos634.BeesonCol6.relLat_finrank`<br>`Erdos634.BeesonCol6.relLat_finrank_eq_zero_iff`<br>`Erdos634.BeesonCol6.relLat_finrank_eq_two_iff_ratios`<br>`Erdos634.BeesonCol6.quad_rank_zero`<br>`Erdos634.BeesonCol6.quad_rank_one`<br>`Erdos634.BeesonCol6.quad_rank_two` | all standard | `Erdos634.BeesonCol6.wit_rank_two` |  |  |
 | Lemma 27 | DONE | internal read recorded | `Erdos634.BeesonColoring.lemma27` | all standard | Limited: Records: arithmetic witness only. |  |  |
 | Lemma 28<br><sub>the quadratic parameter kappa</sub> | DONE-WITH-HYPOTHESIS | none recorded | `Erdos634.BeesonCol6.lemma28_props`<br>`Erdos634.BeesonCol6.lemma28_rows_agree`<br>`Erdos634.BeesonCol6.lemma28_shape1`<br>`Erdos634.BeesonCol6.lemma28_shape2`<br>`Erdos634.BeesonCol6.lemma28_shape3`<br>`Erdos634.BeesonCol6.lemma28_shape4`<br>`Erdos634.BeesonCol6.lemma28_shape5` | all standard | `Erdos634.BeesonCol6.lemma28_rows_wit` |  |  |
 | Theorem 5 | DONE | internal read recorded | `Erdos634.BeesonColoring.t4_M2_T5` | all standard | Limited: Records: a witness for one row of the statement; no joint witness for all rows. |  |  |
-| Theorem 6 | DONE | internal read recorded | `Erdos634.BeesonColoring.t6` (not checked) | 0 of 1 checked | none recorded |  |  |
+| Theorem 6 | DONE | internal read recorded | `Erdos634.BeesonColoring.t6` | all standard | none recorded |  |  |
 | Theorem 7 | DONE | internal read recorded | `Erdos634.Draft.BeesonMap28b.triquad_dis` | all standard | none recorded |  |  |
 | Theorem 8 | DONE | internal read recorded | `Erdos634.Draft.BeesonMap27c.t10_dis` | all standard | `Erdos634.Draft.BeesonMap28a.t10_witness`<br>`Erdos634.Draft.BeesonMap28a.t10_dis_applied` |  |  |
 | Corollary 1 | DONE | internal read recorded | `Erdos634.BeesonRow2.cor1_arith` | all standard | `Erdos634.BeesonRow2.wit_cor1` |  |  |
@@ -57,11 +57,11 @@ Item numbers follow arXiv version 4 as used in the project records.
 | Lemma 37<br><sub>divisibility of matrix entries</sub> | DONE-WITH-HYPOTHESIS | none recorded | `Erdos634.BeesonCol3Dmat.l37` | all standard | `Erdos634.BeesonCol3Dmat.l37_wit` |  |  |
 | Corollary 3 | DONE-WITH-HYPOTHESIS | internal read recorded | `Erdos634.BeesonRow2.cor3` | all standard | none recorded |  |  |
 | Lemma 38<br><sub>side decomposition, one isosceles shape</sub> | DONE-WITH-HYPOTHESIS | none recorded | `Erdos634.Draft.BeesonFan9.lemma38_geom` | all standard | `Erdos634.Draft.BeesonFan10.lemma38_hyps_witness`<br>`Erdos634.Draft.BeesonFan10.lemma38_applies_on_28`<br>Limited: Settled 2026-12-10 (internal records): the witnesses lemma38_hyps_witness and lemma38_applies_on_28 apply the theorem to a 28-tile tiling; the older record "no witness" is superseded. Not re-checked in Lean for this release. |  |  |
-| Lemma 39 | DONE | internal read recorded | `Erdos634.BeesonColoring.lemma39` (not checked) | 0 of 1 checked | none recorded |  |  |
-| Lemma 40 | DONE | internal read recorded | `Erdos634.Draft.BeesonMap26b.l40_core` (not checked)<br>`Erdos634.Draft.BeesonCol5.lemma40_N17` (not checked) | 0 of 2 checked | none recorded |  |  |
-| Lemma 41 | DONE | internal read recorded | `Erdos634.BeesonColoring.lemma41` (not checked) | 0 of 1 checked | none recorded |  |  |
-| Lemma 42 | DONE | internal read recorded | `Erdos634.BeesonColoring.lemma42` (not checked) | 0 of 1 checked | none recorded |  |  |
-| Lemma 43 | DONE | internal read recorded | `Erdos634.Draft.BeesonMap26b.l43_unc` (not checked) | 0 of 1 checked | none recorded |  |  |
+| Lemma 39 | DONE | internal read recorded | `Erdos634.BeesonColoring.lemma39` (in the optional asset, not in this repository) | all standard | none recorded |  |  |
+| Lemma 40 | DONE | internal read recorded | `Erdos634.Draft.BeesonMap26b.l40_core` (in the optional asset, not in this repository)<br>`Erdos634.Draft.BeesonCol5.lemma40_N17` | all standard | none recorded |  |  |
+| Lemma 41 | DONE | internal read recorded | `Erdos634.BeesonColoring.lemma41` (in the optional asset, not in this repository) | all standard | none recorded |  |  |
+| Lemma 42 | DONE | internal read recorded | `Erdos634.BeesonColoring.lemma42` (in the optional asset, not in this repository) | all standard | none recorded |  |  |
+| Lemma 43 | DONE | internal read recorded | `Erdos634.Draft.BeesonMap26b.l43_unc` (in the optional asset, not in this repository) | all standard | none recorded |  |  |
 | Theorem 11 | DONE | internal read recorded | `Erdos634.BeesonThm11.beeson_thm11` | all standard | none recorded |  |  |
 | Theorem 12 | DONE | internal read recorded | `Erdos634.BeesonMap19d.thm12` | all standard | `Erdos634.BeesonMap19d.thm12_wit` |  |  |
 | Lemma 44 | DONE | internal read recorded | `Erdos634.BeesonRow.lemma36` | all standard | none recorded |  |  |
@@ -72,7 +72,7 @@ Item numbers follow arXiv version 4 as used in the project records.
 | Theorem 13 | DONE | internal read recorded | `Erdos634.BeesonColoring.thm13` | all standard | `Erdos634.BeesonColoring.W77.thm13_at_77` |  |  |
 | Lemma 49 | DONE | internal read recorded | `Erdos634.BeesonColoring.lemma49`<br>`Erdos634.BeesonColoring.lemma49_M_lt` | all standard | `Erdos634.BeesonColoring.thm17_wit77` |  |  |
 | Lemma 50 | DONE | internal read recorded | `Erdos634.BeesonMap18d.lemma50_scale`<br>`Erdos634.BeesonMap18d.lemma50_sides` | all standard | `Erdos634.BeesonMap18d.wit_lemma50` |  |  |
-| Theorem 14 | DONE | internal read recorded | `Erdos634.BeesonT14General.beeson_thm14` | all standard | none recorded |  |  |
+| Theorem 14 | DONE | internal read recorded | `Erdos634.BeesonT14General.beeson_thm14`<br>`Erdos634.Draft.BeesonT14Printed.beeson_thm14_printed` (printed form) | all standard | none recorded |  |  |
 | Theorem 15 | DONE | internal read recorded | `Erdos634.Draft.BeesonMap19a.thm15_only_if_ns` | all standard | none recorded |  |  |
 | Theorem 16 | DONE | internal read recorded | `Erdos634.Draft.BeesonMap27a.t16` | all standard | `Erdos634.Draft.BeesonMap27a.t16_wit` |  |  |
 | Theorem 17<br><sub>algorithm for the second tiling equation</sub> | DONE-WITH-HYPOTHESIS | none recorded | `Erdos634.BeesonColoring.second_tiling_eq`<br>`Erdos634.BeesonColoring.thm17Sol`<br>`Erdos634.BeesonColoring.thm17_alg_sound`<br>`Erdos634.BeesonColoring.thm17_den_dvd`<br>`Erdos634.BeesonColoring.thm17_num_dvd` | all standard | none recorded |  |  |
@@ -88,13 +88,13 @@ Item numbers follow arXiv version 4 as used in the project records.
 | Lemma 52 | DONE | internal read recorded | `Erdos634.BeesonLemma52.identity52`<br>`Erdos634.BeesonLemma52.lemma52` | all standard | none recorded |  |  |
 | Theorem 24 | DONE | internal read recorded | `Erdos634.BeesonT24Exists.beeson_thm24_exists`<br>`Erdos634.BeesonT24General.beeson_thm24` | all standard | none recorded |  |  |
 | Corollary 5 | DONE | internal read recorded | `Erdos634.BeesonCor5.cor5`<br>`Erdos634.BeesonCor5.cor5_rational` | all standard | none recorded |  |  |
-| Corollary 6 | DONE | internal read recorded | `Erdos634.Draft.BeesonMap19a.cor6_M_unc`<br>`Erdos634.Draft.BeesonMapFix1.cor6_M_exists_unc_full` (not checked) | 1 of 2 checked | none recorded |  |  |
+| Corollary 6 | DONE | internal read recorded | `Erdos634.Draft.BeesonMap19a.cor6_M_unc`<br>`Erdos634.Draft.BeesonMapFix1.cor6_M_exists_unc_full` | all standard | none recorded |  |  |
 | Corollary 7 | DONE | internal read recorded | `Erdos634.Draft.BeesonMap19a.cor7_only_if_ns` | all standard | none recorded |  |  |
 | Lemma 53 | DONE | internal read recorded | `Erdos634.BeesonColoring.thm21` | all standard | none recorded |  |  |
 | Lemma 54<br><sub>relation between two scale parameters</sub> | DONE-WITH-HYPOTHESIS | none recorded | `Erdos634.Draft.BeesonRow4B.l53` | all standard | No full witness recorded: No real tiling satisfying the hypotheses is known. |  |  |
 | Lemma 55<br><sub>congruence conditions, one isosceles shape</sub> | PARTIAL | none recorded (the record marks it unaudited) | `Erdos634.Draft.BeesonRow4B.l54_ii`<br>`Erdos634.Draft.BeesonRow4B.l54_iii`<br>`Erdos634.Draft.BeesonRow4B.l55_core`<br>`Erdos634.Draft.BeesonMap30c.l55_k_dvd` | all standard | `Erdos634.Draft.BeesonMap30c.l55_wit` |  |  |
 | Corollary 8 | NOT-FORMALIZED | none recorded | none | - | - |  |  |
-| Theorem 25 | DONE | internal read recorded | `Erdos634.BeesonColoring.t25_i` (not checked)<br>`Erdos634.BeesonColoring.t25_ii` (not checked) | 0 of 2 checked | `Erdos634.BeesonMap33.t25_ii_primitive_189` (not checked)<br>`Erdos634.BeesonMap33.prim189` (not checked) |  |  |
+| Theorem 25 | DONE | internal read recorded | `Erdos634.BeesonColoring.t25_i`<br>`Erdos634.BeesonColoring.t25_ii` | all standard | `Erdos634.BeesonMap33.t25_ii_primitive_189` (in the optional asset, not in this repository)<br>`Erdos634.BeesonMap33.prim189` (in the optional asset, not in this repository) |  |  |
 | Theorem 26 | DONE | internal read recorded | `Erdos634.Geometry.Row11.prime_excluded`<br>`Erdos634.Geometry.Row11.prime_excluded_any_label`<br>`Erdos634.Draft.BeesonMap27a.t27` | all standard | none recorded |  |  |
 | Corollary 9 | NOT-FORMALIZED | internal read recorded | none | - | - |  |  |
 | Theorem 27<br><sub>no prime N for these shapes</sub> | DONE | internal read recorded | `Erdos634.Draft.BeesonMap27a.t27` | all standard | `Erdos634.Draft.BeesonMap27a.t16_wit`<br>Limited: The recorded witness (a 77-tile tiling) satisfies all hypotheses of t27 except primality of N. |  |  |
@@ -110,7 +110,6 @@ Given for theorems, for every entry with a restriction, and for entries with not
 * Entry `T-L8`. Status: DONE-WITH-HYPOTHESIS. Statement read: none recorded (the record marks it unaudited).
 * Assumptions and limits: Assumes beyond the printed lemma: NotSingleEdge (a condition printed in another lemma, not in this one), Hyp4, the ordering of the two shorter model sides, and alpha not a rational multiple of beta.
 * Witness: `Erdos634.Draft.BeesonFan10.lemma8_applies_on_143`; Limited: Settled 2026-12-10 (internal records): the witness Erdos634.Draft.BeesonFan10.lemma8_applies_on_143 applies the theorem to a 143-tile tiling; the older record "no witness" is superseded. Not re-checked in Lean for this release.
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.BeesonL8Cor.lemma8_two_c_edges` in `lean/Erdos634/Draft/BeesonL8Cor.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -160,7 +159,6 @@ conclusion:
 * Entry `T-L16`. Status: PARTIAL. Statement read: none recorded (the record marks it unaudited).
 * Assumptions and limits: Partial: assumes NoRelation, the tail data of the arrow, and that no internal segment passes through the end point (used in the paper without a separate proof). Records: part of the final case is not formalised.
 * Witness: No full witness recorded: No instance of the arrow hypotheses on a real tiling.
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.BeesonRF20.fan_type` in `lean/Erdos634/Draft/BeesonRF20F.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -317,7 +315,6 @@ conclusion:
 * Entry `T-L21`. Status: DONE-WITH-HYPOTHESIS. Statement read: none recorded.
 * Assumptions and limits: Takes a direction code as data (hypothesis on its two functions) and proves the sign pattern in a form that is not word for word the printed one.
 * Witness: `Erdos634.Draft.BeesonMap32a.theorem3_free_reflected_witness`
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.BeesonFan4.tile_vals` in `lean/Erdos634/Draft/BeesonFan4L21.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -346,7 +343,6 @@ conclusion:
 * Entry `T-T3`. Status: DONE. Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: `Erdos634.BeesonFan4.theorem3_free_witness`; `Erdos634.Draft.BeesonMap32a.theorem3_free_reflected_witness`
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.BeesonMap32b.theorem3_printed` in `lean/Erdos634/Draft/BeesonMap32b.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -377,7 +373,6 @@ conclusion:
 * Entry `T-L23`. Status: DONE-WITH-HYPOTHESIS. Statement read: none recorded.
 * Assumptions and limits: Stated for the direction code with a fixed base side; assumes the angle congruences at the other two corners.
 * Witness: `Erdos634.BeesonFan4.lemma23_witness`; Limited: Only the first of the five rows of the table has a real instance.
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.BeesonFan4.side_vals` in `lean/Erdos634/Draft/BeesonFan4L23.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -390,15 +385,15 @@ conclusion:
   ∃ c, c.Phi1 (P.leftUnit 0) = 1 ∧ c.Phi2 (P.leftUnit 0) = 1 ∧ c.Phi1 (P.leftUnit 1) = ↑(Erdos634.BeesonCol6.sg eB) ∧ c.Phi2 (P.leftUnit 1) = ↑(Erdos634.BeesonCol6.sg (mB + eB)) ∧ c.Phi1 (P.leftUnit 2) = ↑(Erdos634.BeesonCol6.sg (eB + eC)) ∧ c.Phi2 (P.leftUnit 2) = ↑(Erdos634.BeesonCol6.sg (mB + mC + (eB + eC)))
 ```
 
-`Erdos634.BeesonFan4.lemma23_row1` in `lean/Erdos634/Draft/BeesonFan4L23.lean`: hypotheses not extracted, axioms not checked.
+`Erdos634.BeesonFan4.lemma23_row1` in `lean/Erdos634/Draft/BeesonFan4L23.lean`: hypotheses not extracted; axioms printed by Lean (2026-12-10): Classical.choice, Quot.sound, propext.
 
-`Erdos634.BeesonFan4.lemma23_row2` in `lean/Erdos634/Draft/BeesonFan4L23.lean`: hypotheses not extracted, axioms not checked.
+`Erdos634.BeesonFan4.lemma23_row2` in `lean/Erdos634/Draft/BeesonFan4L23.lean`: hypotheses not extracted; axioms printed by Lean (2026-12-10): Classical.choice, Quot.sound, propext.
 
-`Erdos634.BeesonFan4.lemma23_row3` in `lean/Erdos634/Draft/BeesonFan4L23.lean`: hypotheses not extracted, axioms not checked.
+`Erdos634.BeesonFan4.lemma23_row3` in `lean/Erdos634/Draft/BeesonFan4L23.lean`: hypotheses not extracted; axioms printed by Lean (2026-12-10): Classical.choice, Quot.sound, propext.
 
-`Erdos634.BeesonFan4.lemma23_row4` in `lean/Erdos634/Draft/BeesonFan4L23.lean`: hypotheses not extracted, axioms not checked.
+`Erdos634.BeesonFan4.lemma23_row4` in `lean/Erdos634/Draft/BeesonFan4L23.lean`: hypotheses not extracted; axioms printed by Lean (2026-12-10): Classical.choice, Quot.sound, propext.
 
-`Erdos634.BeesonFan4.lemma23_row5` in `lean/Erdos634/Draft/BeesonFan4L23.lean`: hypotheses not extracted, axioms not checked.
+`Erdos634.BeesonFan4.lemma23_row5` in `lean/Erdos634/Draft/BeesonFan4L23.lean`: hypotheses not extracted; axioms printed by Lean (2026-12-10): Classical.choice, Quot.sound, propext.
 
 ### Theorem 4 (invariant values for the five shapes)
 
@@ -454,8 +449,7 @@ conclusion:
 
 * Entry `T-L25`. Status: PARTIAL. Statement read: none recorded (the record marks it unaudited).
 * Assumptions and limits: Partial: the per-tile identity from Lemma 21 is the explicit hypothesis of lemma25_maxseg.
-* Witness: `Erdos634.Draft.BeesonRF19.lemma25_witness` (not checked); Limited: Witnessed only with the zero weight function.
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
+* Witness: `Erdos634.Draft.BeesonRF19.lemma25_witness`; Limited: Witnessed only with the zero weight function.
 
 `Erdos634.Draft.BeesonRF23.lemma25_maxseg` in `lean/Erdos634/Draft/BeesonRF23D.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -608,14 +602,13 @@ conclusion:
   ∃ q, ↑q = s
 ```
 
-`Erdos634.BeesonColoring.t6` in `lean/Erdos634/Draft/BeesonT6.lean`: hypotheses not extracted, axioms not checked.
+`Erdos634.BeesonColoring.t6` in `lean/Erdos634/Draft/BeesonT6.lean`: hypotheses not extracted; axioms printed by Lean (2026-12-10): Classical.choice, Quot.sound, propext.
 
 ### Theorem 7
 
 * Entry `T-T7`. Status: DONE. Statement read: internal read recorded.
 * Assumptions and limits: Records 2026-12-10: triquad_dis gives s = M/K and M^2 + N = 2K^2; the printed identity N s^2 = M^2 (2 - s^2) follows by one algebra step that is not stated in Lean. thm7_alg assumes its conclusion in rearranged form.
 * Witness: none recorded
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.BeesonRow2.thm7_alg` [auxiliary: helper, ingredient or statement definition; not the printed statement] in `lean/Erdos634/Draft/BeesonRow2Arith.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -648,7 +641,6 @@ conclusion:
 * Entry `T-T8`. Status: DONE. Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: `Erdos634.Draft.BeesonMap28a.t10_witness`; `Erdos634.Draft.BeesonMap28a.t10_dis_applied`
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.BeesonMap27c.t10_dis` in `lean/Erdos634/Draft/BeesonMap27c.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -669,7 +661,6 @@ conclusion:
 * Entry `T-T9`. Status: DONE. Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: `Erdos634.Draft.BeesonMap27b.t9_wit`
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.BeesonMap27b.t9` in `lean/Erdos634/Draft/BeesonMap27b.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -724,7 +715,6 @@ definition:
 * Entry `T-T10`. Status: DONE. Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: `Erdos634.Draft.BeesonMap28a.t10_witness`
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.BeesonMap27c.t10_dis` in `lean/Erdos634/Draft/BeesonMap27c.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -804,7 +794,6 @@ conclusion:
 * Entry `T-L38`. Status: DONE-WITH-HYPOTHESIS. Statement read: none recorded.
 * Assumptions and limits: Assumes NotSingleEdge, a non-divisibility condition on the sides, the ordering a<b<c of the model sides and stated target corner angles.
 * Witness: `Erdos634.Draft.BeesonFan10.lemma38_hyps_witness`; `Erdos634.Draft.BeesonFan10.lemma38_applies_on_28`; Limited: Settled 2026-12-10 (internal records): the witnesses lemma38_hyps_witness and lemma38_applies_on_28 apply the theorem to a 28-tile tiling; the older record "no witness" is superseded. Not re-checked in Lean for this release.
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.BeesonFan9.lemma38_geom` in `lean/Erdos634/Draft/BeesonFan9Geom.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -827,7 +816,6 @@ conclusion:
 * Entry `T-T11`. Status: DONE. Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: none recorded
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.BeesonThm11.beeson_thm11` in `lean/Erdos634/Draft/BeesonThm11.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -846,7 +834,6 @@ conclusion:
 * Entry `T-T12`. Status: DONE. Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: `Erdos634.BeesonMap19d.thm12_wit`
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.BeesonMap19d.thm12` in `lean/Erdos634/Draft/BeesonMap19d.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -898,12 +885,14 @@ conclusion:
   ∃ T x0 y0 x1 y1 x2 y2, ∃ (_ : 0 < Erdos634.CertCoord.det3 x0 y0 x1 y1 x2 y2), dist (T.pts 0) (T.pts 1) ^ 2 = ↑c ^ 2 ∧ dist (T.pts 0) (T.pts 2) ^ 2 = ↑b ^ 2 ∧ dist (T.pts 1) (T.pts 2) ^ 2 = ↑a ^ 2 ∧ (x1 - x0) ^ 2 + (y1 - y0) ^ 2 = ↑(j * c ^ 2) ^ 2 ∧ (x2 - x0) ^ 2 + (y2 - y0) ^ 2 = ↑(j * b * (b + 2 * c)) ^ 2 ∧ (x2 - x1) ^ 2 + (y2 - y1) ^ 2 = ↑(j * c * (b + c)) ^ 2 ∧ Erdos634.ZhangPara.Dis T (Erdos634.ZhangSporadic.TriSet x0 y0 x1 y1 x2 y2) (3 * (j * c) ^ 2 + (j * b) ^ 2 + (j * a) ^ 2 + 2 * r * (j * a))
 ```
 
+`Erdos634.Draft.BeesonT14Printed.beeson_thm14_printed` [printed form] in `lean/Erdos634/Draft/BeesonT14Printed.lean`: hypotheses not extracted; axioms printed by Lean (2026-12-10): Classical.choice, Quot.sound, propext.
+Printed form of the theorem (added 2026-12-10). Internal statement read 2026-12-11: MATCH-WITH-NOTE. Lean adds 0 < a; the printed value M = j(b+c-a) and the angles of the target are not stated (the side lengths Lean gives force the angles).
+
 ### Theorem 15
 
 * Entry `T-T15`. Status: DONE. Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: none recorded
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.BeesonMap19a.thm15_only_if_ns` in `lean/Erdos634/Draft/BeesonMap19a.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -935,7 +924,6 @@ conclusion:
 * Entry `T-T16`. Status: DONE. Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: `Erdos634.Draft.BeesonMap27a.t16_wit`
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.BeesonMap27a.t16` in `lean/Erdos634/Draft/BeesonMap27a.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -1085,7 +1073,6 @@ conclusion:
 * Entry `T-T20`. Status: DONE. Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: none recorded
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.BeesonThm20.beeson_thm20` in `lean/Erdos634/Draft/BeesonThm20.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -1144,7 +1131,6 @@ conclusion:
 * Entry `T-T22`. Status: DONE. Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: none recorded
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.NSQM.b3prime` in `lean/Erdos634/Draft/B3Prime.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -1216,7 +1202,6 @@ conclusion:
 * Entry `T-C6`. Status: DONE. Statement read: internal read recorded.
 * Assumptions and limits: Records 2026-12-10: cor6_M_exists_unc_full states the tile (a,b,c) and the target sides L c^2, L b(b+2c), L c(b+c); M is defined as L(b+c-a), not linked to the colouring. cor6_M_exists_unc drops the side conjuncts.
 * Witness: none recorded
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.BeesonMap19a.cor6_M_unc` in `lean/Erdos634/Draft/BeesonMap19a.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -1260,7 +1245,7 @@ conclusion:
   ¬∃ r, Real.arccos ((↑b + ↑c) / (2 * ↑c)) = ↑r * Real.pi
 ```
 
-`Erdos634.Draft.BeesonMapFix1.cor6_M_exists_unc_full` in `lean/Erdos634/Draft/BeesonMapFix1.lean`: hypotheses not extracted, axioms not checked.
+`Erdos634.Draft.BeesonMapFix1.cor6_M_exists_unc_full` in `lean/Erdos634/Draft/BeesonMapFix1.lean`: hypotheses not extracted; axioms printed by Lean (2026-12-10): Classical.choice, Quot.sound, propext.
 
 ### Lemma 54 (relation between two scale parameters)
 
@@ -1285,7 +1270,6 @@ conclusion:
 * Entry `T-L55`. Status: PARTIAL. Statement read: none recorded (the record marks it unaudited).
 * Assumptions and limits: Partial: only the arithmetic divisibility steps; the gluing construction and the colouring step are not formalised.
 * Witness: `Erdos634.Draft.BeesonMap30c.l55_wit`
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.BeesonRow4B.l54_ii` in `lean/Erdos634/Draft/BeesonRow4B.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -1348,21 +1332,19 @@ conclusion:
 
 * Entry `T-T25`. Status: DONE. Statement read: internal read recorded.
 * Assumptions and limits: Records 2026-12-10: t25_i and t25_ii assume alpha not in Q pi in place of non-similarity; M is not tied to the colouring; t25_ii allows a scale g. The N = 189 tiling is a witness.
-* Witness: `Erdos634.BeesonMap33.t25_ii_primitive_189` (not checked); `Erdos634.BeesonMap33.prim189` (not checked)
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
+* Witness: `Erdos634.BeesonMap33.t25_ii_primitive_189` (in the optional asset, not in this repository); `Erdos634.BeesonMap33.prim189` (in the optional asset, not in this repository)
 
-`Erdos634.BeesonMap33.dist_of_sq''` [auxiliary] in `lean/Erdos634/Draft/BeesonMap33a.lean`: hypotheses not extracted, axioms not checked.
+`Erdos634.BeesonMap33.dist_of_sq''` [auxiliary] in `lean/Erdos634/Draft/BeesonMap33a.lean` (in the optional asset, not in this repository): hypotheses not extracted; axioms printed by Lean (2026-12-10): Classical.choice, Quot.sound, propext.
 
-`Erdos634.BeesonColoring.t25_i` in `lean/Erdos634/Draft/BeesonT25.lean`: hypotheses not extracted, axioms not checked.
+`Erdos634.BeesonColoring.t25_i` in `lean/Erdos634/Draft/BeesonT25.lean`: hypotheses not extracted; axioms printed by Lean (2026-12-10): Classical.choice, Quot.sound, propext.
 
-`Erdos634.BeesonColoring.t25_ii` in `lean/Erdos634/Draft/BeesonT25ii.lean`: hypotheses not extracted, axioms not checked.
+`Erdos634.BeesonColoring.t25_ii` in `lean/Erdos634/Draft/BeesonT25ii.lean`: hypotheses not extracted; axioms printed by Lean (2026-12-10): Classical.choice, Quot.sound, propext.
 
 ### Theorem 26
 
 * Entry `T-T26`. Status: DONE. Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: none recorded
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Geometry.Row11.prime_excluded` in `lean/Erdos634/Draft/FluxDRow11Prime.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
@@ -1427,7 +1409,6 @@ conclusion:
 * Entry `T-T27`. Status: DONE. Statement read: internal read recorded.
 * No prose summary of the assumptions is given for this entry; the hypotheses Lean prints are listed below. Compare them with the paper.
 * Witness: `Erdos634.Draft.BeesonMap27a.t16_wit`; Limited: The recorded witness (a 77-tile tiling) satisfies all hypotheses of t27 except primality of N.
-* Building from source: a listed module imports `G3CIso2673`, whose compilation needs about 15 GB of memory.
 
 `Erdos634.Draft.BeesonMap27a.t27` in `lean/Erdos634/Draft/BeesonMap27a.lean` (theorem; axioms: Classical.choice, Quot.sound, propext)
 
