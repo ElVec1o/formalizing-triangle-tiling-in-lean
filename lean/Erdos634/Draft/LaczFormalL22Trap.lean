@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalL22Chart
 /-!
 # Laczkovich Lemma 2.2 (ii), first case: the trapezoid with angles `β, α+β` and a long top side
 
-NOTE, UNAUDITED.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94, Lemma 2.2 (ii), Fig. 1), Beeson,
+NOTE, internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes); no outside check.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94, Lemma 2.2 (ii), Fig. 1), Beeson,
 Beeson-Zhang, Zhang.
 
 Chart form.  `Δ` is a rational triangle with sides `a, b, c` opposite its vertices `0, 1, 2` (angles `α, β, γ`).  A chart

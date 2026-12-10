@@ -7,7 +7,7 @@
 --   - Existence check: `ls -la lean/Erdos634/Draft/FluxGRow3AngleWitness.lean` -> "No such file or
 --     directory" (confirmed absent). `grep -n "FluxGRow3AngleWitness" lean/Erdos634/All.lean` -> no
 --     output (confirmed not integrated; this file is NOT appended to All.lean, per the task).
---   - internal working notes (593 lines, read in full this session): Proposition RP
+--   - `internal working notes` (593 lines, read in full this session): Proposition RP
 --     is stated for a FAMILY of angles ("If ABC has angles (α, α, π−2α)... N is even", with the sole
 --     standing requirement `α ∉ ℚπ`, `0 < α < π/2`); it does NOT pin a particular numeric α. Every
 --     concrete α appearing in the paper/PROOF.md's own worked checks (`tan α = 1/2`, Pythagorean

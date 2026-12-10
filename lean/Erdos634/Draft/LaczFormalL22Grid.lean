@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalL22Base
 /-!
 # Laczkovich Lemma 2.2 (i), chart-plane combinatorics: the `n × m` grid of a coordinate rectangle
 
-NOTE, UNAUDITED.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94), Beeson, Beeson-Zhang, Zhang.
+NOTE, internal reading audit 2026-11-14, SOUND WITH GAPS (work items internal notes and fbg_Nov_part16_2026-11-14); axioms from Oct logs, not re-run 2026-11-14; no outside check.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94), Beeson, Beeson-Zhang, Zhang.
 
 In the standard plane, the rectangle `[s0, s0+p] × [t0, t0+q]` is cut into `n × m` cells, each cell into a
 lower and an upper right triangle (corner vertex first).  This file proves covering and pairwise

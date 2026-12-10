@@ -13,7 +13,7 @@ For a `CongruentRegionDissection` of `Rect W H` (`W, H > 0`):
 * `area_rect`: if the model has a right angle at vertex `1`, `W H = N s_0 s_2 / 2`;
 * `lem38_rect`: if moreover the angle at vertex `0` is one of `pi/3, 3pi/8, 3pi/10, 2pi/5, 2pi/7` (the fractions `s/m = 2/3, 3/4, 3/5, 4/5, 4/7`
   of the printed proof), then `W = a s_0, H = b s_2` or `W = a s_2, H = b s_0` with `a, b > 0` integers.
-No hypothesis beyond the statement.  The reduction of "irregular tiling" to the angle equation `m alpha = s pi/2` is NOT done (see PROGRESS_B6).
+No hypothesis beyond the statement.  The reduction of "irregular tiling" to the angle equation `m alpha = s pi/2` is NOT done (see internal notes).
 -/
 
 open Erdos634.Geometry Erdos634.TilePlacement Erdos634.Laczkovich.L1990N Erdos634.Laczkovich.L1990S MeasureTheory

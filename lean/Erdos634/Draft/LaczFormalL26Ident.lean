@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalL26Chart
 /-!
 # Laczkovich Theorem 2.4, fourth triple: the polynomial identities for the five tiles
 
-NOTE, UNAUDITED.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94), Beeson, Beeson-Zhang, Zhang.
+NOTE, internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes); no outside check.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94), Beeson, Beeson-Zhang, Zhang.
 Squared chart sides of the tiles `PVX, VXZ, XLZ, QZV, SQZ` (order `(α, β, γ)`-vertex) against `k²a²b²`, `k²a⁴b²`, `k²a²b⁴`.
 -/
 

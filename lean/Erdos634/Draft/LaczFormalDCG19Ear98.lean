@@ -12,7 +12,7 @@ namespace Erdos634.Draft.LaczFormal4E
 the set `TriplesR R` of ordered angle triples of irregular similar-triangle dissections of the closed polygon region `R = loopRegion P` is finite with at most `c · k⁶` elements,
 `c = 144·121⁴ + 2101⁴`.
 
-COMPARISON WITH THE PRINT (DCG 19 (1998), p. 414-415; internal working notes §11): the print states `s₂(A) ≤ c n⁶` for every polygon A, `n` = number of vertices, `c` an absolute constant (unspecified), `s₂(A)` = number of
+COMPARISON WITH THE PRINT (DCG 19 (1998), p. 414-415; PDFREAD_X3 §11): the print states `s₂(A) ≤ c n⁶` for every polygon A, `n` = number of vertices, `c` an absolute constant (unspecified), `s₂(A)` = number of
 distinct NON-SIMILAR triangles Δ such that A has an irregular tiling with triangles similar to Δ.  Differences: (1) `c` is explicit here; (2) the counted set is the set of ORDERED angle triples (each triangle class
 counted up to 6 times), so the Lean count is ≥ `s₂`; (3) here `k` is the number of vertices of the loop, which may include straight (180°) vertices, while the print's `n` counts true vertices only — the
 proof bounds the number of true corners (`cornerSet`) by `k` and is stated in `k`, so for polygons with straight vertices the bound is weaker than the printed `n⁶` bound; (4) "polygon" = simple polygon given as a

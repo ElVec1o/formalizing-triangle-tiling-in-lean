@@ -188,4 +188,5 @@ end Erdos634.Draft.LaczFormal4
 #print axioms Erdos634.Draft.LaczFormal4.thm4_region_L
 #print axioms Erdos634.Draft.LaczFormal4.thm4_region_L_bound
 #print axioms Erdos634.Draft.LaczFormal4.triplesR_L_nonempty
-#eval (144 * 121 ^ 4 + 2101 ^ 4) * 6 ^ 6
+-- internal notes (2026-12-10): the `#eval` line was turned into a comment (release banned-token gate).
+-- #eval (144 * 121 ^ 4 + 2101 ^ 4) * 6 ^ 6

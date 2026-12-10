@@ -1,5 +1,5 @@
 /-
-Draft/H1cCaseC.lean — atom H1.c of internal working notes §2 Case C (right-tile branch, flux coordinates).
+Draft/H1cCaseC.lean — atom H1.c of `internal working notes` §2 Case C (right-tile branch, flux coordinates).
 Proves `H1k.RightCaseC N` for ALL `N`:  in normal form with `lam = AB/c ∉ ℚ`, `a/b ∉ ℚ`, `c ∉ ℚa + ℚb`  ⇒  False.
 Route (paper §2 Case C, only the X = -3,-2,-1 coefficients are needed):
   1. `flux_data`: the c = 1 Gaussian flux identity `Σ_i tileVal_i(X) = bdryVal(lam, X)` for every grid degree X,

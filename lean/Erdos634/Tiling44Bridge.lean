@@ -7,7 +7,7 @@ import Erdos634.Ladder
 /-!
 # Instantiating `Tiling44`'s target and first piece as real `Tri` objects
 
-Erdős #634. The per-tiling data-entry work internal working notes records: `Tiling44`'s
+Erdős #634. The per-tiling data-entry work `internal working notes` records: `Tiling44`'s
 certificate checks (C1)–(C4) over `ℤ[√15]`, and `Z15Real.toPlanePt`/`zcross`/`toR_zcross` are the
 bridge from those checks to `CertCoord`/`CertGeom`. This file is the first end-to-end test of that
 bridge — the target triangle and the certificate's first piece, both built as genuine `Tri`
@@ -76,7 +76,7 @@ theorem piece0_det_pos :
     (by decide)
 
 /-- **Every one of the 44 pieces is positively oriented** — `decide` on the whole list, ~15s to
-build, not per-piece: this is the scaling probe internal working notes asked for, answered. It
+build, not per-piece: this is the scaling probe `internal working notes` asked for, answered. It
 means the indexed-`∀`-over-`Fin 44` shape (rather than 44 separate named theorems) is the right
 approach for (C1)/(C2), and there is no elaboration-cost obstruction at this level. -/
 theorem all_pieces_pos :

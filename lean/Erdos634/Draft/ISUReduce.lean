@@ -14,7 +14,7 @@ open Erdos634.Geometry Erdos634.Draft.TheoremPConditional Erdos634.Draft.LemmaCF
 
 -- Closes a goal `False` from linear facts when they force `hα` (resp. `hα'`) to a rational
 -- multiple of `pi`, or are plainly inconsistent.  Candidate rationals were computed by solving every
--- case (script internal working notes).
+-- case (script `internal working notes`).
 set_option hygiene false in
 macro "irr_close" : tactic => `(tactic| first
   | exact hα ⟨(0:ℚ), by push_cast; linarith⟩

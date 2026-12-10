@@ -127,7 +127,7 @@ theorem junction_edge (D : CongruentRegionDissection N) [HasFansC D.toRegionDiss
       simp only [Sum.elim_inl, Sum.elim_inr] at this
       rw [hqe] at this
       exact this.trans hpd
-    have hbsv : b = sv := corner_start_unique F (hcrs b) hsv_c (hpb.trans hsv_p.symm)
+    have hbsv : b = sv := corner_start_unique F (hpb.trans hsv_p.symm)
     have hqa : Par (F.q a) (-(toV2 (P.e i)).1, -(toV2 (P.e i)).2) := by
       have := F.hP (j0 + (L - 1))
       have hE : F.e (j0 + L) = Sum.inr () := by rw [hLdef]; exact (F.hper j0).trans hej0

@@ -10,7 +10,7 @@ Formalization debt, not progress on the /goal outcomes.
 
 Model of the right tile: `kR` is the model index of the right angle (`mA D kR = pi/2`), `c = |model (kR+1) model (kR+2)|` the hypotenuse.
 `model_facts`: the three model angles are pairwise distinct as soon as `mA D (kR+1) <> mA D (kR+2)` (EXTRA HYPOTHESIS `alpha <> beta`: in the printed
-odd-multiple case `m = 1` one has `alpha = beta`, not covered; recorded in PRINTED_ISSUES.md), and each leg is shorter than `c`.
+odd-multiple case `m = 1` one has `alpha = beta`, not covered in this file; covered by `BeesonL71O.lemma71_fan_iso` / `vertex_pattern_iso`; recorded in PRINTED_ISSUES.md), and each leg is shorter than `c`.
 -/
 
 open Erdos634.Geometry Erdos634.BeesonMap22a Erdos634.CertCoord Erdos634.Draft.LaczFormal.Graph Erdos634.Draft.BeesonFan

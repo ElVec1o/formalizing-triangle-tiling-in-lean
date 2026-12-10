@@ -1,5 +1,6 @@
 -- Draft/LaczFormalIIcWN100.lean -- Laczkovich (DCG 48 (2012), Sect. 6.3), Lemma 6.2: `iicNoKites_of_supply5`, the conditional with the SHRUNK supply after R1 and R2.
 -- Proved here: R1 (outermost cycle, WN82-84) and R2 (chord family of the concave vertices, WN88-98), the fan lemma (WN85-87), the printed-gap repair (corner polygon, WN71-73), the abstract ring (WN57-65, WN99).
+-- Superseded note (2026-11-14): ExcInsideAll is proved in WN119-126; see WN127 (`iicSupply7_proved`, `iicNoKites_proved`).
 -- NAMED RESIDUE (`IIcSupply5`): (E) `ExcInsideAll`: every exceptional point lies strictly inside every closed Gamma_kite chain (printed "C1deg contains all exceptional points", p. 359; counting (d4), WN69, needs the
 -- interior direction and non-crossing of the chords of CONVEX vertices); (R3, R4) `RingResidue`: for the outermost cycle `C` and each of its corner polygons `q` with all turns `sigma * gamma`, the chords from the vertices of `A`
 -- (exterior, pairwise disjoint) and the shapes of the ring quadrilaterals (Fig. 8).

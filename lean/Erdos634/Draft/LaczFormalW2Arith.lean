@@ -5,7 +5,7 @@ import Erdos634.Draft.LaczFormalJunctionArith
 
 Erdős #634, base-`β` band.  Credit: the AI assistant (item 3, band program), Beeson–Roșu (Lemma 28: the
 relation lattice `K`), Beeson, Laczkovich, Paliy.  Hand proof: `PROOF_W2.md`, `PROOF_U.md` Part A
-(internal working notes); the audit re-derived D2, D3 independently.
+(`internal working notes`); the audit re-derived D2, D3 independently.
 
 Tile `(a,b,c) = (ef, f²−e², f²)`, `1 ≤ e < f`, `gcd(e,f) = 1`.  Everything is a stand-alone theorem
 for *all* such `(e,f)` (not a numerical check):

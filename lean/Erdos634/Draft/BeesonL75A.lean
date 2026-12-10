@@ -258,7 +258,7 @@ theorem cornerStep_inputs (D : CongruentDissection N) (hpy : sideLen D 0 ^ 2 + s
     exact hbaseeq.symm
   exact ⟨corner_step_real D hirr hγ 0 h0 hne, corner_step_real D hirr hγ 2 (h2.trans h0) hne⟩
 
-/-- The still smaller open package: `CornerStep` is now a theorem; only `BoundaryAnalogue` and `hb` remain. -/
+/-- A smaller package: `CornerStep` is a theorem here; `BoundaryAnalogue` and `hb` were the remaining conjuncts when this file was written.  Superseded: `BeesonL86E.lemma75iInputs'''_proved` proves the smaller package `Lemma75iInputs'''`. -/
 def Lemma75iInputs'' : Prop :=
   ∀ {N : ℕ} (D : CongruentDissection N) {lam : ℝ}, Irrational lam → 0 < lam → 2 * lam ^ 2 = N →
     sideLen D 0 ^ 2 + sideLen D 1 ^ 2 = sideLen D 2 ^ 2 → sideLen D 2 = 1 →
@@ -276,9 +276,8 @@ theorem inputs'_of_inputs'' (h : Lemma75iInputs'') : Lemma75iInputs' := by
 theorem lemma75iStmt_of_inputs'' (h : Lemma75iInputs'') : Erdos634.BeesonMap36.Lemma75iStmt :=
   lemma75iStmt_of_inputs' (inputs'_of_inputs'' h)
 
-/-! Non-vacuity: NO real-tiling witness (no tiling by a right tile with irrational angle of an isosceles triangle is known; 143 / 44 / 28 tilings have rational angles or are not
-right-isosceles, so they do not satisfy `IrrPi`).  `corner_step_real` itself only needs a real `CongruentDissection` with `tA D k = mA D 0`, `mA D 1 = mA D 0 + mA D 2`
-and `mA D 2` not a rational multiple of `mA D 0`; the rational case `beta < alpha` of the printed hypothesis is NOT covered (see PROGRESS_L75.md). -/
+/-! Non-vacuity: superseded; a real-tiling witness exists, `BeesonL88C.witness_instance` (N = 10, `lam = sqrt 5`; it satisfies every hypothesis of `Lemma75iInputs'''`, which has the same hypotheses as `Lemma75iInputs''`).  (The earlier statement that no witness is known was wrong.)  `corner_step_real` itself only needs a real `CongruentDissection` with `tA D k = mA D 0`, `mA D 1 = mA D 0 + mA D 2`
+and `mA D 2` not a rational multiple of `mA D 0`; the rational case `beta < alpha` of the printed hypothesis is NOT covered (see internal notes). -/
 
 #print axioms Erdos634.Draft.BeesonL73.lemma75iStmt_of_inputs''
 #print axioms Erdos634.Draft.BeesonL73.edge_at_corner

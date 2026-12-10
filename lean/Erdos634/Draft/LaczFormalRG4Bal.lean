@@ -1,7 +1,7 @@
 -- Draft/LaczFormalRG4Bal.lean -- Case IV (gamma = pi/3), Laczkovich Lemma 8.1 (i), (ii) for a congruent dissection of a CONVEX POLYGON, arbitrary tile angles with `alpha + beta = 2 pi/3`,
 -- `gamma = pi/3`, `a` not a nonnegative rational combination of `b, c`, regular corner counts:
 --  (i) at every vertex the out-degree of `Gamma_a u Gamma_k` equals the in-degree;  (ii) no edge of `Gamma_a u Gamma_k` starts at a vertex that is not an interior point of the polygon.
--- UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Lemma 8.1), Beeson, Beeson-Zhang.
+-- Internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes, read in full, no defect found; Lean not re-run); no outside check.  Credit: Laczkovich (DCG 48 (2012), Lemma 8.1), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalRG4GkHead
 
 open scoped Classical

@@ -2,7 +2,8 @@
 --   `ivc_interior_pairs_cancel`, `ivc_edge_len_mem`, `ivc_sideEdges_all_or_none`, `ivc_flux_zero` : the IIIc theorems of LaczFormalIIIcPair/Side/Phi redone for IVcData
 --   (angle pi/3 at the vertex opposite c; the flux of a tile is weight(c-edge) * (c - a - b), so the final cancellation is (a + b) * kt = 0, no a != b needed).
 -- Generated from the IIIc files by textual substitution (TwoPiThreeData -> IVcData, 2pi/3 -> pi/3 at gamma, c + a - b -> c - a - b) and then built.
--- NOTE, UNAUDITED.  Non-vacuity: NAMED only (hypotheses: regular PolyTiling, tile data IVcData with alpha/pi irrational, a,b commensurable, c not).
+-- NOTE, internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes, `ivc_flux_zero`); no outside check.
+-- Non-vacuity: `hexT` (`IVcHexWit.hex_witness`) instantiates `ivc_final_ge5` and so `ivc_flux_zero` / `ivc_sideEdges_all_or_none` (M = 6, tile (1,3,sqrt 7)); hypotheses: regular PolyTiling, tile data IVcData with alpha/pi irrational, a,b commensurable, c not.
 -- Credit: Laczkovich (DCG 48 (2012), Sect. 8.3, 7.3, Lemmas 4.5-4.8), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalIIIcPhi
 import Erdos634.Draft.LaczFormalIVcData

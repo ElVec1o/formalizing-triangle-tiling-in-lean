@@ -70,7 +70,7 @@ theorem gapF1_87 : GapF1 87 := gapF1_of_MaGt1 87 (by norm_num) f1MaGt1_87
 
 /-! ## Final theorems -/
 
-/-- **N = 35: no residual hypothesis.**  (UNAUDITED; see internal working notes.) -/
+/-- **N = 35: no residual hypothesis.**  (UNAUDITED; see `internal working notes`.) -/
 theorem chain_35_final (D : CongruentDissection 35) : False := chain_35_F1only gapF1_35 D
 /-- **N = 55: no residual hypothesis.** -/
 theorem chain_55_final (D : CongruentDissection 55) : False := chain_55_F1only gapF1_55 D

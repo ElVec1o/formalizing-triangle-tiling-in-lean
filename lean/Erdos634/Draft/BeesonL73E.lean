@@ -10,6 +10,7 @@ Formalization debt, not progress on the /goal outcomes.
 `Lemma75iInputs` is a Prop that PACKAGES the still-open inputs of `lemma75i_cond` for every dissection satisfying the hypotheses of `Lemma75iStmt`:
 `BoundaryAnalogue` (not in the printed statement; rests on Lemma 7.2 (i) = `h_i`, unproved, and a boundary version of Lemmas 7.1/7.2), `CornerStep` at the corners `A`, `C`
 (packages the single-tile corner argument with beta<alpha / alpha irrational), `|AB| = lam` and `|AC| = 2 a lam` (area / half-triangle; not formalized) and `hb` (`q >= 1`).
+SUPERSEDED IN PART (note added 2026-11-23): the printed-form consequences are now proved without this package, `BeesonL86.lemma75iInputs'''_proved` (a smaller package), `lemma75iStmt_proved`, `thm78_proved`, `c79_two_proved`, and a real-tiling witness exists for the hypotheses of the smaller package, `BeesonL88C.witness_instance`.  The text below is the historical statement about THIS (larger) package `Lemma75iInputs`, which is not itself claimed true here.
 WARNING: `Lemma75iInputs` is NOT known to be true.  In particular `hb` excludes the printed case `q = 0` (AB composed of `a` edges only), and there is no
 real-tiling witness for any of its parts (no `LinkC'` witness).  So `lemma75iStmt_of_inputs`, `thm78_cond`, `c79_two_cond` are implications from an UNPROVED package; they are NOT
 `Lemma75iStmt`, `thm78_real_full`, `c79_two_real` and must not be read as proving them.

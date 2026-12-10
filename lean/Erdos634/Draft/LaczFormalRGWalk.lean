@@ -1,6 +1,6 @@
 -- Draft/LaczFormalRGWalk.lean -- S3 of PLAN_THM21: walks of tiles along a line for a dissection of a REGION (port of the D-dependent generic part of
 -- LaczFormalGraphWalk: `WalkT`, its progress/length lemmas, uniqueness of the fan sectors starting/ending along a line).
--- UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Sect. 4), Beeson, Beeson-Zhang; port of the project's LaczFormalGraphWalk.
+-- UNAUDITED (reading audit 2026-11-14, SOUND WITH GAPS, internal notes).  Credit: Laczkovich (DCG 48 (2012), Sect. 4), Beeson, Beeson-Zhang; port of the project's LaczFormalGraphWalk.
 import Erdos634.Draft.LaczFormalRGExt
 
 open Erdos634.Geometry Erdos634.RegionDissection Erdos634.Draft.LaczFormal.Graph

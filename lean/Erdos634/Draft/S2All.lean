@@ -1,7 +1,7 @@
 /-
 Draft/S2All.lean — **the S2 family for ALL `0 < p < q`**: `N = (2q²−p²)(3q²−p²)` is a tile count (tile `(pq, q²−p², q²)`),
 including `q² ≤ 2p²`.  The five-piece layout is due to **D. Paliy** (`github.com/DenisUkranian/erdos-634-tilings`,
-his 897-tiling; decoded in internal working notes, `paliy_layout.py`, `piece_check.py`).  The construction is his; what is
+his 897-tiling; decoded in `internal working notes`, `paliy_layout.py`, `piece_check.py`).  The construction is his; what is
 added here is the symbolic (all `p,q`) proof, in Lean.
 
 Layout (skew frame `Φ_f`, `f = q/p`, all coordinates multiplied by `q`, `q = p + t`, `b = q²−p² = t(2p+t)`,

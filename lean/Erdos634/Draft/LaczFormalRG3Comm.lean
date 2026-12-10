@@ -2,7 +2,7 @@
 -- `4 <= M <= 6`, (iv) (regular triangle) for `M = 3`; (c) the reduction of Case III to (IIIa/IIIb: `a` or `b` outside the rational cone of the other two sides) and IIIc (`a, b` commensurable, `c` not).
 -- NOTE ON THE PRINTED PROOF OF IIIa/IIIb: Lemma 7.1 (i) of Laczkovich (DCG 48 (2012), p. 364) is NOT proved as printed (Beeson-Zhang, arXiv 2604.01314, Appendix A): at a vertex with equation
 -- `3 alpha + 3 beta = pi` the claim "an edge of Gamma_a starts from X" fails; see `LaczFormalRG3Gap`.  Hence the subcases IIIa/IIIb are NOT formalized; they appear as an explicit disjunct of `caseIII_reduce`.
--- UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Sect. 7), Beeson, Beeson-Zhang.
+-- Internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes); no outside check.  Credit: Laczkovich (DCG 48 (2012), Sect. 7), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalRG4Comm
 
 open scoped Classical Fin.NatCast Fin.CommRing
@@ -27,6 +27,7 @@ theorem polygon_angle_2pi3 (D : CongruentRegionDissection N) [HasFansC D.toRegio
   obtain ⟨i0, k0, hk0⟩ := hvert
   have hmem0 : V ∈ (D.tile i0).carrier := hk0 ▸ subset_convexHull ℝ _ ⟨k0, rfl⟩
   have hAt : 0 < Fintype.card (AtV D.toRegionDissection V) := Fintype.card_pos_iff.mpr ⟨⟨i0, hmem0⟩⟩
+  -- Reading note 2026-11-14 (fbg_Nov_part7, G-NOV7-3): the `corner_chain` obtain below and `hcrall` are derived but unused in this proof (copied skeleton from `corner_A`); harmless.
   obtain ⟨c, hc1, hcn, hadj, hsurjc, hinjc⟩ := corner_chain F hcr h1 h2 h3 h4 h5 hAt
   set n := Fintype.card (AtV D.toRegionDissection V) with hn
   have hsumT := corner_tile_sum D.toRegionDissection F hcr h1 h2 h3 h4

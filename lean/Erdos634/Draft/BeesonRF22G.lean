@@ -1,7 +1,7 @@
 import Erdos634.Draft.BeesonRF22F
 
 /-!
-# Beeson, "Tilings of an isosceles triangle" (arXiv 1206.1974 v7), Lemma 11.9, polygon form, the OTHER base corner (internal working notes, an earlier work stream)
+# Beeson, "Tilings of an isosceles triangle" (arXiv 1206.1974 v7), Lemma 11.9, polygon form, the OTHER base corner (internal notes, the build)
 
 NOTE, UNAUDITED.  Credit: Michael Beeson (arXiv 1206.1974 v7, Lemma 11.9, 10.1, 11.2, 11.8), Rosu, Zhang, Laczkovich (DCG 48 (2012)), Paliy, Herdt.
 Formalization debt, not progress on the /goal outcomes.

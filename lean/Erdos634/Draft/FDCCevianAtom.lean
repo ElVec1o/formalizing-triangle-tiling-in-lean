@@ -12,7 +12,7 @@
 -- Delta_m = fm.T u fm.T u A_m (hence "Delta_4 has a second 176-tiling") needs a union dissection
 -- with full straight interfaces and is not built; "A_1 does not tile" has no Lean statement about a
 -- CongruentDissection (Primitives.atom_base_forced / corner_fill_unique are arithmetic residue facts).
--- STATEMENT MATCH recorded in internal working notes  UNAUDITED; promotes no label.
+-- STATEMENT MATCH recorded in internal working notes.  UNAUDITED; promotes no label.
 -- Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).  No sorry, no native_decide.
 import Erdos634.Draft.G3CAtomTilingBridge
 import Erdos634.Draft.FDBBaseBetaE1

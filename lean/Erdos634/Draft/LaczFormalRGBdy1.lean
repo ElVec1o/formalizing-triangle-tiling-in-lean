@@ -1,6 +1,6 @@
 -- Draft/LaczFormalRGBdy1.lean -- S4 of PLAN_THM21: the fans at a boundary vertex of a dissection of a region WITH THE SHAPE of the virtual sectors exposed:
 -- on an open side one virtual straight sector `(-pT, pT)` with target cone `{z | 0 <= crs pT z}`; at a corner two virtual sectors `(qT, -qT)` and `(-qT, pT)` with target cone `inCone pT qT`.
--- UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Sect. 4), Beeson, Beeson-Zhang; shape versions of the project's LaczFormalGraphExt constructions.
+-- Internal reading audit 2026-11-14, SOUND WITH GAPS (work items internal notes and fbg_Nov_part12_2026-11-14; read in full, no defect found; consumed bodies listed in G-NOV8-1 not read); no outside check.  Credit: Laczkovich (DCG 48 (2012), Sect. 4), Beeson, Beeson-Zhang; shape versions of the project's LaczFormalGraphExt constructions.
 import Erdos634.Draft.LaczFormalRGExt
 
 open Erdos634.Geometry Erdos634.RegionDissection Erdos634.Draft.LaczFormal.Graph

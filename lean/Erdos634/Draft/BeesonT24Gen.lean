@@ -7,7 +7,8 @@ import Erdos634.Draft.BeesonT24Strips
 Tile `(a,b,c) = (g s t, g (s^2-t^2), g s^2)`, `mu = lam a b (a+c)`, `p = a c rho`, ...  Chart
 `(X, W) -> (X / (2 s), rt0 W / (2 s))`, `rt0^2 = 4 s^2 - t^2`; all vertices are polynomial in `(g,s,t,lam,rho)`.
 Hypotheses: `r > 0`, `h > 0` (the polynomials `F3`, `F4` below).
-Credit Beeson (arXiv 1206.2229), Beeson-Zhang, Zhang (arXiv 2512.22696), Laczkovich.  UNAUDITED.
+Credit Beeson (arXiv 1206.2229), Beeson-Zhang, Zhang (arXiv 2512.22696), Laczkovich.  Internal reading audit 2026-11-14, SOUND WITH GAPS (work items internal notes and fbg_Nov_part8_2026-11-14); consumed bodies listed in G-NOV8-1 not read; no outside check.
+Reading note 2026-11-24 (G-NOV8-5, cosmetic): the `fact24_*` proofs are a copy skeleton: the pair `have h1 : 0 < s - t` / `have h2 : 0 < s + t` is repeated in each fact, and `hF6`, `hq`, `hH0` from `atoms24` are destructured in every fact although most facts do not use them.  Harmless; no statement is affected.
 -/
 
 namespace Erdos634.BeesonT24Gen

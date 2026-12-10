@@ -4,7 +4,7 @@ import Erdos634.Draft.LaczFormalAFrame
 # Lemma A(j): the arithmetic cores of Steps B, C, D as hypothesis-free list lemmas (UNAUDITED)
 
 Credit: the AI assistant (Lemma A(k) proposal), Beeson-Rosu, Beeson, Laczkovich.  Hand proof
-internal working notes sec. 2.  Axiom-clean, no `sorry`.
+`internal working notes` sec. 2.  Axiom-clean, no `sorry`.
 
 A cover of a segment (on one side of a line, by consecutive tile edges) is modelled by the list of its edge lengths, each a side
 `a`, `b` or `c`.  PROVED: (B) the far cover of the chord `l`, whose first edge is `a` or `c`, has no partial sum `r b`,

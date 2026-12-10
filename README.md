@@ -1,161 +1,95 @@
 # Formalizing triangle tiling in Lean
 
-Author: Vico Bonfioli. Version 3.0 (a snapshot of 2026-10-26; version 4.0, after a final rebuild and a re-audit, is planned).
+Author: Vico Bonfioli. Version 4.0 ({{RELEASE_DATE}}).
 
-Archived on Zenodo: this version doi:10.5281/zenodo.23671483; all versions (concept DOI) doi:10.5281/zenodo.23624586; previous version 2.0 doi:10.5281/zenodo.23624587.
+Archived on Zenodo: this version doi:{{DOI_V4}}; all versions (concept DOI) doi:10.5281/zenodo.23624586; previous
+version 3.0 doi:10.5281/zenodo.23671483.
 
-A Lean 4 / Mathlib formalization of results on tilings of polygons and triangles by congruent (and similar)
-triangles, mostly from the work of M. Laczkovich, M. Beeson, Beeson–Roșu, Beeson–Zhang, Zhang and
-Snover–Waiveris–Williams. It grew out of work on Erdős problem 634 (can a triangle be cut into N congruent
-triangles for prime N?), and the repository keeps only what the triangle-tiling theory needs. **The Erdős problem
-itself is not claimed solved here.** Version 3.0 formalizes Beeson and Roșu's theorem on prime tile counts (Theorem 42, which contains the prime case of the problem) as a theorem *of their paper*; see "New in 3.0" and the caveats there. All of it is internally checked only.
+A Lean 4 / Mathlib formalization of published results on tilings of polygons and triangles by congruent and by similar
+triangles, from the work of M. Laczkovich, M. Beeson, Beeson and Roșu, Beeson and Zhang, Zhang, and Beeson, Laczkovich
+and Zhang. It grew out of work on Erdős problem 634 (for which N can a triangle be cut into N congruent triangles). **This
+repository does not claim a solution of that problem**, and it contains no module that decides whether a particular N is a
+tile count.
 
-## Status: read this first
+Version 4.0 splits the library into parts that build separately (one per paper or group of papers), adds an index from
+each paper statement to its Lean declarations, and adds the work done since 3.0. What changed is in
+`docs/RELEASE_NOTES_v4.0.md`.
 
-* Every theorem in this repository is checked by the Lean kernel (the headline theorems print the axioms
-  `propext`, `Classical.choice`, `Quot.sound` only; no `sorry`). Version 1.0 contained one `native_decide`, in
-  `Draft/LaczFormalJunctionArith.lean` (not used by any headline theorem); it is replaced by `decide +kernel` in
-  2.0, and a comment-stripped scan of every file of the deposit finds no `native_decide`. But **nothing has been reviewed by anyone outside the
-  project**. A Lean theorem proves what its statement says; whether the statement is the printed theorem is
-  exactly what the "match" labels record (F faithful, S stronger, W weaker, D differs).
-* New in 3.0 (2026-10-26 snapshot; details in `docs/COVERAGE_V3_UPDATE.md` and `docs/RELEASE_NOTES_v3.0.md`):
-  Laczkovich, Discrete Math. 140 (1995), Sections 2 and 3, as Lean dissections for arbitrary real angles (modules `L95C*`);
-  Beeson-Roșu, "Tiling a triangle into a prime number of congruent triangles" (arXiv 2607.23453 v3): printed Lemmas 32, 33, 34
-  for the tile with gamma = 2 alpha + beta, Lemmas 35, 36, 39, 40, Theorems 3, 4, 7c, 9 for every N, and Theorem 42 for prime N
-  (modules `BRPF*`, `W1L*`); Beeson-Laczkovich-Zhang, Erdős problem 633 (arXiv 2604.03609 v3), including Propositions 19 to 22
-  by 2-isogeny descent (modules `B633*`). **All of this is NOTE/UNAUDITED. No new statement is labelled VERIFIED**, and nothing
-  has been read by anyone outside the project. The "own route" to Theorem 42 (`BRPFOwnExcl.prime_tilings_own_route`) is a Lean proof
-  free of three project theorems (`theoremP_6`, `rwStatement`, `basebeta_full_unc`); it is **not** a formalization of the printed
-  Beeson-Roșu proof. The printed route is formalized only for Theorems 37 and 41 and the leaves iso6, iso7, g1b.
-  `docs/PRINTED_GAPS.md` has 21 new items (53 to 73), each marked as a printed issue or as our note.
-* New in 2.0: **nine statements carry the label VERIFIED (internal)**, listed in the table below and described
-  in `docs/VERIFIED.md`. The label means: the printed statement, as written, is the Lean theorem, checked by
-  (V1) comparison of the statement with the print, (V2) a `#print axioms` run, (V3) a reading of every definition
-  reachable from the statement, and (V4) Lean witnesses showing the hypotheses are satisfiable. **All of these
-  checks were made by project-internal readers (AI readers). No human outside the project has compared any of these
-  statements with the print.** The label is therefore not an external verification, and it should be read as
-  "ready for an outside reader", not as "confirmed".
-* All other theorems remain **NOTE/UNAUDITED** (kernel-checked, statement-match not confirmed by an independent
-  reader). Several have internal audit reports with the verdict "SOUND WITH GAPS" (named closing tasks, no error
-  found); see the audit table below.
-* Build note (3.0). The deposit is **not rebuilt as a separate repository**; the modules new in 3.0 are collected in `Erdos634.Draft.AllV3` (imports `AllV3a`, `AllV3b`, `AllV3c`), and `Erdos634/Draft/AllV3Axioms.lean` prints the axioms of 64 headline names. Gate result (development tree before the comment sanitization, Lean 4.30): `AllV3a`, `AllV3b`, `AllV3c`, `AllV3` and `AllV3Axioms` build without error and without `sorry`. Of the 64 names printed by `AllV3Axioms`, 60 depend on exactly `propext`, `Classical.choice`, `Quot.sound`, 3 on `propext` only and 1 on `propext` and `Quot.sound`: all standard, none on `sorryAx` or `ofReduceBool`. The sanitized (comment-only) files of this deposit were not recompiled. On the development tree (not part of this deposit) the full library aggregates `Erdos634.All`, `Erdos634.AllSpectrum` and `Erdos634.AllThreshold` also build, as does the witness aggregate `BRPFOwnWitAll` (which this deposit omits).
-* Build note (2.0). The deposit is **not rebuilt as a separate repository**. Every module was built in the author's
-  development tree, one module at a time (memory), and the files here are copied from it. The modules new in 2.0 are
-  collected in the aggregates `Erdos634.Draft.AllV2` (root, importing the eleven aggregates `AllV2a` to `AllV2k`;
-  `AllV2k` holds the modules for Laczkovich 1990 Theorem 2); the aggregates of 1.0 (`AllLacz*`, `AllBeeson*`) are
-  unchanged in role. The file `Erdos634/Draft/AllV2Axioms.lean`, which no module imports, prints the axioms of the
-  nine headline theorems and of the new Theorem 2 theorems and is part of the deposit.
-  Counts, from a closure list computed over the `import` lines of the development tree (roots: the 1.0 roots and
-  `AllV2`): 2,836 modules in the closure, of which 1,787 are in 1.0 and 1,049 are new in 2.0. The count of files
-  in the deposit may differ (1.0 also shipped files outside this closure). A build of this repository by a third party has not been
-  checked.
-* The Beeson programme (arXiv 1206.2229, 1206.1974 and related papers) is **paused** pending feedback from the
-  source authors, except for the Laczkovich 1995 constructions requested by Beeson, which are in 3.0. The census in `docs/COVERAGE_V2_UPDATE.md` is the state
-  at the pause.
+## Read this first
+
+* **Kernel-checked, not externally reviewed.** Every theorem here is checked by the Lean kernel. The headline theorems
+  depend only on the axioms `propext`, `Classical.choice` and `Quot.sound` (766 declarations printed;
+  27 entries have no axiom print yet and are marked so in the index). Banned-token scan of the
+  release set, comments stripped (`sorry`, `admit`, `native_decide`, `axiom`, `unsafe`, `implemented_by`, ...):
+  no occurrence in the code (comments removed) of the 4,643 Lean files: 0 each for `sorry`, `admit`, `axiom` declarations, `native_decide`, `ofReduceBool`, `#eval`, `unsafe`, `implemented_by`, `@[extern]`.
+  **Nobody outside the project has checked any of it.**
+* **A Lean theorem proves what its statement says.** Whether that statement is the printed theorem is a separate
+  question. The index says, for each entry, whether a comparison of the Lean statement with the paper is recorded.
+  All such comparisons were made inside the project, by AI readers. "VERIFIED (internal)" is the project's label for
+  such a comparison; it is not an outside verification.
+* **The status column is the project's own record.** "DONE" means the statement is recorded as formalized. It does not
+  by itself mean that the Lean statement was compared with the paper: see the column "Statement read".
+  252 entries are DONE; of these, 248 have a recorded statement read and 4 have none.
+* **Witnesses.** A theorem with unsatisfiable hypotheses says nothing. Where the records name a declaration showing that
+  the hypotheses can be met, the index gives it; "none recorded" does not mean that the hypotheses are satisfiable.
+* **Printed statements found false as stated.** A few printed sentences are false as written, and a corrected form is
+  proved. The index states these neutrally; they are about the printed sentence, not about the papers' results.
 
 ## Contents
 
 | Path | What |
 |---|---|
-| `lean/` | Lean modules: `Erdos634/Draft/LaczFormal*`, `L1990*`, `LaczComb2V*`, `LaczDM140*`, `LaczDCG19*`, `Beeson*`, `Zhang*` and their import closure inside `Erdos634` (aggregates `AllLacz*`, `AllBeeson*`, `AllV2*`, `AllV3*`), `AllV2Axioms.lean` and `AllV3Axioms.lean`. 94 modules of the development tree are **not** in the deposit (77 `Beeson*`, of which 69 `BeesonOther1811*`, and 17 `LaczFormalAxioms*`), because their import closure reaches larger search certificates or another excluded module |
-| `lean/Erdos634.lean` | root module |
-| `docs/VERIFIED.md` | the nine VERIFIED (internal) statements: printed statement, Lean name, match verdict, V1 to V4, caveats, exact limits |
-| `docs/COVERAGE_V2_UPDATE.md` | census and open-items summary by paper, and what moved since 1.0 |
-| `docs/COVERAGE_LACZKOVICH.md`, `COVERAGE_BEESON.md`, `COVERAGE_BEESON_ZHANG_BZ.md`, `COVERAGE_ZHANG.md` | row-by-row tables of version 1.0 (superseded in the counts by the update document; the row texts remain) |
-| `docs/THM21_FIDELITY.md` | statement fidelity of `theorem21_unconditional` |
-| `docs/COVERAGE_V3_UPDATE.md` | what is new in 3.0: module groups, headline theorems with status, axioms, witnesses, named blockers, open questions |
-| `docs/RELEASE_NOTES_v3.0.md` | release notes |
-| `docs/PRINTED_GAPS.md` | printed gaps and slips found while formalizing, 73 items (52 of 2.0, 21 new), courtesy notes, not yet sent to the authors |
+| `lean/` | the Lean library, split into parts: Core (2,360 modules), Laczkovich (1,659), BeesonRosuZhang (239), Beeson (236), ThirdPartyBeeson (102) and Erdos633 (34), 4,630 modules in all |
+| `lean/Erdos634/Draft/Wk84BP_*.lean` (and `lean/Erdos634/Draft/Wk84BP_LICENSE-Apache-2.0.txt`) | Lean code by M. Beeson, Apache-2.0 (see `THIRD_PARTY.md`) |
+| `docs/INDEX.md`, `docs/index/*.md` | the index: one page per paper, each statement with its Lean declarations, status, statement read, witness and axioms |
+| `docs/index.tsv` | the same, machine-readable (one line per entry and declaration) |
+| `docs/CHECKING.md` | how to check an entry yourself: find the declaration, print its statement and axioms, test its hypotheses |
+| `docs/UNAVAILABLE.md` | statements that are not formalized, only partly formalized, or open, with the reason |
+| `docs/PRINTED_GAPS.md` | points where a printed argument needed repair, stated neutrally (from earlier versions, updated) |
+| `docs/RELEASE_NOTES_v4.0.md` | what changed since 3.0 |
+| `NOTICE`, `THIRD_PARTY.md`, `LICENSE` | licences and third-party code |
 
-## Headline theorems
+## Papers covered
 
-All Lean names are in the `Erdos634` namespace tree (the `Draft` modules under `Erdos634.Draft`).
-
-### VERIFIED (internal), 9 statements
-
-"VERIFIED (internal)" = printed statement as written is the Lean theorem, by V1 to V4, all checks by project-internal
-AI readers; no outside review. Details and caveats: `docs/VERIFIED.md`.
-
-| # | Source | Lean name | Note |
-|---|---|---|---|
-| 1 | Laczkovich, Combinatorica 10 (1990), Theorem 1 (all simple polygons, tiles arbitrary triangles) | `Laczkovich.L1990NC3.laczkovich1990_thm1_simplePolygon` (file `L1990NC3J`) | direction-coset clause is a strengthening; reflections allowed |
-| 2 | Laczkovich, Discrete Math. 140 (1995), Theorem 4.1 | `Draft.LaczFormal4.thm41_sim` | reflections allowed (stronger) |
-| 3 | Laczkovich, Discrete Math. 140 (1995), Theorem 5.1 | `Draft.LaczFormal.T51p.thm51_similar_printed` | rational angles as printed; clauses (iii)-(vii) rest on an AI reading of the page image |
-| 4 | Laczkovich, DCG 48 (2012), Theorem 2.2 | `Laczkovich9z4.thm22` | reflections; no 180-degree vertices |
-| 5 | Laczkovich, DCG 48 (2012), Theorem 2.4 | `Laczkovich9.thm24_2012_csym` | named witness for the hypotheses has a trivial conclusion; a second witness exists |
-| 6 | Laczkovich, DCG 48 (2012), Theorem 3.4(ii) | `Laczkovich9.thm34ii_2012` | parts (i) and (iii) of Thm 3.4 are not covered |
-| 7 | Laczkovich, Discrete Math. 140 (1995), Theorem 5.3 | `Laczkovich9.thm53_verbatim_fin` | finiteness of both class sets exposed |
-| 8 | Laczkovich, DCG 19 (1998), Theorem 4 (true-vertex form) | `Draft.LaczFormal4E.thm4_true_vertices` (file `LaczDCG19T4N10`) | stronger than the print: explicit constant 19516038147265, ordered triples, no convexity |
-| 9 | Laczkovich, Combinatorica 10 (1990), Theorem 2 (convex polygon, two vertices with coordinates in the cotangent field) | `Laczkovich.LaczComb2V.laczkovich1990_thm2_verbatim` (file `LaczComb2VH`); frame corollary `laczkovich1990_thm2_frame` (file `LaczComb2VWC`) | exact in the Cartesian frame; the print's coordinate-system remark is covered through a similarity frame with scaling; the witnesses satisfy the hypotheses but their conclusions are trivially true |
-
-### Other headline theorems (NOTE/UNAUDITED unless stated)
-
-| Source | Lean name (file) | Match |
+| Paper | Entries | Index page |
 |---|---|---|
-| Laczkovich DCG 48 Thm 2.1 (nine conclusions for regular tilings of a convex polygon) | `LaczFormal.RG.theorem21_unconditional` (`LaczFormalThm21Final`) | F for the repaired theorem (see fidelity doc); not labelled VERIFIED, because the reading of the symmetric encodings in conclusions (i) and (v) is undecided |
-| Laczkovich DCG 48 Thm 3.3 (equilateral target, iff) | `thm33_iff`, `thm33_only_if` | F, both directions |
-| Laczkovich DM 140 Thm 4.2 (`s(T) <= 6`, finiteness) | `thm42` (`LaczFormalDM140Thm42D4`) | NOTE/UNAUDITED |
-| Laczkovich DCG 19 Lemmas 9 to 13, printed system | `LaczDCG19L1013A`, `LaczDCG19L1013B` (`lemma10_print`, `lemma12_print`, `lemma13_print`) | bounds shift by n relative to the print on the exact class; hypotheses of Lemmas 12/13 not witnessed |
-| Beeson Lemma 1 (H1), unconditional | `lemma1_unconditional` and wrappers | see map |
-| Beeson–Zhang Thm 1.1 | `bz_thm11` | F |
-| Beeson 1206.1974 Thm 10.7 | `BeesonRF18B.thm107_printed` (any labelling) | partial: relation content; figure cases not formalized |
-| Beeson 1206.1974 Lemma 7.5 (i), irrational branch; (ii) | `BeesonL86E.lemma75iInputs'''_proved`, `BeesonL88D.lemma75ii_proved`, witness N = 10 | SOUND WITH GAPS (internal audit); rational branch separate |
-| Beeson 1206.1974 Lemma 11.9, new argument | `BeesonRF22H.beeson_l11_9` | NOTE/UNAUDITED |
-| Beeson 1206.2229 Lemmas 14, 15 | `BeesonRF19A.linkC_head_interior`, `BeesonRF20D.lemma15_degrees_a` | NOTE/UNAUDITED |
-| Beeson–Zhang Lemmas 3.1, 3.2, 3.4 (degree step) | `BeesonRF21A.lemma31`, `lemma32`, `BeesonRF25C.lemma34_degrees` | conditional, see coverage update |
-| Zhang Thm 1 | `zhang_thm1` (`ZhangThm1Full`) | see Zhang table |
-
-Hypotheses are named in the statements; witnesses (non-vacuity) are listed per row in `docs/VERIFIED.md` and the
-coverage tables.
-
-## Internal audit rounds (all inside the project, none external)
-
-| Round | Subject | Verdict |
-|---|---|---|
-| Thm 2.1 adversarial | `theorem21_unconditional` statement vs print | FAITHFUL, not vacuous |
-| Case IIc, fresh audit | IIc chain / `iicNoKites_proved` | no error found |
-| Laczkovich 5.1 adversarial | `lacz51_all` | SOUND WITH GAPS |
-| Trust base | unread groups of the 5.1 closure | G1 SOUND, G2 SOUND WITH GAPS, G3 SOUND |
-| H1 unconditional | `lemma1_unconditional` and 12 wrappers | axioms checked, no `sorry`/`native_decide` |
-| Beeson Thm 17 / Lemma 37, 46 | algorithm, `lemma49` | SOUND |
-| IVc rational bridge, corner cone | `ivc_rat_final`, `corner_cone`, `vw_star` | SOUND WITH GAPS |
-| Laczkovich 1990 Thm 1 | statement, definitions, proof closure (three readers plus used-set readers) | SOUND WITH GAPS (documentation and read-depth items), no error; relabelled VERIFIED (internal) |
-| Laczkovich 1990 Thm 2 | statement (two independent readers), definitions, witnesses | no error found; witnesses have trivially true conclusions, a non-trivial one was added later and is unread by a second reader; VERIFIED (internal) |
-| DCG 19 Thm 4 | simple-polygon chain, second reader | SOUND WITH GAPS, no error; the one statement gap (k versus true vertices) closed by `thm4_true_vertices` |
-| Beeson 1206.1974 Lemmas 7.1 to 7.5 (rounds 81 to 86), four readers | `lemma75iInputs'''_proved` and chain | SOUND WITH GAPS (scope, witness, read-depth), no error |
-| Beeson map, fan layer, other papers | `BeesonMap*`, `BeesonFan*`, `BeesonOther*` | SOUND WITH GAPS, no error; three "refutation" wordings judged overstated and softened |
-| Beeson 1811.09723 Thm 5 chain | `thm5_ge12_final` (in the development tree, **not in this deposit**) | SOUND WITH GAPS (the gaps are in our statement, narrower than the print) |
-
-"SOUND WITH GAPS" means named closing tasks and no error found; none of these is a claim by an outside reader.
-
-## Printed gaps
-
-`docs/PRINTED_GAPS.md` lists points where a printed argument needed repair when formalized, stated neutrally with
-what we needed instead. New in 2.0: several statements of Beeson's papers that fail on explicit tilings (the
-tilings are Lean-checked), and further proof-level items. Not yet communicated to the authors.
+| M. Laczkovich, Combinatorica 10 (1990) | 15 | `docs/index/laczkovich-combinatorica10-1990.md` |
+| M. Laczkovich, Discrete Math. 140 (1995) | 18 | `docs/index/laczkovich-discretemath140-1995.md` |
+| M. Laczkovich, Discrete Comput. Geom. 19 (1998) | 13 | `docs/index/laczkovich-dcg19-1998.md` |
+| M. Laczkovich, Discrete Comput. Geom. 48 (2012) | 33 | `docs/index/laczkovich-dcg48-2012.md` |
+| M. Beeson, arXiv:1206.1974 | 70 | `docs/index/beeson-1206.1974.md` |
+| M. Beeson, arXiv:1206.2229 | 94 | `docs/index/beeson-1206.2229.md` |
+| M. Beeson, arXiv:1206.2228, 1206.2230, 1206.2231 | 8 | `docs/index/beeson-triangle-tiling-1206.2228-2231.md` |
+| M. Beeson, arXiv:1811.09723 | 2 | `docs/index/beeson-1811.09723.md` |
+| M. Beeson and G. Roșu, arXiv:2607.23453 | 45 | `docs/index/beeson-rosu-2607.23453.md` |
+| M. Beeson and Y. X. Zhang, arXiv:2604.01314 (with Zhang's theorem as quoted there) | 17 | `docs/index/beeson-zhang-2604.01314.md` |
+| M. Beeson, M. Laczkovich and Y. X. Zhang, arXiv:2604.03609 (Erdős problem 633) | 37 | `docs/index/beeson-laczkovich-zhang-2604.03609.md` |
+| Auxiliary library statements (no single paper item) | 6 | `docs/index/auxiliary-library-statements.md` |
+| Statements of this project about polygons with a 2π/3 tile (not printed in any paper) | 5 | `docs/index/project-statements-polygons.md` |
+| **Total** | 363 | `docs/INDEX.md` |
 
 ## How to build
 
-`lean/lean-toolchain`, `lean/lakefile.toml`, `lean/lake-manifest.json` are copied from the development tree
-(Lean `leanprover/lean4:v4.30.0`, Mathlib `v4.30.0`). The development builds were done one module at a time in
-dependency order, because a parallel build of this size exceeds ordinary memory. Intended entry points: `Erdos634.Draft.AllV3` (new modules of 3.0), `Erdos634.Draft.AllV2` (new modules of 2.0) and the 1.0 aggregates `AllLacz*`, `AllBeeson*`. Version 3.0 adds no `Refl.*` module; modules whose closure reaches the search certificates of the Beeson-Roșu witnesses (`BRPFX3`, `BRPFOwnWit2`, `4`, `5`, `All`) are not in the deposit. The closure includes 34 `Refl.*` modules of search certificates, as in 1.0 (25 of them are reached from `AllV2`), among them `Refl.DataE120` (1.3 MB). **This deposit was not rebuilt separately.**
+Toolchain: `leanprover/lean4:v4.30.0`, Mathlib `v4.30.0` (commit `c5ea00351c28e24afc9f0f84379aa41082b1188f`) (`lean/lean-toolchain`, `lean/lake-manifest.json`).
+Each part has its own root module (`Erdos634.Release.Core`, `Erdos634.Release.Laczkovich`, `Erdos634.Release.BeesonRosuZhang`, `Erdos634.Release.Beeson`, `Erdos634.Release.ThirdPartyBeeson`, `Erdos634.Release.Erdos633`, in `lean/Erdos634/Release/`; the module list of each part, dependencies first, is in `lean/release/parts/`, and `lean/Erdos634.lean` imports all six roots). Build one part at a time. A parallel build of a large part can use
+more memory than an ordinary machine has; `lake build -j 2 <Part>` is a safer start. The two largest witness modules of 3.0, `G3CIso2673` and `G3CF1n3240` (recorded peak memory up to 14.7 GB in one Lean process), the modules that import them, and the modules that need search certificates beyond those of 3.0 are not in this repository; they form a separate optional part, to be archived on its own with a SHA-256 manifest. Twelve modules of 3.0 moved there: `ADMControl`, `BeesonMap20a`, `BeesonMap20c`, `BeesonMap23a` (the declarations of rows R-T19 to R-T22), `BeesonMapAxiomsB`, `G3CF1n3240`, `G3CF1nControl`, `G3CIso2673`, `G3CIsoControl`, `OtherSpectraFull`, `RSBWitness`, `RSGWire`; version 3.0 keeps them. 18 index entries name a declaration (main, witness or auxiliary) whose file is in the optional part and not in this repository: I-L12.2, I-L12.3, I-L12.4, I-L12.8, I-T12.10, I-T12.11, I-T12.12, R-T19 to R-T22, T-L39 to T-L43 and T-T25, and Z-T5.2.
+The release set was built from a clean clone: {{CLONE_BUILD_RESULT}}.
 
-## Credit and disclosure
+## Credit
 
-The mathematics is that of Laczkovich (Combinatorica 10 (1990); Discrete Math. 140 (1995); Discrete Comput. Geom.
-19 (1998), 48 (2012)), Beeson (arXiv 1206.2229, 1206.1974, 1206.2228, 1206.2230, 1206.2231, 1811.09723, 1812.07014),
-Beeson–Roșu ("Tiling a triangle into a prime number of congruent triangles", arXiv 2607.23453, whose Theorem 42,
-Lemmas 30 to 40 and Theorems 3, 4, 7, 9, 37, 41 are formalized here), Beeson–Laczkovich–Zhang (Erdős problem 633,
-arXiv 2604.03609), Beeson–Zhang (2604.01314), Zhang (2512.22696), Snover–Waiveris–Williams (Discrete Math. 91
-(1991)); thanks also to Paliy (prior work on the prime case, published before ours, and on tilings of specific
-sizes) and Herdt (equilateral tilings used as controls) for related prior work and examples. The Laczkovich 1995
-constructions of 3.0 were formalized at the request of M. Beeson.
+The mathematics is that of the papers' authors: M. Laczkovich (Combinatorica 10 (1990); Discrete Math. 140 (1995);
+Discrete Comput. Geom. 19 (1998) and 48 (2012)); M. Beeson (arXiv:1206.1974, 1206.2228, 1206.2229, 1206.2230,
+1206.2231, 1811.09723); M. Beeson and G. Roșu (arXiv:2607.23453); M. Beeson and Y. X. Zhang (arXiv:2604.01314);
+Y. X. Zhang (arXiv:2512.22696); M. Beeson, M. Laczkovich and Y. X. Zhang (arXiv:2604.03609); and, where those papers use
+them, S. L. Snover, C. Waiveris and J. K. Williams (Discrete Math. 91 (1991)) and the other authors they cite.
+Thanks also to Herdt for equilateral tilings used as controls and examples (among them the 1215-tiling).
+Some Lean files are copies of M. Beeson's code, used with his permission under the Apache License 2.0 (see
+`THIRD_PARTY.md`).
 
-How this was produced: an AI system (Claude, Anthropic) assisted in obtaining the proofs, the Lean files, the
-audits and the text; the prompts, questions and research directions came from Vico Bonfioli, who is responsible
-for the contents. The Lean theorems are checked by the Lean kernel; the statement-match checks, the audits and
-the reading of printed pictures were made by project-internal AI readers, and no human outside the project has
-reviewed them.
+How this was produced: an AI system (Claude, Anthropic) assisted in writing the Lean files, the internal reads and the
+text; the questions and research directions came from Vico Bonfioli, who is responsible for the contents.
 
-## License
-Text and docs: CC BY 4.0. Lean code: MIT. See `LICENSE`.
+## Licence
+
+Text and documentation: CC BY 4.0. Lean code: MIT, except the third-party files by M. Beeson, which are Apache-2.0.
+See `LICENSE`, `NOTICE` and `THIRD_PARTY.md`.

@@ -5,7 +5,7 @@ import Erdos634.Draft.LaczFormalMJBare
 /-!
 # The Column Lemma (C1–C4) in Lean: exact statements and what is proved
 
-Erdős #634, base-`β` row.  Credit: the AI assistant (the Column Lemma proposal, internal working notes §1, items
+Erdős #634, base-`β` row.  Credit: the AI assistant (the Column Lemma proposal, `internal notes/ANSWER.md` §1, items
 C1–C4), Beeson–Roșu (the tile, the lattice `K`, Lemmas 28–37), Beeson, Laczkovich (fan/chord covers).  UNAUDITED.
 Axiom-clean; no `sorry`.  This file does NOT touch the Closure Lemma (a hand-proof target, probability 0.6, named gap:
 multi-event stacks).

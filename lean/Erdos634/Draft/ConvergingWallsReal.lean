@@ -11,7 +11,7 @@
 -- ORDER, both sound and both stated where used:
 -- (i) (B4) PROP is not used: the half-turns across `σ_{N+1}` are found by marching FROM the `ℓ_j`
 --     end (as RW's `row_step` marches from the `L_j` end): at `Y` the band straddle leaves `β`, at
---     each later junction the previous half-turn's `γ` leaves no space for the mirror's `γ`
+--     each later junction the previous half-turn's `γ` leaves no room for the mirror's `γ`
 --     (`interior_card_eqs`).  This is the contrapositive of the paper's "mirrors drift to the ℓ_j
 --     end, where only β is left".
 -- (ii) The exit terminal (T2, level `L*(k)`) needs no separate proof: a present tile has its

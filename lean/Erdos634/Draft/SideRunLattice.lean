@@ -1,6 +1,6 @@
 /-
-Draft/SideRunLattice.lean -- Stage 2 of the formalization of the side theorem of work item GAP3: the lattice of a run of
-`c`-tiles on a side of the target (internal working notes, notation of section 0).
+Draft/SideRunLattice.lean -- Stage 2 of the formalization of the side theorem of work item internal notes: the lattice of a run of
+`c`-tiles on a side of the target (`internal working notes`, notation of section 0).
 
 A run starts at `P = (x, 0)` and goes to the right (`ε = 1`, tiles of type `C1`) or to the left (`ε = −1`, tiles of
 type `C2`); one development covers both.  `u = (ε c, 0)`, `v = (ε (c − uu), hh)` (`|u| = c`, `|v| = b`,

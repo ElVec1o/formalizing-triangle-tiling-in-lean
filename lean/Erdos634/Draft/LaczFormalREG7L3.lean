@@ -6,7 +6,7 @@ import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 
 /-!
-# Beeson TT-I (arXiv 1206.2231) Lemma 3, sub-claim: `tan θ` rational and `sin θ` irrational give degree 4 (internal working notes)
+# Beeson TT-I (arXiv 1206.2231) Lemma 3, sub-claim: `tan θ` rational and `sin θ` irrational give degree 4 (internal notes)
 
 NOTE, UNAUDITED.  Credit: Beeson (arXiv 1206.2231), Beeson-Rosu, Zhang, Laczkovich.  Formalization debt, not /goal progress.
 

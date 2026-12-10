@@ -1,6 +1,8 @@
--- Draft/LaczFormalRGBal.lean -- S4 of PLAN_THM21: Laczkovich Lemma 9.1 (i), (ii) for a congruent dissection of a REGION with `gamma = pi/2`:
+-- Draft/LaczFormalRGBal.lean -- S4 of PLAN_THM21: Laczkovich Lemma 9.1 (i), (ii) for a congruent dissection of a REGION under the parity hypothesis `HalfPar` (which `halfPar_of_pi2` derives from `gamma = pi/2` and regular counts; printed Laczkovich Lemma 9.1 is the `gamma = pi/2` case):
 -- (i) at every vertex the out-degree of `Gamma_a` equals its in-degree; (ii) no edge of `Gamma_a` starts at a vertex that is not an interior point of the region.
--- UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Lemma 9.1 (i), (ii)), Beeson, Beeson-Zhang.
+-- Internal reading audit 2026-11-14, SOUND WITH GAPS (work items internal notes, fbg_Nov_part9_2026-11-14 and fbg_Nov_part14_2026-11-14; read line by line, Lean not re-run; consumed bodies listed in G-NOV8-1 not read); no outside check.
+-- Non-vacuity (fbg_Nov_part9): `hexT` (`IVcHexWit`) gives `CaseG (relabelC hexT.C) ..`, to which `lemma91_i` and `lemma91_ii` apply.
+-- Credit: Laczkovich (DCG 48 (2012), Lemma 9.1 (i), (ii)), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalRGHead2
 import Erdos634.Draft.LaczFormalRegArith
 
@@ -41,7 +43,7 @@ theorem ga_head_interior (D : CongruentRegionDissection N) [HasFansC D.toRegionD
   · obtain ⟨c1, c2, c3, c4, c5, c6, -⟩ := HeadCfg.of_right D F a b s h1 h2 h3 h4 h5 h6 h7 h8
     exact (F.head_cyc b a s c1 c2 c3 c4 c5 c6).2.1
 
-/-- **Lemma 9.1 (i)** (`γ = π/2`): in `Γ_a`, out-degree = in-degree at every vertex. -/
+/-- **Lemma 9.1 (i)** (under the parity hypothesis `HalfPar`, which `halfPar_of_pi2` derives from `γ = π/2` and regular counts; printed Laczkovich Lemma 9.1 is the `γ = π/2` case): in `Γ_a`, out-degree = in-degree at every vertex. -/
 theorem lemma91_i (D : CongruentRegionDissection N) [HasFansC D.toRegionDissection] (idx : Fin N → Equiv.Perm (Fin 3))
     (hidx : ∀ i k k', dist ((D.tile i).pts k) ((D.tile i).pts k') = dist (D.model.pts (idx i k)) (D.model.pts (idx i k')))
     (hidxA : ∀ i v, D.model.angleAt (idx i v) = (D.tile i).angleAt v)

@@ -4,7 +4,7 @@ import Erdos634.Draft.LaczFormalWall
 /-!
 # The wall frame `WFrame`: the lattice frame at a `β`-wall (Column Lemma, C1–C4)
 
-Erdős #634, base-`β` row.  Credit: the AI assistant (the Column Lemma proposal, internal working notes),
+Erdős #634, base-`β` row.  Credit: the AI assistant (the Column Lemma proposal, `internal notes/ANSWER.md`),
 Beeson–Roșu (the tile, Lemmas 28–37), Beeson, Laczkovich, Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 `LFrame` (`LaczFormalMJLat`) is the lattice frame at the *left corner of a band target*: its leg is a side of the

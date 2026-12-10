@@ -1,4 +1,4 @@
--- Draft/FluxGRow3Step5.lean — row 3 (internal working notes scope), Proposition RP Step 5: the boundary-sum
+-- Draft/FluxGRow3Step5.lean — row 3 (internal notes scope), Proposition RP Step 5: the boundary-sum
 -- construction itself — `Tri.flux (gaussWeight α θ₀ X)` evaluated on the TARGET `targetIso`, per
 -- grid degree `X`, combining the `BC` edge class against the `CA`+`AB` edge class. NOT imported into
 -- All.lean.

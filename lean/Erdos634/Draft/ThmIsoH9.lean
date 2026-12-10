@@ -1,7 +1,7 @@
 -- Draft/ThmIsoH9.lean — thm:iso (2π/3 tile, isosceles target) with `N.Prime` replaced by `IsoH9 N`:
 -- every `a+2b ≥ 3` (a,b>0, some c>0 with c²=a²+ab+b²) dividing N equals N.  Holds for every prime N and for
 -- N = 15 (a+2b ∈ {3,5,15} admits no integer 120° triple).  Copy of ThmIsoFull with the hypothesis swapped
--- at `k_sq_eq_b` / `iso_arith_core`.  Work item ALLN / SCOPE_N15_L1 leaf I.  UNAUDITED.
+-- at `k_sq_eq_b` / `iso_arith_core`.  Work item internal notes / SCOPE_N15_L1 leaf I.  UNAUDITED.
 import Erdos634.Rationality
 import Erdos634.Draft.ThmIso
 import Erdos634.Draft.ThmIsoShBridge

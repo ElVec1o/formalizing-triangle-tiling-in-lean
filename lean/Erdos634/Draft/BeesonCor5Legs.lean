@@ -3,7 +3,7 @@ import Erdos634.Draft.BeesonCor5
 /-!
 # Beeson Corollary 5 with the legs exported (for Corollary 6)
 
-NOTE, UNAUDITED.  Credit: Beeson (arXiv 1206.2229, Cor 5, Cor 6, Thm 23, Thm 24), Laczkovich (Discrete Math. 140
+NOTE, UNAUDITED (reading audit of the parts read, 2026-11-14: SOUND WITH GAPS, internal notes; unread parts listed there, G-U6c3-2).  Credit: Beeson (arXiv 1206.2229, Cor 5, Cor 6, Thm 23, Thm 24), Laczkovich (Discrete Math. 140
 (1995); DCG 48 (2012)), Beeson-Zhang, Zhang.
 
 Cor 6's proof uses Cor 5's isosceles triangle "with legs of length `L` say" and then integer ratios `L(b+c)`, `L c`.

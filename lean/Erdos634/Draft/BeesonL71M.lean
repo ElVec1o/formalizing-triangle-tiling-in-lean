@@ -8,7 +8,7 @@ import Erdos634.Draft.BeesonL71A
 NOTE, UNAUDITED.  Credit: Michael Beeson (1206.1974 v7, Lemma 7.1), Beeson-Rosu, Zhang, Laczkovich, Paliy.
 Formalization debt, not progress on the /goal outcomes.
 
-`lemma71_fan`: interior fan `F` at `V`, right-tile model (`kR`, `c` hypotenuse, `alpha <> beta`: EXTRA hypothesis, see PRINTED_ISSUES.md) with the printed
+`lemma71_fan`: interior fan `F` at `V`, right-tile model (`kR`, `c` hypotenuse, `alpha <> beta`: EXTRA hypothesis, see PRINTED_ISSUES.md; the case `alpha = beta` is covered by `BeesonL71O.lemma71_fan_iso`) with the printed
 hypothesis `L71Hyp alpha beta`; two tiles `s`, `t` whose spokes `F.p s`, `F.q t` are opposite (positively parallel to `u`, `-u`), `s` a vertex tile at `V`,
 and exactly one of the two end spokes carries a `c` edge.  Then two consecutive tiles `y`, `z` of the half-fan between them have, on their common ray,
 a `c` edge on exactly one side: the printed "a/c or b/c edge at `Q`".

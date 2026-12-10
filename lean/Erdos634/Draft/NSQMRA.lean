@@ -1,5 +1,5 @@
 /-
-Draft/NSQMRA.lean — work item FINISH, item NSQM (S5').  `NSQRA.raStatement_nsq` with the hypothesis `RADvd N` (all (e,f,K)) replaced by
+Draft/NSQMRA.lean — work item internal notes, item NSQM (S5').  `NSQRA.raStatement_nsq` with the hypothesis `RADvd N` (all (e,f,K)) replaced by
 `S5pFree N` (no t ≥ 2, coprime e<f with N = t² (f²−e²)), using the exported M of `NSQMSetup.setupM` (N = K M, parities).
 Same conclusion `NSQRA.RAStatementNsq N`.  UNAUDITED.  No sorry, no native_decide.
 -/

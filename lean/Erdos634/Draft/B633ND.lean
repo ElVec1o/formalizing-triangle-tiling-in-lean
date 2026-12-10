@@ -15,7 +15,7 @@ NAMED HYPOTHESES (number theory, NOT triangle tiling; printed proofs: rank 0 of 
 * `E20`: Prop 20, `(t^2 - 2)(t^2 - 3)` is not a rational square.
 * `E21`: Prop 21, `t != 1, -1/3`: `(2/3)(3 t^2 - 1)/((3 t + 1)(t - 1))` is not a rational square.
 * `E22`: Prop 22, `t != 0, 1, -1/3`: `(3 t^2 - 6 t - 1)/((t - 1)(3 t + 1))` is not a rational square.
-Sanity (python, brute force, recorded in PROGRESS.md): no counter-example with `a, b < 1500`, none for rational `t` of height `< 120` (so the hypotheses are not refuted by search;
+Sanity (python, brute force, recorded in internal notes): no counter-example with `a, b < 1500`, none for rational `t` of height `< 120` (so the hypotheses are not refuted by search;
 they are published theorems of the paper).
 
 Reduction proved here (no hypothesis other than the named `E*`): for any `CongruentDissection N` whose tile is `(alpha, pi/3 - alpha, 2 pi/3)` (vertices 0, 1, 2) and

@@ -1,4 +1,4 @@
--- Draft/NSQRW.lean — work item FINISH, seat GONTHIER, item NSQ.  R-W (S4, target (2α, β, α+β)) WITHOUT `Squarefree N`:
+-- Draft/NSQRW.lean — work item internal notes, seat GONTHIER, item NSQ.  R-W (S4, target (2α, β, α+β)) WITHOUT `Squarefree N`:
 -- copy of `RWSquarefree.rwStatement_sqfree`; the squarefree step `w_arith_sqfree` (S' = 1 from `S'² ∣ N`) is replaced by
 -- `w_arith_nsq` (`N = S'² (2f²−e²)`, `S = S' e`) and the arithmetic hypothesis `RWFree N` (no `S' ≥ 2`).
 -- UNAUDITED.  Formalization debt, NOT /goal progress.  No sorry, no native_decide.

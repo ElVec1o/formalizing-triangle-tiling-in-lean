@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalL26Util
 /-!
 # Laczkovich Theorem 2.4, fourth triple: the trapezoid `L R Q S` is the union of the triangles `L R Q`, `L Q S`
 
-NOTE, UNAUDITED.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94), Beeson, Beeson-Zhang, Zhang.
+NOTE, internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes); no outside check.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94), Beeson, Beeson-Zhang, Zhang.
 
 The scaled chart image of the standard trapezoid `trapSet τ` (`τ = b²/(a²K)`, the scaling `(x₀, x₁) ↦ (a²K x₀, N x₁)`) is
 `F ∪ G` with `F = L R Q`, `G = L Q S`.

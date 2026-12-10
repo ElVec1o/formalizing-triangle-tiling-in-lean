@@ -1,4 +1,4 @@
--- Draft/FluxGRow3Weight.lean — row 3 (internal working notes scope), the Gaussian/order-4 grid weight itself.
+-- Draft/FluxGRow3Weight.lean — row 3 (internal notes scope), the Gaussian/order-4 grid weight itself.
 -- Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).  Source: internal working notes ("row3" below), §2
 -- Proposition RP, Steps 2-3 (grid uniqueness, the weight `f_X`, and its oddness).
 --

@@ -1,7 +1,7 @@
 -- Draft/Row11IsoQ.lean — Row 11 (S3: target (α,α,α+2β)) with `N.Prime` replaced by `IsoQDvd N`:
 -- every `Q = e²+4ed+2d²` (e,d ≥ 1, gcd(e,e+d)=1) dividing N equals N.  Holds for every prime N and for N = 15
 -- (Q ∣ 15 forces Q = 15 since Q ≥ 7).  The argument: Q ∣ N d, gcd(d,Q)=1 ⇒ Q ∣ N ⇒ Q = N ⇒ d = m²(2e+d) absurd.
--- Work item ALLN / SCOPE_N15_L1 leaf S3.  UNAUDITED.
+-- Work item internal notes / SCOPE_N15_L1 leaf S3.  UNAUDITED.
 import Erdos634.Draft.Rows11_13AnyLabel
 import Erdos634.IsoAlphaPrime
 

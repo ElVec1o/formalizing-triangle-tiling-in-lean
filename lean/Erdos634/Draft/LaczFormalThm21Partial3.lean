@@ -4,8 +4,8 @@
 --   `ivc_rat_alpha`      : same data with alpha/pi rational  ==>  alpha = pi/6 or alpha = pi/2  (alpha = pi/3 excluded: it gives c = a).  (a = 2b or b = 2a by `Thm21.ivc_rat_tile`.)
 --   `Thm21Excluded3`     : what is left = IIc  or  IVc-rational (gamma = pi/3, Comm a b, not Comm a c, M >= 5, alpha/pi rational).
 --   `thm21_partial3`, `theorem21_of_cases3`.
--- NOTE, UNAUDITED.  `Theorem21` is NOT claimed.  Non-vacuity: the hypotheses of `ivc_rat_alpha` are satisfiable for M <= 4 only by examples we have (30-60-90 parallelogram,
--- `caseIVc_small_witness`); no tiling with M >= 5 and these data is exhibited (printed (vi): hexagon possible, not constructed here), so for M >= 5 the branch is named-vacuous-or-open, not witnessed.
+-- NOTE, internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes, `ivc_rat_alpha`; consumed bodies listed in G-NOV8-1 not read); no outside check.  `Theorem21` is NOT claimed.  Non-vacuity: the hypotheses of `ivc_rat_alpha` are satisfiable for M <= 4 only by examples we have (30-60-90 parallelogram,
+-- `caseIVc_small_witness`); tilings with M >= 5 are now exhibited (updated 2026-11-14): `IVcHexWit` (irrational, M = 6) and `IVcRatWit2-4` (rational, M = 6).
 -- `Thm21Excluded3` satisfiable-by-hypothesis only (arithmetic witness `ivc_rat_witness`).
 -- Credit: Laczkovich (DCG 48 (2012), Sect. 8.3), Zhang, Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalThm21Partial2

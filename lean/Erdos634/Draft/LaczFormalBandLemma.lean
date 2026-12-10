@@ -4,7 +4,7 @@ import Erdos634.Draft.LaczFormalW2Arith
 # The Band Lemma (BL) and Proposition B1 arithmetic
 
 Erdős #634, base-`β` band.  Credit: the AI assistant (item 3, band program), Beeson–Roșu (Lemma 28: relation lattice,
-Lemma 30(D): the case `M = 1`), Beeson, Laczkovich, Paliy.  Hand proof: internal working notes
+Lemma 30(D): the case `M = 1`), Beeson, Laczkovich, Paliy.  Hand proof: `internal working notes`
 §1 (brute-checked there for `f ≤ 40` and by lattice enumeration for `f ≤ 200`); here it is proved for all
 `e, f, M`.  UNAUDITED.  Axiom-clean; no `sorry`.
 

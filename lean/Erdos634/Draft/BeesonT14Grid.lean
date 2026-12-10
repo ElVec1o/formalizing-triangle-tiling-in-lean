@@ -4,7 +4,7 @@ import Erdos634.Draft.BeesonT14Piece
 # Beeson Theorem 14, general parameters: parallelogram of cells
 
 A parallelogram `O + s U + t V`, `0 <= s <= m`, `0 <= t <= n`, is tiled when every cell is (hypothesis `hcell`);
-the grid is built by induction with `glueR`.  Credit Beeson (arXiv 1206.2229), Zhang (arXiv 2512.22696).  UNAUDITED.
+the grid is built by induction with `glueR`.  Credit Beeson (arXiv 1206.2229), Zhang (arXiv 2512.22696).  Internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes); no outside check.
 -/
 
 namespace Erdos634.BeesonT14Grid
@@ -102,6 +102,7 @@ theorem cell_of_tris (hα : 0 < α) (hβ : 0 < β) (hδ : 0 < ux * vw - uw * vx)
       (Ox + vx) (Ow + vw))) 1) :
     ∀ Ox Ow, Dis Rt (CS α β (PgP ux uw vx vw Ox Ow 1 1)) 2 := by
   intro Ox Ow
+  -- Reading note 2026-11-24 (fbg_Nov_part7, G-NOV7-3): `hne` is trivially true (`... ∨ True`) and unused below; kept to leave the proof term unchanged.
   have hne : ux + vx ≠ 0 ∨ uw + vw ≠ 0 ∨ True := Or.inr (Or.inr trivial)
   have hUV : (Ox + ux) ≠ (Ox + vx) ∨ (Ow + uw) ≠ (Ow + vw) := by
     by_contra hc

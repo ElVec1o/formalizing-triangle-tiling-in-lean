@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalL22Trap2
 /-!
 # Generic strip decomposition of a chart trapezoid (used for Lemma 2.2 (ii) and (iii))
 
-NOTE, UNAUDITED.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94, Lemma 2.2), Beeson, Beeson-Zhang, Zhang.
+NOTE, internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes); no outside check.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94, Lemma 2.2), Beeson, Beeson-Zhang, Zhang.
 
 If the "long top" case is known for every chart `(A', w', d')` with the Gram data `(W', D', cos)` and
 `D' κ < W'`, then the trapezoid `trapSet (τ W D)` is dissected for all `W, D` with `τ W D > 0`, provided `τ` scales

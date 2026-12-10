@@ -1,4 +1,4 @@
--- Draft/FluxGRow3RP.lean — row 3 (internal working notes), Proposition RP for GENERAL N, on a real
+-- Draft/FluxGRow3RP.lean — row 3 (internal notes), Proposition RP for GENERAL N, on a real
 -- CongruentDissection. Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).
 --
 -- Formalization debt on an already paper-level-PROVED result (row3 PROOF.md, Prop RP; two hostile

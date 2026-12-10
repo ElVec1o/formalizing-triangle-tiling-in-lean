@@ -4,7 +4,7 @@ import Erdos634.Draft.B633EC
 /-!
 # B633ED: E20 (Prop 20 of Beeson-Laczkovich-Zhang) by 2-isogeny descent on `E_{-5,6} : y^2 = x (x-2)(x-3)` (partner `E_{10,1}`)
 
-NOTE, UNAUDITED.  Credit: Beeson-Laczkovich-Zhang (Prop 20), work item `E19_22_PROOFS_2026-10-26` (PROOFS.md CT20), Fermat, Euler, Mordell, Cassels.
+NOTE, UNAUDITED.  Credit: Beeson-Laczkovich-Zhang (Prop 20), work item `internal notes` (PROOFS.md CT20), Fermat, Euler, Mordell, Cassels.
 -/
 
 namespace Erdos634.Draft.B633ED

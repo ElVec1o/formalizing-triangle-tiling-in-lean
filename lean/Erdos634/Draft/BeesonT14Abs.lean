@@ -7,7 +7,7 @@ Everything here is about abstract chart coordinates: the layout of Fig. 17 is gi
 `A = (0,0)`, `C = (K,0)`, `B`, `P`, and `Q = θ1 B`, `T = θ2 B` (on `AB`), `R = C + τ (B - C)` (on `CB`),
 `S = P + ρ (R - P)` (on `PR`) and the determinant sign hypotheses of the layout.  The conclusion is the
 `Dis` of the big triangle from the `Dis` of the six pieces.  Credit Beeson (arXiv 1206.2229), Beeson-Zhang,
-Zhang (arXiv 2512.22696), Laczkovich.  UNAUDITED.
+Zhang (arXiv 2512.22696), Laczkovich.  Internal reading audit 2026-11-14, SOUND WITH GAPS (work items internal notes and fbg_Nov_part8_2026-11-14); consumed bodies listed in G-NOV8-1 not read; no outside check.
 -/
 
 namespace Erdos634.BeesonT14Abs

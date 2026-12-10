@@ -16,8 +16,9 @@ hand sides as `Beeson.thm1`).  The colour is the sign of the `Phi_1`-value of th
 Differences from the printed statement, all named:
 * the printed proof of Lemma 12 (path parity) is not reproduced; the route is the direction character
   (`BeesonColoringLemma12`);
-* uniqueness of the colouring up to swapping colours (connectivity of the adjacency graph) is NOT proved, so Beeson's
-  normalisation "the tile at B with an edge on AB is black" is replaced by `M > 0`;  since `M (a+b+c) = RHS > 0`
+* uniqueness up to swapping colours is proved in `BeesonColoringConn` (`Dissection.adjConnected`,
+  `Dissection.colouring_unique'`), unconditionally; the normalisation `M > 0` is kept because it needs no adjacency
+  argument (Beeson's normalisation "the tile at B with an edge on AB is black" is replaced by `M > 0`);  since `M (a+b+c) = RHS > 0`
   determines `M`, any proper colouring with `#black - #white > 0` that satisfies the equation has this `M`;
 * the positivity `RHS > 0` is taken from `Beeson.thm1`.
 -/

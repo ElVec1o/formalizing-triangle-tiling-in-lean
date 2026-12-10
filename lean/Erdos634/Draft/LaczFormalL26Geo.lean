@@ -5,8 +5,10 @@ import Erdos634.AreaDet
 /-!
 # Laczkovich Theorem 2.4, FOURTH triple `(α, α+β, α+β)`: chart geometry of the first picture of Fig. 5
 
-NOTE, UNAUDITED.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94, Theorem 2.4, Fig. 5), Beeson (arXiv 1206.2229,
+NOTE, internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes); no outside check.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94, Theorem 2.4, Fig. 5), Beeson (arXiv 1206.2229,
 Sect. 13.3, Theorem 23, Lemma 52), Beeson-Zhang, Zhang.
+Scope: this is Laczkovich Thm 2.4, fourth triple, for rational `a₀ = a/c` with `N(a₀) > 0` only (side form); the printed theorem
+claims all `α` with `sin(α/2)` rational; the complement `N(a₀) < 0` is Beeson Thm 24 / Cor 5 (all ranges are assembled in `LaczFormalL28All`).
 
 `a = a₀ = a/c = 2 sin(α/2)`, `b = 1 - a²` (so `b/c = 1 - a²`), `K = a² + b²`, `N = a⁴ - b³`.  The condition `N > 0` is exactly
 `64 t⁶ - 32 t⁴ + 12 t² - 1 > 0` (`t = a/2`), i.e. `x³ < (1-x)²` with `x = b/c`, i.e. `b/c < 0.5698...` (Beeson).

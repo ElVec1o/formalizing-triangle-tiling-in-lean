@@ -5,7 +5,7 @@ import Erdos634.Draft.BeesonT14Grid
 # Beeson Theorem 24, general parameters: the parallelogram `G R L V` as strips
 
 `x` strips of cells with sides `(U1, V1)` and `y` strips of cells with sides `(c1 U1, c2 V1)` stacked along `V1`.
-Credit Beeson (arXiv 1206.2229), Zhang (arXiv 2512.22696).  UNAUDITED.
+Credit Beeson (arXiv 1206.2229), Zhang (arXiv 2512.22696).  Internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes; consumed bodies listed in G-NOV8-1 not read); no outside check.
 -/
 
 namespace Erdos634.BeesonT24Strips

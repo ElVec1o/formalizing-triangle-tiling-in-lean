@@ -1,7 +1,7 @@
 -- Draft/LaczFormalGraphEnds.lean -- D1 (part 2): the two divisions of a maximal segment end at the SAME point.
 -- Left walk (`WalkT D d`, left tiles along `d` from `X`) and right walk (`WalkR D d`, right tiles along `d` from `X`): if both are nonempty and neither can be
 -- continued (`no left step from Y1`, `no right step from Y2`), then `Y1 = Y2`.  Proof by the ray principle (`ExtFan.ray_left/right`) at the earlier
--- end point.  UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Sect. 4: "divisions X = U_0, .., U_k = Y and X = V_0, .., V_l = Y of the segment XY").
+-- end point.  Internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes, items named there; consumed bodies listed in G-NOV8-1 not read); no outside check.  Credit: Laczkovich (DCG 48 (2012), Sect. 4: "divisions X = U_0, .., U_k = Y and X = V_0, .., V_l = Y of the segment XY").
 import Erdos634.Draft.LaczFormalGraphExt
 
 open Erdos634.Geometry

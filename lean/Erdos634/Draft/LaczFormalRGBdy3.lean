@@ -1,6 +1,6 @@
 -- Draft/LaczFormalRGBdy3.lean -- S4 of PLAN_THM21: first tile steps along a boundary line of a dissection of a region: from the fan with the virtual straight sector (open edge) or the
 -- two virtual sectors (corner), the tile sector that follows the virtual one starts along the boundary direction `d`, hence is a left step `TriStep` from the vertex.
--- UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Sect. 4, Lemma 4.3 proof: the division X = U_0, U_1, .., U_k = Y of the side XY), Beeson, Beeson-Zhang.
+-- Internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes); no outside check.  Credit: Laczkovich (DCG 48 (2012), Sect. 4, Lemma 4.3 proof: the division X = U_0, U_1, .., U_k = Y of the side XY), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalRGBdy2
 import Erdos634.Draft.LaczFormalGraphWalk
 

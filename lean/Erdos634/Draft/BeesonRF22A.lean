@@ -1,12 +1,12 @@
 import Mathlib
 
 /-!
-# Beeson, "Tilings of an isosceles triangle" (arXiv 1206.1974 v7), Lemma 11.9: the arithmetic core (internal working notes, an earlier work stream)
+# Beeson, "Tilings of an isosceles triangle" (arXiv 1206.1974 v7), Lemma 11.9: the arithmetic core (internal notes, the build)
 
 NOTE, UNAUDITED.  Credit: Michael Beeson (arXiv 1206.1974 v7, Lemma 11.9; arXiv 1206.2229), Rosu, Zhang, Laczkovich (DCG 48 (2012)),
 Paliy.  Formalization debt, not progress on the /goal outcomes.
 
-REPAIR OF A PRINTED GAP (see internal working notes).  The printed proof of Lemma 11.9 ends by "taking `x`, `y` to be two of the edges supported by `RP`" and
+REPAIR OF A PRINTED GAP (see `internal working notes`).  The printed proof of Lemma 11.9 ends by "taking `x`, `y` to be two of the edges supported by `RP`" and
 comparing with the edge `RP` of `T`; the facts "one is not `a`, one is not `b`" were proved for the edges supported by `AR`, not `RP`, and no relation between `|RP|` and
 `|AR|` is stated.  The repair used here does not use the edges on `RP` at all.  Put `A` at the base angle `alpha` (`cos alpha = c/(2a) = m/(2k)`), the tile `T = P Q R` with
 `P`, `Q` on the base `AC` (`P` nearer `A`) and `R` on the leg `AB`.  Write `x = |AP|`, `s = |AR|` in units of the tile scale `t` (both are sums of tile edges, hence

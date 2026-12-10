@@ -4,7 +4,7 @@ import Erdos634.Draft.LaczFormalL22Grid
 # Laczkovich Lemma 2.2 (i): a rational parallelogram with an angle of `Δ` is dissected into rational
 # triangles similar to `Δ`
 
-NOTE, UNAUDITED.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94, Lemma 2.2 (i)), Beeson, Beeson-Zhang, Zhang.
+NOTE, internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes); no outside check.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94, Lemma 2.2 (i)), Beeson, Beeson-Zhang, Zhang.
 
 Statement (chart form).  `Δ` is a rational triangle with sides `a = |Δ₁Δ₂|`, `b = |Δ₂Δ₀|`, `c = |Δ₀Δ₁|`
 (rational, positive); `α` is its angle at the vertex `Δ₀`, `cos α = (b²+c²-a²)/(2bc)`.  A chart
@@ -276,8 +276,8 @@ theorem gram_of_angle (R : RTri) (w d : Plane) (W Dd : ℚ) (hW : 0 < W) (hD : 0
 /-- **Laczkovich Lemma 2.2 (i), actual-plane form.**  `Δ` a rational triangle; `w, d` vectors with
 rational lengths whose angle is the angle of `Δ` at its vertex `0`.  Then the parallelogram
 `{A + s w + t d : 0 ≤ s ≤ p, 0 ≤ t ≤ q}` (`p, q` positive rationals) is the union of finitely many rational
-triangles similar to `Δ` with pairwise disjoint interiors.  (Any other vertex of `Δ`: apply to
-`Δ.relabel`; the angle `π - α` is the same parallelogram.) -/
+triangles similar to `Δ` with pairwise disjoint interiors.  (Other vertices of `Δ`: apply to
+`R.rot` / `R.rot.rot`; not stated as a separate theorem.) -/
 theorem lemma22_i (R : RTri) (A w d : Plane) (W Dd : ℚ) (hW : 0 < W) (hD : 0 < Dd)
     (hwn : ‖w‖ = W) (hdn : ‖d‖ = Dd)
     (hang : InnerProductGeometry.angle w d

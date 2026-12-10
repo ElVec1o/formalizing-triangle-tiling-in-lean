@@ -7,7 +7,7 @@ Erdős #634, base-`β` band.  Credit: the AI assistant (item 3, band program, ar
 the relation lattice `K`), Beeson, Laczkovich, Paliy.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 Tile `(a,b,c) = (ef, f²−e², f²)`, `1 ≤ e < f`, `gcd(e,f) = 1`.  Stand-alone theorems for all such `(e,f)`
-and all `j` in the stated range (not numerical checks; the range was also brute-forced, see PROGRESS):
+and all `j` in the stated range (not numerical checks; the range was also brute-forced, see internal notes):
 
 * `MJ_jb_unique` : `1 ≤ j < f`, `x a + y b + z c = j b` forces `(x,y,z) = (0,j,0)`.
 * `MJ_jc_unique` : `j < e`, `x a + y b + z c = j c` forces `(x,y,z) = (0,0,j)`.

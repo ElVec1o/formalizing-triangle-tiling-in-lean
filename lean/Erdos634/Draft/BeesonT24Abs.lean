@@ -6,7 +6,7 @@ import Erdos634.Draft.BeesonT14Abs
 Isosceles triangle `A = (0,0)`, `C = (Y,0)`, `B` assembled from the seven pieces of the proof of Theorem 24:
 green `APG`, blue `AGK`, yellow `KLB`, red `PQG`, pink `KVL`, parallelograms `PCRQ` and `GRLV`.  Abstract chart
 coordinates, hypotheses = the determinant signs of the layout; conclusion = the `Dis` of the big triangle.
-Credit Beeson (arXiv 1206.2229), Beeson-Zhang, Zhang (arXiv 2512.22696), Laczkovich.  UNAUDITED.
+Credit Beeson (arXiv 1206.2229), Beeson-Zhang, Zhang (arXiv 2512.22696), Laczkovich.  Internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes; consumed bodies listed in G-NOV8-1 not read); no outside check.
 -/
 
 namespace Erdos634.BeesonT24Abs

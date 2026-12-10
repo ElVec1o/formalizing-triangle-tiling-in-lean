@@ -3,7 +3,7 @@
 --   `Tri.flux_cedge_ivc`        : flux of such a tile in weight fAlphaAt(theta0) = weight(leftUnit of the c-edge) * (c - a - b)   (the sign computation of IIIc redone for gamma = pi/3:
 --                                 the exterior angle at gamma is 2pi/3 (chi = +1), at beta it is pi/3 + alpha (chi = -1), at alpha it is 3 pi/3 - alpha (chi = -1)).
 --   `ivc_pair_flux_zero`        : the Lemma 4.8 pair (common c-side) has total flux 0.
--- NOTE, UNAUDITED.  The printed text says only 'repeating the argument of IIIc'; the sign lemma does change (c + a - b becomes c - a - b), as flagged in CENSUS_THM21_2026-10-22.md.
+-- NOTE, UNAUDITED.  The printed text says only 'repeating the argument of IIIc'; the sign lemma does change (c + a - b becomes c - a - b), as flagged in internal notes.
 -- Non-vacuity of IVcData: NAMED (alpha = pi/6 parallel with sigma = id is the 30-60-90 triangle; for irrational alpha any triangle with these angles).
 -- Credit: Laczkovich (DCG 48 (2012), Sect. 8.3, 7.3, Lemma 4.8), Beeson, Beeson-Zhang (Lemma 5.1 sign computation).
 import Erdos634.Draft.LaczFormalIIIcPair

@@ -1,6 +1,6 @@
 -- Draft/LaczFormalRGHead2.lean -- S4 of PLAN_THM21: the HEAD wrapper of `half_fan_edge`: if `X -> H` is an edge of `Gamma_a` and the number of tile corners at `H` of type
 -- `beta` or `gamma` is even (`cnt 1 + cnt 2`), then an edge of `Gamma_a` starts at `H` (Laczkovich Lemma 4.2 / Lemma 9.1 (i), exceptional vertices included).
--- UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Lemma 4.2, Lemma 9.1 (i), Lemma 4.5), Beeson, Beeson-Zhang.
+-- Internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes, items named there; consumed bodies listed in G-NOV8-1 not read); no outside check.  Credit: Laczkovich (DCG 48 (2012), Lemma 4.2, Lemma 9.1 (i), Lemma 4.5), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalRGHalf
 import Erdos634.Draft.LaczFormalBase
 

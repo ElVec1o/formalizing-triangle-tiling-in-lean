@@ -1,6 +1,6 @@
 /-
-Draft/SideRunRow.lean -- Stage 3a of the formalization of the side theorem of work item GAP3: the statement `K(s, j0)`
-and Lemma Row (internal working notes, sections 1-2).
+Draft/SideRunRow.lean -- Stage 3a of the formalization of the side theorem of work item internal notes: the statement `K(s, j0)`
+and Lemma Row (`internal working notes`, sections 1-2).
 
 * `K2 s j0`: the rows `≤ j0` of the triangle `Δ_s` are lattice; `Aprop m`: the claim `K(s, j0)` for all pairs with
   `s − j0 = m` (under the standing hypotheses `Ctx`, which contain (K1));

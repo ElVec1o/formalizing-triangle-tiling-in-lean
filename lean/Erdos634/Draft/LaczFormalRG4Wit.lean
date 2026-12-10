@@ -1,7 +1,7 @@
 -- Draft/LaczFormalRG4Wit.lean -- WITNESS for Case IVa (`caseIV_Va`): the parallelogram with vertices (0,0), (b,0), (b+s,t), (s,t) cut along the diagonal (b,0)-(s,t) into two congruent triangles (a point reflection of
 -- each other) is a `PolyTiling 2 4`, `RegularPQ`.  For `b = 1`, `s = a/2`, `t = a sqrt 3 / 2`, `a = (1 + sqrt 13)/2` the tile has gamma = pi/3 at the origin and sides `(a, 1, 2)`, `a` irrational, so `NotComb a 1 2` holds and
 -- `caseIV_Va` fires.  This is the two-tile parallelogram of Laczkovich's Theorem 2.1 (i).
--- UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Sect. 2 (i), Sect. 8.1), Beeson, Beeson-Zhang.
+-- Internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes, lines 1-230; consumed bodies listed in G-NOV8-1 not read); no outside check.  Credit: Laczkovich (DCG 48 (2012), Sect. 2 (i), Sect. 8.1), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalRG4CaseIV
 import Erdos634.Draft.LaczFormalRGCaseVWit
 import Erdos634.Draft.LaczFormalGraphWit2

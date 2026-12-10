@@ -25,7 +25,7 @@ named ones):
 
 NOT here (the residual of R-L31): the facts (A), (C), (D) and the case analysis speak of THE tile on `AC` immediately west of
 `P`, the northern vertex `R` of Tile 1, "the tile adjacent to `PR` at `P`", edges along the line `PR`: a tile-by-tile description of
-the boundary segment `AC` and of the interior segment `PR`, which is the interior-segment tile walk (an earlier work stream, `BeesonFan5*`).  The
+the boundary segment `AC` and of the interior segment `PR`, which is the interior-segment tile walk (the build, `BeesonFan5*`).  The
 tools here need `v` in the interior of a SIDE or interior of the target; they do not see which tile edge lies on a side.
 -/
 

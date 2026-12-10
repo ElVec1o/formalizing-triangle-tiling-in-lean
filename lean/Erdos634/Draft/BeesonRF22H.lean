@@ -2,7 +2,7 @@ import Erdos634.Draft.BeesonRF22G
 import Erdos634.Draft.BeesonIso5f
 
 /-!
-# Beeson, "Tilings of an isosceles triangle" (arXiv 1206.1974 v7), Lemma 11.9 for the isosceles triangle (internal working notes, an earlier work stream)
+# Beeson, "Tilings of an isosceles triangle" (arXiv 1206.1974 v7), Lemma 11.9 for the isosceles triangle (internal notes, the build)
 
 NOTE, UNAUDITED.  Credit: Michael Beeson (arXiv 1206.1974 v7, Lemma 11.9, 11.2, 10.1, Thm 10.7; arXiv 1206.2229), Rosu, Zhang, Laczkovich (DCG 48 (2012), Sect. 4), Paliy, Herdt.
 Formalization debt, not progress on the /goal outcomes.
@@ -10,7 +10,7 @@ Formalization debt, not progress on the /goal outcomes.
 `beeson_l11_9`: isosceles `ABC` (base angles `alpha` at corners 0, 1), `N`-tiled by the tile `(alpha, beta, 2 alpha)` (`TwoAlphaData`), H1.  In the counterclockwise polygon form `P`, `j` the base side (`AC`),
 for every walk `L1 ++ e :: L2` of tiles along the base: if `L1 <> []` (the tile `T` of the step `e` has no vertex at the corner `v_j`) then its third vertex `R` is not on the leg through `v_j`
 (`R` on the segment `v_{j-1} v_j`, `R <> v_j`); if `L2 <> []` (no vertex at `v_{j+1}`) then `R` is not on the leg through `v_{j+1}`.  This is Lemma 11.9 of the print
-(a tile supported by `AC` with no vertex at `A` or `C` has no vertex on `AB`, `BC`), with a repaired proof: the printed proof is not formalized; see `BeesonRF22A` and internal working notes.
+(a tile supported by `AC` with no vertex at `A` or `C` has no vertex on `AB`, `BC`), with a repaired proof: the printed proof is not formalized; see `BeesonRF22A` and `internal working notes`.
 `R <> X0, X1` is the statement that `R` is the third vertex (not an end of the base edge).
 Witness: `wit_1125_hyps` (BeesonIso4e) (the hypotheses on `D` are those of `beeson_l11_10`); `BeesonRF22I.wit_arith` (the arithmetic core on the tile `(4,5,6)`) and `BeesonRF22I.beeson_l11_9_hyps_sat`.
 -/

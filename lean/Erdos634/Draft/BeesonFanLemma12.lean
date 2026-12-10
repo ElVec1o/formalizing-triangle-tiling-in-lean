@@ -12,7 +12,7 @@ statement "number of edge segments at `v` = number of tiles at `v` (+1)".  Here,
 INTERIOR of the target (angle sum `2 pi`), the number of distinct edge rays (spokes) of the fan at `v` equals `edgeCnt (vecAt D alpha beta v)`
 (`interior_spokes_eq_edgeCnt`), hence is even (`interior_spokes_even`).  Together with `BeesonColoring3Parity.lemma12_even_edges` this
 discharges the interior-vertex half of printed Lemma 12, first paragraph, geometrically.  The boundary-vertex half (angle sum `pi`,
-spokes = tiles + 1) needs the side version `side_fan_spokes` and the count of straight tiles; NOT here, see PROGRESS_FAN.md.
+spokes = tiles + 1) needs the side version `side_fan_spokes` and the count of straight tiles; NOT here, see internal notes.
 -/
 
 open scoped Classical

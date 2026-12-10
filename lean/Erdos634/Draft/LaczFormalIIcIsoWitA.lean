@@ -1,6 +1,6 @@
 -- Draft/LaczFormalIIcIsoWitA.lean -- NON-VACUITY witness for `IIcIsoCore` (Laczkovich, DCG 48 (2012), Thm 2.1, Case IIc, alpha = beta), step A: the regular octagon,
 -- coordinates and numerics.  Vertices V k = (cos(k pi/4), sin(k pi/4)), k : Fin 8, centre O = (0,0); tile i = triangle (V i, V (i+1), O) (apex pi/4 at O, base angles 3 pi/8).
--- NOTE, UNAUDITED.  Credit: Laczkovich (DCG 48 (2012)), Beeson, Beeson-Zhang.
+-- NOTE, internal reading audit 2026-11-14 (read line by line), SOUND WITH GAPS (work item internal notes); Lean not re-run; no outside check.  Credit: Laczkovich (DCG 48 (2012)), Beeson, Beeson-Zhang.
 import Erdos634.CertCoord
 import Erdos634.Draft.LaczFormalThm21Def
 

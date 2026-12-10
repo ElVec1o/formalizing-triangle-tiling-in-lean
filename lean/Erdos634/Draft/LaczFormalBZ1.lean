@@ -1,6 +1,6 @@
 -- Draft/LaczFormalBZ1.lean -- Beeson-Zhang (arXiv 2604.01314v1) Sect. 2.2 / Table 2 for polygon targets: the TOTAL CORNER ANGLE `A_X = sum_l cnt_l angle_l` at every tiling vertex `X`
 -- of a congruent dissection of a convex polygon is `2 pi` (interior point), `pi` (interior point with a straight tile, or interior point of a side) or the polygon angle (a vertex of the polygon).
--- (Weight-free: no hypothesis on the tile.)  UNAUDITED.  Credit: Beeson-Zhang (Table 2), Laczkovich (DCG 48 (2012), Sect. 4-7).
+-- (Weight-free: no hypothesis on the tile.)  Internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes); no outside check.  Credit: Beeson-Zhang (Table 2), Laczkovich (DCG 48 (2012), Sect. 4-7).
 import Erdos634.Draft.LaczFormalRG5GammaC
 import Erdos634.Draft.LaczFormalRG3Comm
 
@@ -81,7 +81,8 @@ theorem corner_A (D : CongruentRegionDissection N) [HasFansC D.toRegionDissectio
     rw [← hloc, hwdT]
   rw [hAsum, hθ]
 
-/-- **The total corner angle at a tiling vertex** of a dissection of a convex polygon. -/
+/-- **The total corner angle at a tiling vertex** of a dissection of a convex polygon.
+This is a weak form of Beeson-Zhang Table 2: it gives the angle sum values, not which value occurs. -/
 theorem vertex_A (D : CongruentRegionDissection N) [HasFansC D.toRegionDissection] (P : ConvPoly M) (hreg : D.region = P.carrier)
     (idx : Fin N → Equiv.Perm (Fin 3)) (hidxA : ∀ i v, D.model.angleAt (idx i v) = (D.tile i).angleAt v) {X : Plane}
     (hvert : ∃ j k, (D.tile j).pts k = X) :

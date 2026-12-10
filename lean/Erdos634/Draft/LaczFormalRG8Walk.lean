@@ -1,6 +1,6 @@
 -- Draft/LaczFormalRG8Walk.lean -- Laczkovich DCG 48 (2012), Sect. 4: a SIDE-UNIFORM walk predicate `WalkU` (left walks `WalkT` = side `true`, right walks `WalkR` = side `false`), so that the
 -- proof of Lemma 4.6 is written once for both sides; positions along a line (`tau`), appending and splitting walks, covering, and the unified transition lemma `gc_trans_walk`.
--- UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Sect. 4), Beeson, Beeson-Zhang.
+-- UNAUDITED (reading audit 2026-11-14, SOUND WITH GAPS, internal notes).  Credit: Laczkovich (DCG 48 (2012), Sect. 4), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalRG7Trans
 
 open scoped Classical Fin.NatCast

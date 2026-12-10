@@ -4,7 +4,7 @@
 -- arrivals form a subset of the `gamma` sectors; if they were ALL of them then, the left neighbour of a right sector being a `gamma` sector too, the set of `gamma` sectors would be closed under predecessor, hence (the fan is cyclic) every sector would be a `gamma` corner,
 -- contradicting `p = 1` (`fan_closed`).  `p <= 1` at an exceptional point is the equation `p (pi - gamma) + r gamma = v pi`, `v <= 2` (`exc_cnt0_le_one`).
 -- NOTE, UNAUDITED.  PRINT GAP (named): for an exceptional point with a straight tile (an INTERIOR T-junction of type (0,0,N/2)) an edge may arrive along the line of the straight tile (one side of the end is an inner point of a side, not a corner), so the paper's
--- "if an edge arrives at E then there are two triangles having E as a vertex" (l. 1409-1411) is not justified there; the capacity bound is proved only under `Strn E = empty` (boundary and interior points without straight tile).
+-- "if an edge arrives at E then there are two triangles having E as a vertex" (l. 1409-1411) is not justified there; the capacity bound is proved only under `Strn E = empty` (boundary and interior points without straight tile) (closed for all exceptional points, straight tile or not, by LaczFormalIIcSharp4.exc_capacity_sharp: arrivals + cnt alpha <= cnt gamma).
 -- Credit: Laczkovich (DCG 48 (2012), Sect. 6.2), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalRG12GExcEnd
 

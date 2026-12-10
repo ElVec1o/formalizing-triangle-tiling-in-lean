@@ -1,7 +1,7 @@
 -- Draft/ScaleBaseBetaQNR.lean — S1 shape (β,β,3α) with an ODD-VALUATION / QUADRATIC-NON-RESIDUE hypothesis in
 -- place of primality: if a prime ℓ divides N to an odd power and 3 is a non-residue mod ℓ (e.g. ℓ = 5, 7,
 -- 17, 19, …; ℓ ≡ ±5 mod 12), the S1 configuration is impossible: N (p+q)² = M²(3q²−p²) with gcd(p,q)=1
--- gives v_ℓ(LHS) odd, v_ℓ(RHS) even.  Work item ALLN / SCOPE_N15_L1 leaf S1.  Elementary parity device
+-- gives v_ℓ(LHS) odd, v_ℓ(RHS) even.  Work item internal notes / SCOPE_N15_L1 leaf S1.  Elementary parity device
 -- (novelty_check: clear; not claimed as a result).  Conclusion is False (stronger than BaseBetaTiled).
 -- Consistent with realizable N = 11 m² (3 is a residue mod 11).  UNAUDITED.
 import Erdos634.Draft.ScaleBaseBetaFull

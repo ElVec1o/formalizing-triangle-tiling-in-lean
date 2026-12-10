@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalL22Iso
 /-!
 # Laczkovich Theorem 2.4, first triple `(α, α, π - 2α)`: the chart geometry of Fig. 4
 
-NOTE, UNAUDITED.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94, Theorem 2.4, Fig. 4), Beeson,
+NOTE, internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes); no outside check.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94, Theorem 2.4, Fig. 4), Beeson,
 Beeson-Zhang, Zhang.
 
 With `sin(α/2) = a/2` (`0 < a < 1`) and `Δ = (a, 1 - a², 1)` (sides opposite `α, β, γ`), Fig. 4 is, in the chart

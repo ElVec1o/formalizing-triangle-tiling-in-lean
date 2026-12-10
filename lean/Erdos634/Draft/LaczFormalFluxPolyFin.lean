@@ -4,7 +4,7 @@
 --     sum over tiles of Tri.flux f  =  sum over the sides of P of (side length) * f(side direction)          [= P.flux f].
 -- Here Tri.flux T f = sum over the three sides of T (directed with T on its left) of length * f(direction); Dir = unit vectors of the plane.
 -- Hypotheses: R.region = P.carrier (the dissection is of P); f odd.  No hypothesis on the tiles (congruence not needed).
--- NOTE / UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Sect. 7.3/8.3: the additive functional Phi), Beeson, Beeson-Zhang.  Port of Draft/FluxCancel.lean chain.
+-- NOTE / UNAUDITED (reading audit 2026-11-14, SOUND WITH GAPS, internal notes).  Credit: Laczkovich (DCG 48 (2012), Sect. 7.3/8.3: the additive functional Phi), Beeson, Beeson-Zhang.  Port of Draft/FluxCancel.lean chain.
 import Erdos634.Draft.LaczFormalFluxPolyBdy
 import Erdos634.Draft.LaczFormalFluxPolySame
 import Erdos634.Draft.FluxBoundary

@@ -1,7 +1,7 @@
 -- Draft/LaczFormalCondE.lean -- CONDITION (E) of Laczkovich, "Irregular tilings of regular polygons with similar triangles" (arXiv 2002.12013, Sect. 1.3, p. 6),
 -- for a congruent dissection of a triangle: the tile corners fall into vertices (points of the plane); at the three corners of the target the corner
 -- angles sum to the target's angle, at every other vertex the tile angles sum to pi or 2 pi, and (each tile having one corner of each kind) the totals
--- sum_P p_P = sum_P q_P = sum_P r_P = N.  Stated in the style of `KConj.fig`/`vertex_sum`: `cnt D idx P l` = number of tile corners at P of model type l.
+-- sum_P p_P = sum_P q_P = sum_P r_P = N.  (Lean's Condition (E) is the triangle-target analogue of the printed Condition (E), which is printed for the regular N-gon R_N; the common sum is N, the number of tiles.)  Stated in the style of `KConj.fig`/`vertex_sum`: `cnt D idx P l` = number of tile corners at P of model type l.
 -- (The paper's vertex sums pi/2pi at "non-corner" points are obtained here from `sum_localAngle_eq`: the corner sum at P is the total angle at P
 -- minus pi times a natural number, and is positive.)  Read in full 2026-10-26 (audit CH4 N9), no defect; was UNAUDITED.  Credit: Laczkovich (2020, Condition (E); 1995, vertex equations).
 import Erdos634.Draft.KConjLemmaK

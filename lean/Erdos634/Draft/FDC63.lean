@@ -7,7 +7,7 @@
 -- (2) the paper's own scale: after the 1/8 homothety (`Realizable.scaleDissection`) there is a
 -- `CongruentDissection 63` whose target has sides (21,24,18) and whose model has sides (2,3,4)
 -- (`HasSides`, any vertex order, as in `FDBBaseBetaE1`).
--- STATEMENT MATCH recorded in internal working notes  UNAUDITED; promotes no label.
+-- STATEMENT MATCH recorded in internal working notes.  UNAUDITED; promotes no label.
 -- Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).  No sorry, no native_decide.
 import Erdos634.CevianTiling63Bridge
 import Erdos634.Draft.FDBBaseBetaE1

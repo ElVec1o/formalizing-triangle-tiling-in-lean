@@ -1,4 +1,4 @@
--- Draft/G3CCert.lean — G3C (work item FINISH, seat HILBERT). UNAUDITED. No sorry/native_decide/axioms.
+-- Draft/G3CCert.lean — G3C (work item internal notes, seat HILBERT). UNAUDITED. No sorry/native_decide/axioms.
 -- GENERIC hierarchical positive certificate checker for congruent dissections of a triangle, on the
 -- integer lattice (X, v) <-> real point (X, v*sqrt 3).  Certificate = list of clusters, each a BSP tree
 -- (leaves = tiles); clusters are separated pairwise by explicit lines.  Check is O(N depth + k^2 N/k).

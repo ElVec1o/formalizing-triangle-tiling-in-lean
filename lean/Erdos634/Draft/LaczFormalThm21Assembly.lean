@@ -3,6 +3,7 @@
 --   gamma = pi/2 (V) -> thm21_V ; gamma > pi/2: != 2pi/3 (I) -> thm21_I ; = 2pi/3 (III) -> caseIII_reduce' / caseIIIa_repaired / caseIIIb_repaired ;
 --   gamma < pi/2: = pi/3 (IV) -> caseIV_reduce, caseIVc_small (M <= 4), caseIVc_concl (M >= 5, alpha/pi irrational), ivc_rat_final (M >= 5, alpha/pi rational) ;
 --   gamma < pi/2, != pi/3 (II) -> caseII_a, caseII_b_small, caseII_b, and the class IIc (a,b commensurable, a,c not) = `Thm21Excluded4`.
+-- Update 2026-11-14: superseded by LaczFormalThm21Final (`iic_claim_unconditional`, `theorem21_unconditional`); the "ONLY open input" and "NOT claimed" statements below are the state of this file when written.
 -- `IIcClaim` is the ONLY open input: "Theorem 2.1 holds on the class IIc" (Lemma 6.2(ii), ring step, Lemma 6.3 of the paper).  Conclusion (v) (the printed inequality
 -- `a_k >= q^(k-1) a_1`, `Concl5`) is produced ONLY by Lemma 6.3 inside IIc; no other case outputs Concl5, and it is not provable separately from the data
 -- of IIc, so it is NOT a separate hypothesis: it is part of what `IIcClaim` asserts (Thm21Concl includes Concl5 verbatim as printed).
@@ -17,7 +18,7 @@ open Erdos634.Geometry Erdos634.RegionDissection Erdos634.Draft.LaczFormal.Graph
 
 namespace Erdos634.Draft.LaczFormal.RG
 
-/-- The class IIc: gamma < pi/2, gamma != pi/3, a,b commensurable, a,c not commensurable. The only class not in Lean. -/
+/-- The class IIc: gamma < pi/2, gamma != pi/3, a,b commensurable, a,c not commensurable. (When written: the only class not in Lean; now closed by `Thm21Final.iic_claim_unconditional`.) -/
 def Thm21Excluded4 {N M : ℕ} [NeZero M] (T : PolyTiling N M) : Prop :=
   angleAt T.C.model 2 < Real.pi / 2 ∧ angleAt T.C.model 2 ≠ Real.pi / 3 ∧ Comm (slen T.C 0) (slen T.C 1) ∧ ¬ Comm (slen T.C 0) (slen T.C 2)
 

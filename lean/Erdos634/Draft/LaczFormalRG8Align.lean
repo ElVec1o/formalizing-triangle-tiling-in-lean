@@ -1,6 +1,6 @@
 -- Draft/LaczFormalRG8Align.lean -- Laczkovich DCG 48 (2012), proof of Lemma 4.6: two maximal segments on the same line through a common inner point coincide.  Here the alignment of an edge's
 -- walk with the walk of a maximal segment, for walks of arbitrary side (`WalkU`): same orientation => same start (`align_same`); opposite orientation => the start lies beyond the end (`align_opp`).
--- UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Lemma 4.6), Beeson, Beeson-Zhang.
+-- UNAUDITED (reading audit of lines 1-120, 2026-11-14, SOUND WITH GAPS, internal notes).  Credit: Laczkovich (DCG 48 (2012), Lemma 4.6), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalRG8Main
 
 open scoped Classical Fin.NatCast

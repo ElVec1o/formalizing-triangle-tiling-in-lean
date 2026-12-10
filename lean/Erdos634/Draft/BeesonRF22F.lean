@@ -3,7 +3,7 @@ import Erdos634.Draft.BeesonRF22D
 import Erdos634.Draft.BeesonIso5a
 
 /-!
-# Beeson, "Tilings of an isosceles triangle" (arXiv 1206.1974 v7), Lemma 11.9, polygon form (internal working notes, an earlier work stream)
+# Beeson, "Tilings of an isosceles triangle" (arXiv 1206.1974 v7), Lemma 11.9, polygon form (internal notes, the build)
 
 NOTE, UNAUDITED.  Credit: Michael Beeson (arXiv 1206.1974 v7, Lemma 11.9, 10.1, 11.2, 11.8), Rosu, Zhang, Laczkovich (DCG 48 (2012)), Paliy, Herdt.
 Formalization debt, not progress on the /goal outcomes.
@@ -11,7 +11,7 @@ Formalization debt, not progress on the /goal outcomes.
 `l11_9_poly`: a dissection of a convex polygon `P` by the tile `t (k^2, m^2-k^2, km)` with angles `(alpha, pi - 3 alpha, 2 alpha)` (H1), the corner `A = v_{k+1}` of angle `alpha`, a walk
 `L1 ++ e :: L2` of tiles along the side `k+1` from `A` to `v_{k+2}`; the step `e = (i, X0, X1)` has no vertex at `A` (`L1 <> []`).  Then the third vertex `R` of the tile `i` does NOT lie on
 the side `k` (the leg at `A`, `R <> A`).  This is Lemma 11.9 for the leg at `A`; the leg at the other base corner is the same statement for the reversed orientation (not done here).
-PRINTED GAP REPAIRED (see `BeesonRF22A` and internal working notes): the print compares `|RP|` with sums of edges supported by `RP`, for which the needed properties were
+PRINTED GAP REPAIRED (see `BeesonRF22A` and `internal working notes`): the print compares `|RP|` with sums of edges supported by `RP`, for which the needed properties were
 proved only for `AR`.  Here the law of cosines in `R A X0`, `R A X1` gives two integer equations, `BeesonRF22A.l119_arith_r` shows that only `(|RX0|, |X0X1|, |X1R|) = (a,b,c)` with `|A X0| = a`
 (excluded by `l119_x_ne_a`) or `(b,a,c)` with `|A X0| = b` survives, and the latter is excluded by `chord_arith` (one step) and `two_gamma_false` (two gamma corners at `X0`).
 Printed Step "P does not share a vertex with T1" is NOT used separately: it is the case `(b,a,c)`.

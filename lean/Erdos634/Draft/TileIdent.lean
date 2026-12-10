@@ -2,10 +2,10 @@
 -- Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).
 --
 -- Build (scratch oleans; never .lake; `$S` a full scratch copy of the corpus oleans):
---   Build only via the build script
---   Build only via the build script
---   Build only via the build script
---   Build only via the build script
+--   Build only via the build script <1|2|3> (never lake/lean directly; audit SL17, 2026-10-26).
+--   Build only via the build script <1|2|3> (never lake/lean directly; audit SL17, 2026-10-26).
+--   Build only via the build script <1|2|3> (never lake/lean directly; audit SL17, 2026-10-26).
+--   Build only via the build script <1|2|3> (never lake/lean directly; audit SL17, 2026-10-26).
 -- (HalfTurnR3R4, NearBaseVertex, NearBase, NearBaseKill, NearBaseBridge, CornerAdjacency oleans as
 -- recorded in those files' headers.)
 import Erdos634.Draft.HalfTurnR3R4Order

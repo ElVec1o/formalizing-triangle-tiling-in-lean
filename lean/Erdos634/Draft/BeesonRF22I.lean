@@ -1,7 +1,7 @@
 import Erdos634.Draft.BeesonRF22H
 
 /-!
-# Beeson (arXiv 1206.1974 v7), Lemma 11.9: witnesses (internal working notes, an earlier work stream)
+# Beeson (arXiv 1206.1974 v7), Lemma 11.9: witnesses (internal notes, the build)
 
 NOTE, UNAUDITED.  Credit: Michael Beeson (arXiv 1206.1974 v7), Rosu, Zhang, Laczkovich, Paliy.  Formalization debt, not progress on the /goal outcomes.
 

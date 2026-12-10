@@ -4,7 +4,7 @@ import Erdos634.Draft.B633ED
 /-!
 # B633EE: E21 (Prop 21 of Beeson-Laczkovich-Zhang) by 2-isogeny descent on `E_{18,-27} : y^2 = x (x^2 + 18x - 27)` (partner `E_{-36,432}`)
 
-NOTE, UNAUDITED.  Credit: Beeson-Laczkovich-Zhang (Prop 21), work item `E19_22_PROOFS_2026-10-26` (PROOFS.md CT21), Fermat, Euler, Mordell, Cassels.
+NOTE, UNAUDITED.  Credit: Beeson-Laczkovich-Zhang (Prop 21), work item `internal notes` (PROOFS.md CT21), Fermat, Euler, Mordell, Cassels.
 The refined bound `g | 108` of the gcd `g = gcd(n, 2ek)` (the hand-only step of ATTACKS.md) is proved here by the 2-adic / 3-adic / other-prime analysis.
 -/
 

@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalL24Main
 /-!
 # Witnesses for the Laczkovich Sect. 2 formalization
 
-NOTE, UNAUDITED.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94), Beeson, Beeson-Zhang, Zhang.
+NOTE, UNAUDITED (reading audit of the parts read, 2026-11-14: SOUND WITH GAPS, internal notes; unread parts listed there, G-U6c3-2).  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94), Beeson, Beeson-Zhang, Zhang.
 
 The project's tile `(2, 3, 4)` (sides `a = 2, b = 3, c = 4` opposite the angles `α, β, γ` with `3α + 2β = π`,
 `a₀ = a/c = 1/2`, `b/c = 1 - a₀²`) satisfies every hypothesis of `thm24_first`; so does `(12, 7, 16)`

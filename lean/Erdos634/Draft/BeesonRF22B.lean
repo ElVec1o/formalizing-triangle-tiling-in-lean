@@ -2,7 +2,7 @@ import Mathlib
 import Erdos634.Dissection
 
 /-!
-# Beeson (arXiv 1206.1974 v7), Lemma 11.9 repair: the law of cosines for two points on rays from a corner (internal working notes, an earlier work stream)
+# Beeson (arXiv 1206.1974 v7), Lemma 11.9 repair: the law of cosines for two points on rays from a corner (internal notes, the build)
 
 NOTE, UNAUDITED.  Credit: Michael Beeson (arXiv 1206.1974 v7, Lemma 11.9), Rosu, Zhang, Laczkovich, Paliy.  Formalization debt, not progress on the /goal outcomes.
 

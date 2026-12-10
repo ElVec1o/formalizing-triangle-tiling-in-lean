@@ -11,7 +11,7 @@ Beeson-Rosu, Zhang, Paliy.  Formalization debt, not progress on the /goal outcom
 (`LinkC'`, see the deviation table in PRINTED_ISSUES.md).  Proof: fan at `Q`; `T` = straight Side-2 sector of `PQ`; (a) `P'` on the ray `QP`: `left_max_unique`;
 (b) `P'` on the opposite ray: the supported tile `Delta'` of `P'Q` (a `c` edge) shares a start/end ray with `T` or with the extension tile `E` of `PQ` (not a `c` edge):
 `fan_same_start/end`; (c) `P'` off the line: the spokes `e'`, `-e'` of `Delta'`, `E'` lie in the closed half-plane opposite `T`, forcing `crs d e' = 0`.
-No witness: `LinkC'` is not shown non-empty on a real tiling (PROGRESS_L71.md).
+No witness: `LinkC'` is not shown non-empty on a real tiling (internal notes).
 -/
 
 open Erdos634.Geometry Erdos634.Draft.LaczFormal.Graph Erdos634.Draft.BeesonFan Erdos634.Draft.BeesonL71

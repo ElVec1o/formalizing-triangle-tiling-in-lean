@@ -1,6 +1,6 @@
 -- Draft/Chain15.lean — the primality-free dispatch of `theoremP_conditional`, CONDITIONAL on the leaves that
 -- still have no primality-free Lean proof.  This is NOT a proof that N is not a tile count: the five `Gap…`
--- hypotheses are exactly the open obligations (work item ALLN SCOPE_N15_L1.md).  Instantiated at N = 15.  UNAUDITED.
+-- hypotheses are exactly the open obligations (work item internal notes SCOPE_N15_L1.md).  Instantiated at N = 15.  UNAUDITED.
 --   GapA   : Case A (all model angles in Qπ) at N            [Lemma S only for prime p ≥ 7; Beeson Seven Thm 3, cited]
 --   GapE60 : π/3 tile, equilateral target (Theorem E, pins)  [existing chain is prime-specific]
 --   GapE120: 2π/3 tile, equilateral target                    [needs a certificate at N=15: rational tile ∝ (3,5,7)]

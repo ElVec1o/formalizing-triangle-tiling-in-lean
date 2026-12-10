@@ -26,7 +26,7 @@ What is proved here (all geometry-free; no tiling object appears):
 * the cotangents of the angles of the four triples of Theorem 23 and the fields `F_Delta` they generate:
   `Q(sqrt 2)` for `(pi/8, pi/4, 5pi/8)`, `Q(sqrt 3)` for the others.
 
-What is NOT proved here (exact blockers in internal working notes):
+What is NOT proved here (exact blockers in `internal working notes`):
 that a dissection of a convex polygon into triangles gives the hypothesis of `coords_in_field_of_balance`
 (Lemma 3 itself, the geometry of vertical chords), that the side directions of the triangles lie in the angle group
 (connectivity of the tile adjacency), and the passage from the abscissas to the ordinates.

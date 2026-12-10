@@ -24,7 +24,7 @@ an arithmetic identity — formalizing it needs the same tile-placement / bounda
 blocks `prop:cornerpara` (work item `tileplace`, 2026-09-07). `thm:admissible` is **not fully reduced to
 arithmetic**; only its first half is. **Label stays PROVED.**
 
-Numerically re-verified first (internal working notes): over `b < 2000`, every `k` with
+Numerically re-verified first (`internal working notes`): over `b < 2000`, every `k` with
 `b ∣ k²` (3938 pairs) satisfies `d·e ∣ k` where `(d,e)` is `b`'s squarefree decomposition.
 -/
 

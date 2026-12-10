@@ -392,7 +392,7 @@ theorem tt2_area_dmatrix_on_143 :
 
 #print axioms tt2_area_dmatrix_on_143
 
-/-! ### Statements NOT proved here (Prop definitions only; sublemmas listed in PROGRESS_LARGE1.md)
+/-! ### Statements NOT proved here (Prop definitions only; sublemmas listed in internal notes)
 
 These are the printed statements of TT-II Lemmas 5, 6, 19, 20 in the project's vocabulary.  No proof is claimed; they are
 definitions, not theorems, and nothing downstream uses them. -/

@@ -5,7 +5,7 @@ import Erdos634.Draft.BeesonOther1206H3
 # Beeson TT-II (arXiv 1206.2230), Lemma 12: the algebra of the `d`-matrix eigenvector
 
 NOTE, UNAUDITED.  Credit: Michael Beeson (1206.2230 Section 7.2, Lemma 12 and its printed proof), Laczkovich, Zhang, Herdt, Rosu, Paliy.
-Formalization debt.  Part of PROGRESS_LARGE5.md.
+Formalization debt.  Part of internal notes.
 
 Rows 2 and 3 of the `d`-matrix equation: `g a + m b + f c = lam b`, `h a + l b + r c = lam c`.  The cofactor vector `(u,v,w)` of the printed proof
 is the cross product of the two rows `(g, m - lam, f)`, `(h, l, r - lam)`.

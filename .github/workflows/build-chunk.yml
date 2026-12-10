@@ -1,0 +1,77 @@
+# Reusable job: restore the build cache of the previous step, build part lists one module at a
+# time within a time budget, save the cache. Called by build-parts.yml.
+name: build-chunk
+on:
+  workflow_call:
+    inputs:
+      parts:          # space-separated part names; lists are lean/release/parts/<part>.txt (dependencies first)
+        type: string
+        required: true
+      restore-key:    # cache key prefix to restore ('' = start from Mathlib only)
+        type: string
+        default: ''
+      save-key:
+        type: string
+        required: true
+      final:          # true: running out of time is a failure; false: the next chunk continues
+        type: boolean
+        default: false
+      budget-minutes:
+        type: number
+        default: 320
+      runs-on:
+        type: string
+        default: ubuntu-latest   # 4 vCPU / 16 GB RAM for public repositories
+jobs:
+  chunk:
+    runs-on: ${{ inputs.runs-on }}
+    timeout-minutes: 355          # GitHub-hosted job limit is 360 minutes
+    defaults:
+      run:
+        working-directory: lean
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan (toolchain pinned by lean/lean-toolchain = leanprover/lean4:v4.30.0)
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o elan-init.sh
+          bash elan-init.sh -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Mathlib build cache (Mathlib rev v4.30.0, from lean/lake-manifest.json)
+        run: lake exe cache get
+      - name: Restore project build cache
+        if: inputs.restore-key != ''
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            lean/.lake/build
+            lean/.lake/release-progress
+          key: ${{ inputs.restore-key }}
+          fail-on-cache-miss: true
+      - name: Build
+        id: build
+        run: |
+          set +e
+          rc=0
+          for p in ${{ inputs.parts }}; do
+            bash ../ci/scripts/build_part.sh "release/parts/$p.txt" ${{ inputs.budget-minutes }}
+            rc=$?
+            if [ $rc -ne 0 ]; then break; fi
+          done
+          echo "rc=$rc" >> "$GITHUB_OUTPUT"
+          if [ $rc -eq 75 ] && [ "${{ inputs.final }}" = "false" ]; then exit 0; fi
+          exit $rc
+      - name: Save project build cache
+        if: always() && steps.build.outcome != 'cancelled'
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            lean/.lake/build
+            lean/.lake/release-progress
+          key: ${{ inputs.save-key }}
+      - name: Upload build logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: logs-${{ inputs.save-key }}
+          path: lean/build-logs
+          retention-days: 14

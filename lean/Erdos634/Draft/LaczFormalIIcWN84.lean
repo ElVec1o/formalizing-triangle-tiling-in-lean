@@ -1,5 +1,5 @@
 -- Draft/LaczFormalIIcWN84.lean -- Laczkovich (DCG 48 (2012), Sect. 6.3, p. 359), Lemma 6.2, R1: `r1_outermost_cycle`.
--- Hypothesis `hz` (NOT proved here; the printed "C1deg and C2deg contain the exceptional points", counting (d4) of WN69 + chord direction (d2) and non-crossing (d3)): one point `z` of nonzero winding number off every Gamma_kite cycle.
+-- Hypothesis `hz` (NOT proved here (discharged in the unconditional chain: ExcInsideAll is proved by excInsideAll_proved, WN126; see iicNoKites_proved, WN127); the printed "C1deg and C2deg contain the exceptional points", counting (d4) of WN69 + chord direction (d2) and non-crossing (d3)): one point `z` of nonzero winding number off every Gamma_kite cycle.
 -- Conclusion: a closed injective Gamma_kite chain `C` such that every Gamma_kite vertex is a vertex of `C` or lies in the degree region `{wind (toC o C) <> 0}`.  `C` is the cycle through the edge of maximal real part.
 -- NOTE, UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Sect. 6.3), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalIIcWN83

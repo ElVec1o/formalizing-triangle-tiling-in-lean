@@ -4,7 +4,9 @@
 -- tile with an angle 2pi/3 and the other angles alpha, pi/3-alpha, alpha not in Q*pi.
 import Erdos634.Draft.ISUCore
 import Erdos634.Draft.ISUReduce
-import Erdos634.Draft.G3CIsoControl
+-- internal notes cut (2026-12-10): was `import Erdos634.Draft.G3CIsoControl`; the "Controls" section moved to
+-- `Erdos634.Draft.ISUMainControls` (same namespace and names).  `G3CAng` keeps the light part of the old import closure.
+import Erdos634.Draft.G3CAng
 
 open scoped Classical
 
@@ -90,39 +92,12 @@ theorem thmIso_unrestricted_statement :
         (¬ ∀ i j : Fin 3, D.target.oppLen i = D.target.oppLen j) → False :=
   fun _ D hN _ _ _ _ hα hm hiso hne => thmIso_unrestricted D hN hα hm hiso hne
 
-/-! ## Controls: every non-primality hypothesis is satisfied by a real tiling; primality is needed -/
-
-open Erdos634.Draft.G3CIsoControl in
-/-- Witness for the geometric hypotheses (tile, `alpha` irrational, isosceles, non-equilateral)
-on the certified 2673-tile tiling of the (21,21,33)*1890*9... isosceles triangle.
-Everything except `N.Prime` holds; `2673 = 3^5 * 11`. -/
-theorem control_hypotheses :
-    IrrPi α ∧ D.model.TwoPiThreeData α (1890 * 3) (1890 * 5) (1890 * 7) ∧
-    (∃ i j : Fin 3, i ≠ j ∧ D.target.oppLen i = D.target.oppLen j) ∧
-    (¬ ∀ i j : Fin 3, D.target.oppLen i = D.target.oppLen j) := by
-  refine ⟨α_irr, data, ⟨0, 1, by decide, by rw [t_opp0, t_opp1]⟩, ?_⟩
-  intro h
-  have := h 0 2
-  rw [t_opp0, t_opp2] at this
-  norm_num at this
-
-open Erdos634.Draft.G3CIsoControl in
-/-- Negative control: dropping primality refutes the statement. -/
-theorem thmIso_unrestricted_primeFree_refuted :
-    ¬ (∀ (N : ℕ) (D : CongruentDissection N) (α a b c : ℝ), IrrPi α →
-        D.model.TwoPiThreeData α a b c →
-        (∃ i j : Fin 3, i ≠ j ∧ D.target.oppLen i = D.target.oppLen j) →
-        (¬ ∀ i j : Fin 3, D.target.oppLen i = D.target.oppLen j) → False) := by
-  intro h
-  obtain ⟨h1, h2, h3, h4⟩ := control_hypotheses
-  exact h _ D α _ _ _ h1 h2 h3 h4
-
-theorem control_N_not_prime : ¬ Nat.Prime 2673 := by norm_num
+/-! ## Controls: moved (internal notes cut, 2026-12-10) to `Erdos634.Draft.ISUMainControls`, same namespace and names:
+`control_hypotheses`, `thmIso_unrestricted_primeFree_refuted`, `control_N_not_prime` (they need the 2673-tiling). -/
 
 end Erdos634.Draft.ISUMain
 
 #print axioms Erdos634.Draft.ISUMain.thmIso_unrestricted
 #print axioms Erdos634.Draft.ISUMain.thmIso_unrestricted_angles
 #print axioms Erdos634.Draft.ISUMain.thmIso_unrestricted_statement
-#print axioms Erdos634.Draft.ISUMain.thmIso_unrestricted_primeFree_refuted
 #print axioms Erdos634.Draft.ISUMain.angleAt_eq_of_oppLen_eq

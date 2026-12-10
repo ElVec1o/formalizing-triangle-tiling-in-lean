@@ -1,7 +1,7 @@
 -- Draft/LaczFormalIVcIrrWit.lean -- NON-VACUITY (tile data) of `ivc_final_ge5` / `caseIVc_concl`: the tile (a, b, c) = (1, 3, sqrt 7), gamma = pi/3 at the vertex between a and b,
 -- carried by the two-triangle parallelogram `pTiling 3 (1/2) (sqrt3/2)` (M = 4).  PROVED here: gamma = pi/3, a, b commensurable, c not commensurable with a, alpha/pi IRRATIONAL
 -- (via `ivc_rat_alpha`: rational alpha would force alpha in {pi/6, pi/2}, i.e. sin alpha/sin beta in {1/2, 2}, but it is a/b = 1/3), and caseIVc_small gives Concl1.
--- NOTE, UNAUDITED.  This witnesses every hypothesis of `ivc_final_ge5` EXCEPT `5 <= M`.  The M = 6 tiling is NOT constructed in Lean: Laczkovich's own construction (Sect. 2, (vi)) gives it by hand
+-- NOTE, internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes); no outside check.  This witnesses every hypothesis of `ivc_final_ge5` EXCEPT `5 <= M`.  The M = 6 tiling is constructed in `IVcHexWit` (updated 2026-11-14; it was not constructed in this file): Laczkovich's own construction (Sect. 2, (vi)) gives it by hand
 -- (centrally symmetric equiangular hexagon with sides 1,3,3,1,3,3 = three parallelograms (1,3),(3,1),(3,3); the (3,3) rhombus is 3 cells (1,3); 10 tiles), so the branch is NOT vacuous.
 -- Credit: Laczkovich (DCG 48 (2012), Sect. 2 (vi), 8.3), Beeson-Zhang.
 import Erdos634.Draft.LaczFormalThm21Partial3

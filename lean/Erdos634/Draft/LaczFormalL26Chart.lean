@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalL26Trap
 /-!
 # Laczkovich Theorem 2.4, fourth triple: the five tiles and the trapezoid in the chart
 
-NOTE, UNAUDITED.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94), Beeson, Beeson-Zhang, Zhang.
+NOTE, internal reading audit 2026-11-14, SOUND WITH GAPS (work items internal notes and fbg_Nov_part16_2026-11-14); axioms from Oct logs, not re-run 2026-11-14; no outside check.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94), Beeson, Beeson-Zhang, Zhang.
 
 Chart `(0; w₁, d₁)` with `|w₁| = |d₁| = u = R.c/(a₀ b₀)` (`b₀ = 1 - a₀²`) and `⟨w₁, d₁⟩ = u² (2 - a₀²)/2`.
 `tile_ok`: a coordinate triangle whose three chart squared sides are `k²` times those of `Δ` is a rational similar tile.

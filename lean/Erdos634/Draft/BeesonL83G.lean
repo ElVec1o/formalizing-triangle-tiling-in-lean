@@ -5,9 +5,9 @@ import Erdos634.Draft.BeesonL83F
 
 NOTE, UNAUDITED.  Credit: Michael Beeson (1206.1974 v7, Def. 6.1, Lemma 7.2 (i)), Beeson-Rosu, Zhang, Laczkovich, Paliy.  Formalization debt, not progress on the /goal outcomes.
 
-Statement (a variant of `LinkOfMismatch'`, NOT replacing it): at an INTERIOR vertex `Q` of the target, with a fan `F`, adjacent sectors `y` (ending at the ray) and `z` (starting at the ray) of tiles that have a VERTEX at `Q`,
+Statement (a variant of `BeesonL80.LinkOfMismatch'` (BeesonL80A, not in this file's import closure), NOT replacing it): at an INTERIOR vertex `Q` of the target, with a fan `F`, adjacent sectors `y` (ending at the ray) and `z` (starting at the ray) of tiles that have a VERTEX at `Q`,
 `Par (F.p z) (F.q y)`, and exactly one of the two ray edges of length `c = sideLen D 2`, `NoRelation D`, and the ray left-maximal (`hLM`), there is `R` with `LinkCPrint Q R`.
-Extra hypotheses compared with `LinkOfMismatch'`: `Q` interior, `y`, `z` have a vertex at `Q` (not a straight sector), `hLM`.  See `NOTES.md` for why each is needed.
+Extra hypotheses compared with `BeesonL80.LinkOfMismatch'` (BeesonL80A): `Q` interior, `y`, `z` have a vertex at `Q` (not a straight sector), `hLM`.  See `NOTES.md` for why each is needed.
 -/
 
 open Erdos634.Geometry Erdos634.Draft.LaczFormal.Graph Erdos634.Draft.BeesonL82 Erdos634.EdgeWordConversion Erdos634.Draft.BeesonFan9

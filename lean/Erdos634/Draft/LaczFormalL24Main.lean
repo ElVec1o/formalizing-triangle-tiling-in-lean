@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalL24Disj
 /-!
 # Laczkovich Theorem 2.4, first triple `(α, α, π - 2α)`: the similarity part and the assembly
 
-NOTE, UNAUDITED.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94, Theorem 2.4, Fig. 4), Beeson,
+NOTE, internal reading audit 2026-11-14, SOUND WITH GAPS (work items internal notes and fbg_Nov_part16_2026-11-14); axioms from Oct logs, not re-run 2026-11-14; no outside check.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94, Theorem 2.4, Fig. 4), Beeson,
 Beeson-Zhang, Zhang.
 
 `Δ` is a rational triangle with `a = a₀ c`, `b = (1 - a₀²) c` (`a₀ = 2 sin(α/2) ∈ (0,1)`, `c = |Δ₀Δ₁|`).
@@ -287,7 +287,11 @@ theorem q1_EC (a0 c : ℚ) (ha : 0 < a0) :
 `β = (π - 3α)/2`, `γ = (π + α)/2`, in the form of the side ratios `a/c = 2 sin(α/2)`,
 `b/c = 1 - 4 sin²(α/2)`).  Then the explicit isosceles triangle `T = G B E` (`|BG| = |BE|`,
 angle `α` at `G`) is the union of finitely many congruent triangles, each similar to `Δ`
-(model `scaleTri (1/q) Δ`): a `CongruentRegionDissection` of `T`. -/
+(model `scaleTri (1/q) Δ`): a `CongruentRegionDissection` of `T`.
+This statement alone is Laczkovich Theorem 2.4 for the FIRST triple only, in side form (not the angle
+form); triple 4 for `N(a₀) > 0` is `BeesonCor5.thm24_fourth`.  The angle form and all five triples are
+stated in `LaczFormalL28All.thm24_all_triples` and `LaczFormalL35Print.thm24_printed` (statement-level
+match read 2026-11-14, internal notes). -/
 theorem thm24_first (R : RTri) (a0 : ℚ) (ha0q : 0 < a0) (ha1q : a0 < 1)
     (hA : R.a = a0 * R.c) (hB : R.b = (1 - a0 ^ 2) * R.c) :
     ∃ (T : Tri) (q : ℕ) (hq : 0 < q) (M : ℕ)

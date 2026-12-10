@@ -1,7 +1,8 @@
 -- Draft/LaczFormalThm21AssemblyWit.lean -- NON-VACUITY of the assembly (LaczFormalThm21Assembly): on the real regular tiling `rTilingSqrt3` (30-60-90 rectangle, PolyTiling 2 4,
 -- RegularPQ, gamma = pi/2) the hypotheses of `thm21_partial4` hold (it is not in IIc, as gamma = pi/2 is not < pi/2) and Thm21Concl is obtained through the assembly,
--- also via `theorem21_of_IIc`'s case split (the branch taken is `thm21_partial4`).  This witnesses the unconditional branch only; the hypothesis `IIcClaim` is NOT witnessed
--- (its class IIc has no known instance: see WITNESS_IIC_2026-10-22.md).
+-- also via `theorem21_of_IIc`'s case split (the branch taken is `thm21_partial4`).  This file witnesses the unconditional branch only.  The class IIc has instances in both halves:
+-- alpha = beta (`IsoWit`, regular octagon, `IsoWitM.iic_iso_claim_octagon`) and alpha != beta (`GenWit`, 204-tile octagon, `GenWitK.genTiling_thm21`)
+-- (fbg_Nov_part13_2026-11-14; Lean and axioms not re-run in that reading, the 204-row table re-checked in awk, fbg_Nov_part14_2026-11-14).
 -- NOTE, UNAUDITED.  Credit: Laczkovich (DCG 48 (2012)), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalThm21Assembly
 import Erdos634.Draft.LaczFormalRGCaseVWit

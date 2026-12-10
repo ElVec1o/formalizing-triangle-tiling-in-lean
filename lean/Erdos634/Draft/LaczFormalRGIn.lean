@@ -1,5 +1,5 @@
 -- Draft/LaczFormalRGIn.lean -- S3 of PLAN_THM21: port of LaczFormalGraphIn to `RegionDissection` (dissection-dependent declarations only; the rest is used
--- from the original module).  UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Sect. 4), Beeson, Beeson-Zhang; port of the project's LaczFormalGraphIn.
+-- from the original module).  Internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes for lines 1-110; work item internal notes for the items named there, lines 100-326; consumed bodies listed in G-NOV8-1 not read); no outside check.  Credit: Laczkovich (DCG 48 (2012), Sect. 4), Beeson, Beeson-Zhang; port of the project's LaczFormalGraphIn.
 import Erdos634.Draft.LaczFormalRGFour
 import Erdos634.Draft.LaczFormalGraphIn
 import Erdos634.Draft.LaczFormalRGCondE
@@ -165,9 +165,10 @@ theorem straight_unique {D : RegionDissection N} {V : Plane} {κ : Type} [Fintyp
   linarith
 
 
-/-- A corner sector is determined by its starting ray (two corners with the same starting ray overlap). -/
+/-- A corner sector is determined by its starting ray (two corners with the same starting ray overlap).
+(2026-11-24, gap G-NOV17-4: the unused hypotheses `0 < crs (F.p x) (F.q x)` and `0 < crs (F.p y) (F.q y)` were dropped from the statement.) -/
 theorem corner_start_unique {D : RegionDissection N} {V : Plane} {κ : Type} [Fintype κ] (F : ExtFan D V κ) {x y : AtV D V}
-    (hx : 0 < crs (F.p x) (F.q x)) (hy : 0 < crs (F.p y) (F.q y)) (hpar : Par (F.p x) (F.p y)) : x = y := by
+    (hpar : Par (F.p x) (F.p y)) : x = y := by
   classical
   by_contra hne
   obtain ⟨δx, hδx, Hx⟩ := plus_ray_int (F.hok x)
@@ -255,7 +256,7 @@ theorem left_right_contra (D : CongruentRegionDissection N) {H : Plane} {κ : Ty
     have := par_neg h1
     rwa [neg2_neg2] at this
   have h3 : Par (F.p a') (F.p b) := hpa'.trans (h2.trans hpb.symm)
-  have hab : a' = b := corner_start_unique F hca' hcb h3
+  have hab : a' = b := corner_start_unique F h3
   subst hab
   exact hnb hna'
 

@@ -1,5 +1,5 @@
 -- Draft/FluxCRow5Complete.lean — closes E7b, E8 and the two irrationality closings of Theorem E
--- (internal working notes §4, "E7b" / "E8" / "2π/3 conclusion" / "π/3 conclusion"),
+-- (`internal working notes` §4, "E7b" / "E8" / "2π/3 conclusion" / "π/3 conclusion"),
 -- composing with the EXISTING `Row5.theoremE_twoPiThree` / `Row5.theoremE_sixty`
 -- (`Draft/FluxCRow5.lean`, NOT edited here).  NOT imported into `All.lean`.
 --
@@ -14,7 +14,7 @@
 --   because the EDGE-LEVEL bridge — "this Σε is literally the sum of the model's `w₁`-signs over the
 --   tile boundary, and an edge with the wrong sign cannot lie on ∂ABC" — needs the flux functional
 --   promoted to a real oriented placement (AUDIT.md §7 (L1); PAPER_MAP's `lem:value` blocker, still
---   open; not attempted here, per the F-4 lesson in the project notes against promising one build unlocks a
+--   open; not attempted here, per the F-4 lesson in internal working notes against promising one build unlocks a
 --   consumer).  So the final `sixty_forces_le_three` theorem below takes "no `c`-edge on `∂ABC`"
 --   (formalized as `r = 0` in the side decomposition) as an EXPLICIT hypothesis `hr0`, named plainly
 --   as not derived from a real dissection here.

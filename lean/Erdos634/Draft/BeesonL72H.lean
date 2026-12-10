@@ -3,12 +3,12 @@ import Erdos634.Draft.BeesonL72D
 /-!
 # Beeson 1206.1974 v7, Lemma 7.2: two distinct sectors of a fan cannot start on the same ray, nor end on the same ray
 
-NOTE, UNAUDITED.  Credit: Michael Beeson (1206.1974 v7, Lemma 7.2), Laczkovich (DCG 48 (2012)), Beeson-Rosu, Zhang, Paliy.
+NOTE, internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes); no outside check.  Credit: Michael Beeson (1206.1974 v7, Lemma 7.2), Laczkovich (DCG 48 (2012)), Beeson-Rosu, Zhang, Paliy.
 Formalization debt, not progress on the /goal outcomes.
 
-`plus_ray_int`: just after the start ray `p` of an admissible sector one is in its open cone.  `same_start_unique`, `same_end_unique`: if two sectors of a family with
+`plus_ray_int`: just after the start ray `p` of an admissible sector one is in its open cone (this duplicates `Graph.plus_ray_int`, LaczFormalGraphWalk:94, with the same statement; harmless).  `same_start_unique`, `same_end_unique`: if two sectors of a family with
 pairwise disjoint open cones have start rays (resp. end rays) positively parallel, they are the same sector.  This is the "unique sector adjacent to a ray on a
-given side" used to identify the supported tile `Delta1'` of `P'Q` with the extension tile `E` of `PQ` in the in-degree argument (see PROGRESS_L71.md).
+given side" used to identify the supported tile `Delta1'` of `P'Q` with the extension tile `E` of `PQ` in the in-degree argument (see internal notes).
 -/
 
 open Erdos634.Geometry Erdos634.Draft.LaczFormal.Graph

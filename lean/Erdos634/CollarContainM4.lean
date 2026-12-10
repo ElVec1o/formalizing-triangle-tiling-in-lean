@@ -22,7 +22,7 @@ open Erdos634.DissectionMap
 
 /-- **`Δ_4`**: the base-β target at scale `4`, vertices `(0,0)`, `(352,0)`, `(176,48√15)` (matching
 `Δ_2 = Tiling44Bridge.dissection`'s own target at double the scale, per the hand-derivation in
-internal working notes's 2026-09-05 entries: `Δ_m` has vertices `(0,0),(88m,0),(44m,12√15·m)`). -/
+`internal working notes`'s 2026-09-05 entries: `Δ_m` has vertices `(0,0),(88m,0),(44m,12√15·m)`). -/
 noncomputable def delta4 : Tri := mkTri 0 0 352 0 176 (48 * Real.sqrt 15)
   (by
     show (352 - 0) * (48 * Real.sqrt 15 - 0) - (176 - 0) * (0 - 0) ≠ 0

@@ -1,4 +1,4 @@
--- Draft/AllLaczThm1NC3.lean -- aggregator for Laczkovich Combinatorica 10 (1990) Theorem 1 for NON-CONVEX simple polygons (internal working notes, V12).
+-- Draft/AllLaczThm1NC3.lean -- aggregator for Laczkovich Combinatorica 10 (1990) Theorem 1 for NON-CONVEX simple polygons (internal notes, V12).
 --   NC3A-D  pre: GoodP (region minus finite sets preconnected), ear/diagonal induction over loopRegion (edges kept in the region).
 --   NC3E-F  frontier (loopRegion P) = edge set (wind_jump + winding dichotomy).
 --   NC3G-I  vert: frontier straight at a non-tile-vertex; proper corner forces a tile vertex.

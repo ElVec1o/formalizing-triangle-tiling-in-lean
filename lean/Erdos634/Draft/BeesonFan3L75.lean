@@ -12,7 +12,7 @@ That is not needed: if `q = r = 0` then `lambda = p a` and `py = 0` (equation (1
 `side_walk_congruent` (the counts `p, q, r`) the Case 1 conclusion (`x > 0`, `z > 0`, and no relation `j = u a + v b`) holds for a real
 `CongruentDissection` (`l75_case1_real`), given `a = x lambda + y`, `b = z lambda + w` (`mem_adjoin_quad` turns the `Q(lambda)`
 membership of `l74_full` into this form).  Case 2 (`x y = 0`) is NOT here: its printed argument does use that `AB` is not made only of `a`
-edges (the tile at `B`), which needs the corner-tile edge type; see PROGRESS_FAN.md.
+edges (the tile at `B`), which needs the corner-tile edge type; see internal notes.
 PRINTED GAP: the expansion of `a^2 + b^2` is printed as `(x lambda + z)^2 + (y lambda + w)^2 = (x^2 + z^2) N/2 + 2(xy + zw) lambda`, which has
 the wrong pairing of `x,y,z,w` and drops the rational constant `y^2 + w^2`; the conclusion `xy + zw = 0` is still right (done here
 correctly).

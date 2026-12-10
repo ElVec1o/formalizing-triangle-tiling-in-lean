@@ -1,7 +1,7 @@
 import Erdos634.Draft.BeesonL78A
 
 /-!
-# Beeson 1206.1974 v7, Lemma 7.5 (i): the package `Lemma75iInputs'''` (only `BoundaryAnalogue` open)
+# Beeson 1206.1974 v7, Lemma 7.5 (i): the package `Lemma75iInputs'''` (`BoundaryAnalogue` discharged in `BeesonL86E`)
 
 NOTE, UNAUDITED.  Credit: Michael Beeson (1206.1974 v7, Lemma 7.5, Thm 7.8, Cor 7.9), Beeson-Rosu, Zhang, Laczkovich, Paliy.
 Formalization debt, not progress on the /goal outcomes.
@@ -9,9 +9,9 @@ Formalization debt, not progress on the /goal outcomes.
 `Lemma75iInputs'''` is `Lemma75iInputs''` with the `hb` conjunct removed.  `hb` is derived by `BeesonL78.hb_of_apex`; its extra inputs
 (`mA 1 = mA 0 + mA 2`, `tA 1 = 2 mA 2`, non-rationality of `mA 2 / mA 0`) are DERIVED from the hypotheses already in the package
 (right angle at model vertex 1, isosceles target, `tA 0 = mA 0`, `IrrPi (mA 2)`), so NO new irrationality hypothesis is added beyond `IrrPi`.
-The only OPEN conjunct is `BoundaryAnalogue D (sideLen D 2)`.  Its content: `LinkOfMismatch` at a boundary vertex (maximal run of `c` edges; far partition
+`BoundaryAnalogue` is discharged in `BeesonL86E.lemma75iInputs'''_proved`; this file defines the package and the reductions.  The conjunct `BoundaryAnalogue D (sideLen D 2)` has content: `LinkOfMismatch` at a boundary vertex (maximal run of `c` edges; far partition
 has an edge starting at Q; `LinkC'` clauses for QR and left-maximality), `h_i` (Lemma 7.2 (i)), no `LinkC'` witness, and the printed gap in Cor 7.3.
-Witness (added 2026-10-24, internal working notes; the earlier claim here that none is known was WRONG): `BeesonL88C.witness_instance`, a real tiling with N = 10, `lam = sqrt 5`, irrational alpha with isosceles target, satisfies every hypothesis of this package.
+Witness (added 2026-10-24, internal notes; the earlier claim here that none is known was WRONG): `BeesonL88C.witness_instance`, a real tiling with N = 10, `lam = sqrt 5`, irrational alpha with isosceles target, satisfies every hypothesis of this package.
 -/
 
 open Erdos634.Geometry Erdos634.BeesonMap22a Erdos634.BeesonFan4 Erdos634.EdgeWordConversion Erdos634.Draft.BeesonFan9 Erdos634.SideWall

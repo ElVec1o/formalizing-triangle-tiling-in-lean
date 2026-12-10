@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalL26Geo
 /-!
 # Laczkovich Theorem 2.4, fourth triple: utilities
 
-NOTE, UNAUDITED.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94), Beeson, Beeson-Zhang, Zhang.
+NOTE, internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes); no outside check.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94), Beeson, Beeson-Zhang, Zhang.
 
 * `carrier_eq_dets`: the carrier of a positively oriented coordinate triangle is given by three determinant inequalities;
 * `disj_biUnion`, `ratSimDiss_iUnion`: finite unions of closed, pairwise interior-disjoint rational similar dissections.

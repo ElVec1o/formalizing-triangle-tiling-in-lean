@@ -3,7 +3,7 @@ import Erdos634.Draft.BeesonMap36d
 import Erdos634.Draft.BeesonMap36g
 
 /-!
-# Beeson 1206.1974 v7, Theorem 7.6: the ANGLE clauses, corrected (batch internal working notes, row BM-T76)
+# Beeson 1206.1974 v7, Theorem 7.6: the ANGLE clauses, corrected (batch internal notes, row BM-T76)
 
 NOTE, UNAUDITED.  2026-10-24.  Credit: Michael Beeson (1206.1974 v7 Thm 7.6, Lemma 4.3, 7.4), Beeson-Rosu, Laczkovich,
 Zhang, Paliy.  Formalization debt, not progress on the /goal outcomes.

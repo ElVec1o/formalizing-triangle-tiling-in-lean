@@ -18,10 +18,11 @@
 --   (from `k²=b`, `IsCoprime a b`) — and `NonIntegrality.k_not_dvd` (cited, VERIFIED) — gives `False`.
 --   This is `iso_arith_core` from the file's own Lean sketch.
 --
--- NOT done here (named blocker, per the file's own note): Lemma CF itself — deriving `k ∣ (c−a−b)`
--- and `bN = k²(a+2b)` from a REAL `CongruentDissection` via the `2π/3`-tile's flux functional Φ_f —
--- needs the `f_α`/`f_β` grid for the `2π/3` angle group; the Draft/Flux* layer built here covers the
--- `3α+2β=π` base-β grid, not this one.  So `iso_arith_core`'s hypotheses have no real-tiling witness
+-- Lemma CF's closed forms are `Row9.lemmaCF_alpha/_beta` (FluxE2Pi3Row9; the grid is `Tri.gridTriData_flux_pm`
+-- in FluxE2Pi3Boundary); what is still not built is the bridge from these real closed forms to the integer
+-- hypotheses `b N = k^2 (a + 2b)`, `k M = c - a - b` (prop:rationality, Lemma P Bezout step).  (Updated
+-- 2026-11-14; this replaces the earlier "NOT done here" paragraph, which said the `f_α`/`f_β` grid for the
+-- `2π/3` angle group was not built.)  So `iso_arith_core`'s hypotheses have no real-tiling witness
 -- in the corpus.  (CORRECTION 2026-10-01, audit finding F-17: an earlier version of this header cited a
 -- witness file `Draft/FluxERow9ArithWitness.lean`, which does NOT exist, and described N=33 on (5,3,7),
 -- k=3 as witnessing the arithmetic hypotheses — it cannot: k²=9≠b=3 and k·M=−1 has no integer M. The

@@ -5,7 +5,8 @@
 --   `ivc_rat_tile`      : alpha in {pi/6, pi/3, pi/2}, law of sines, c not a rational multiple of a  ==>  (alpha = pi/2, a = 2b, c = sqrt 3 b) or (alpha = pi/6, b = 2a, c = sqrt 3 a).
 --   `ivc_rat_witness`   : the (alpha = pi/2) hypotheses are satisfied by (a, b, c) = (2, 1, sqrt 3)  (c/a = sqrt3/2 irrational); non-vacuous.
 --   `ivc_rat_pi3_control`: alpha = pi/3 is excluded (a = b = c would make c = 1 * a).
--- NOT formalized (named, hand proof in PROGRESS 2026-10-22): the printed gap at 'U1 cannot be the vertex of a triangle Q1 ... V(Q1) or W(Q1) would be a point of XY'.
+-- (Updated 2026-11-14: formalized in IVcRatB7-B9; the paragraph below was written when it was not.)
+-- Formerly "NOT formalized" (named, hand proof in internal notes 2026-10-22): the printed gap at 'U1 cannot be the vertex of a triangle Q1 ... V(Q1) or W(Q1) would be a point of XY'.
 --   Hand proof: R1 has angle pi/3 at X, so 2pi/3 at U1 (adjacent angles of a parallelogram along XU1); the remaining angle at U1 is pi/3, and a regular
 --   triangle Q1 at U1 fills it, so one side U1U1' of Q1 lies along XY, with U1' in XY (convexity). If U1 = V(Q1) it is on bd A (V is interior); else U1 lies on
 --   the side opposite V; either that side lies on XY (W in XY) or V is U1' in XY. Both contradict V, W interior.

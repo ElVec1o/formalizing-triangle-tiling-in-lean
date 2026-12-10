@@ -3,7 +3,7 @@
 --                       `(cnt (sigma 1) + cnt (sigma 2))` is even (Laczkovich `ga_head_out_loc` on `relabel D sigma`).
 --   * `ga_indeg_wrap` : in-degree <= 1 (Laczkovich `ga_indegree`).
 --   * `weighted_contra`: sum (out - in) = 0 against the pointwise bound out - in >= - s(v) with one strict vertex.
--- PRINTED GAP recorded (see PROGRESS): the printed Lemma 10.4 asserts in-degree 0 at stars; the printed reason fails for a single interior star (4,2,1) = (3,1,0)+(1,1,1).  Here the stars are handled by weights, not by that claim.
+-- PRINTED GAP recorded (see internal notes): the printed Lemma 10.4 asserts in-degree 0 at stars; the printed reason fails for a single interior star (4,2,1) = (3,1,0)+(1,1,1).  Here the stars are handled by weights, not by that claim.
 -- NOTE, UNAUDITED.  Credit: Beeson (arXiv 1206.1974v7, Lemmas 10.2-10.6), Laczkovich (DCG 48 (2012), Sect. 4: Gamma_a, in-degree, heads), Beeson-Zhang.
 import Erdos634.Draft.LaczFormalBZL7h1
 import Erdos634.Draft.LaczFormalRGRelabel

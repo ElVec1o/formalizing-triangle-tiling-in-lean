@@ -6,7 +6,8 @@ import Erdos634.Draft.BeesonT14Gen
 `split_ca`: every integer tile with `a^2 + c b = c^2` is `(g s t, g (s^2 - t^2), g s^2)`.
 `beeson_thm14`: the triangle with sides `j c^2`, `j b (b + 2 c)`, `j c (b + c)` is tiled by
 `3 (j c)^2 + (j b)^2 + (j a)^2 + 2 r (j a)` copies of the tile `(a,b,c)` whenever `(j a + r) a = j c b`, `r > 0`.
-Credit Beeson (arXiv 1206.2229), Beeson-Zhang, Zhang (arXiv 2512.22696), Laczkovich.  UNAUDITED.
+Credit Beeson (arXiv 1206.2229), Beeson-Zhang, Zhang (arXiv 2512.22696), Laczkovich.  UNAUDITED (reading audit of the parts read, 2026-11-14: SOUND WITH GAPS, internal notes; unread parts listed there, G-U6c3-2).
+`beeson_thm14` is the PARAMETRIC form of Beeson Thm 14 (`j` free, `(j a + r) a = j c b`); the printed instance is `j = lcm(a,c)/c` (the specialization is not in this file; G-U6c3-3).
 -/
 
 namespace Erdos634.BeesonT14General

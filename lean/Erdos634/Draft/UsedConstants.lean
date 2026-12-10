@@ -3,7 +3,7 @@ import Lean
 /-!
 # UsedConstants (NOTE/UNAUDITED)
 
-VERIFIED-program tool (design note: internal working notes).
+VERIFIED-program tool (design note: `internal working notes`).
 `#used_closure Name` computes the transitive closure of constants occurring in the statement type
 and in the value (proof term / definition body) of `Name`, descending only into constants whose
 defining module starts with `Erdos634` (or that live in the current file), and prints the project

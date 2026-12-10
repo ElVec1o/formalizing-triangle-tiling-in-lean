@@ -1,6 +1,6 @@
 -- Draft/LaczFormalRGCorner.lean -- S4 of PLAN_THM21: the fan at a CORNER of the polygon: the tiles at the corner form a chain `c 1, .., c n` between the two virtual sectors, the first starts along the
 -- outgoing edge and the last ends along the incoming edge; inner rays are starts of maximal segments (the target cone contains no line).
--- UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Sect. 4, proof of Lemma 4.3 (iii) and Lemma 9.1), Beeson, Beeson-Zhang.
+-- Internal reading audit 2026-11-14, SOUND WITH GAPS (work items internal notes for lines 1-150, fbg_Nov_part12_2026-11-14 for lines 1-185, fbg_Nov_part15_2026-11-14 for the whole file; Lean not re-run; consumed bodies listed in G-NOV8-1 not read); no outside check.  Credit: Laczkovich (DCG 48 (2012), Sect. 4, proof of Lemma 4.3 (iii) and Lemma 9.1), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalRGChain
 import Erdos634.Draft.LaczFormalRGBdy5
 
@@ -167,7 +167,8 @@ theorem chain_sum {D : RegionDissection N} {V : Plane} (c : ℕ → AtV D V)
 
 set_option maxHeartbeats 3200000 in
 /-- **Every angle of the polygon is `π/2`** (`γ = π/2`, regular corner counts): at a polygon vertex the corner angles sum to the polygon angle, and `(c + r)(π/2)` with
-`0 < c + r < 2` forces `c + r = 1`.  (No irrationality hypothesis.) -/
+`0 < c + r < 2` forces `c + r = 1`.  (No irrationality hypothesis.)
+The regular counts `hregc` are a hypothesis here; the printed Sect. 9 opening sentence derives the `π/2` angles without stating this step. -/
 theorem polygon_angle_pi2 (D : CongruentRegionDissection N) [HasFansC D.toRegionDissection] (idx : Fin N → Equiv.Perm (Fin 3))
     (hidxA : ∀ i v, D.model.angleAt (idx i v) = (D.tile i).angleAt v) (hγ : D.model.angleAt 2 = Real.pi / 2)
     (hregc : ∀ X, cnt D idx X 0 = cnt D idx X 1) (P : ConvPoly M) (hreg : D.region = P.carrier) (k : Fin M) :

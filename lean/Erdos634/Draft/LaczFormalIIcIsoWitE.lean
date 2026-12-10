@@ -1,5 +1,5 @@
 -- Draft/LaczFormalIIcIsoWitE.lean -- NON-VACUITY witness for `IIcIsoCore`, step E: the labelling `idx = id`, `CaseC` data (hidx, hidxA, hregc), corner counts (1,1,0) at the polygon vertices.
--- NOTE, UNAUDITED.  Credit: Laczkovich (DCG 48 (2012)), Beeson, Beeson-Zhang.
+-- NOTE, internal reading audit 2026-11-14 (read line by line), SOUND WITH GAPS (work item internal notes); Lean not re-run; no outside check.  Credit: Laczkovich (DCG 48 (2012)), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalIIcIsoWitD
 import Erdos634.Draft.LaczFormalIIcIsoK
 

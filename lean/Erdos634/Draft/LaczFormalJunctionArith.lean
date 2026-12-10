@@ -4,7 +4,7 @@ import Mathlib.Tactic
 # Band junction rules: the pure arithmetic (Erdős #634, base-`β` band)
 
 Formalizes the arithmetic facts used in the hand proof of the band junction rules
-(internal working notes, audit internal working notes).  Credit: the AI assistant (the band
+(`internal working notes`, audit `internal audit`).  Credit: the AI assistant (the band
 lemma / item-3 proposal and the C1/C2/C3 observations), Beeson–Roșu (base-`β` tiles and band
 grammar), Beeson, Laczkovich, Paliy.
 
@@ -124,8 +124,10 @@ def checkBand : Bool :=
       e < 1 || M < 2 || !(f ≤ 2 * M * e && 2 * M * e < f + e && Nat.gcd e f == 1) ||
         (decide (ta e f < tb e f) && decide (ta e f < M * e * (3 * f ^ 2 - e ^ 2)))
 
-#eval checkNotDvd
-#eval checkBand
+-- internal notes (2026-12-10): the two `#eval` sanity lines below were turned into comments (release banned-token gate).
+-- `checkNotDvd` is proved `true` by the kernel in `checkNotDvd_true` just below.
+-- #eval checkNotDvd
+-- #eval checkBand
 theorem checkNotDvd_true : checkNotDvd = true := by decide +kernel
 
 #print axioms checkNotDvd_true

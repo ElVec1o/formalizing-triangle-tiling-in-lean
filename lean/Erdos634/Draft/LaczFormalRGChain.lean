@@ -1,7 +1,7 @@
 -- Draft/LaczFormalRGChain.lean -- S4 of PLAN_THM21: the chain core of the half-fan lemma without the line condition: a chain of corner tiles `c 1, .., c n` at a vertex `V`
 -- (consecutive tiles share a ray, inner rays are starts of maximal segments).  Either an edge of `Gamma_a` starts at `V`, or the arm of `c 1` and the arm of `c n` on the two outer rays
 -- are both `a` / both not `a` exactly when the number of non-`alpha` corners is even.
--- UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Lemmas 4.2, 4.5, 9.1 proofs), Beeson, Beeson-Zhang.
+-- Internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes, items named there; consumed bodies listed in G-NOV8-1 not read); no outside check.  Credit: Laczkovich (DCG 48 (2012), Lemmas 4.2, 4.5, 9.1 proofs), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalRGHalf
 
 open scoped Classical

@@ -1,5 +1,5 @@
 -- Draft/LaczFormalRG12GExcCapMain.lean -- Laczkovich (DCG 48 (2012)), Sect. 6.2, lemma L9 `exc_capacity`: the number of edges of Gamma_except arriving at an exceptional point `E` with no straight tile at `E` is at most `cnt gamma - cnt alpha`.
--- See `LaczFormalRG12GExcCap` for the route and the NAMED PRINT GAP (interior T-junction exceptional points).  NOTE, UNAUDITED.
+-- See `LaczFormalRG12GExcCap` for the route and the NAMED PRINT GAP (interior T-junction exceptional points) (closed for all exceptional points, straight tile or not, by LaczFormalIIcSharp4.exc_capacity_sharp: arrivals + cnt alpha <= cnt gamma).  NOTE, UNAUDITED.
 -- Credit: Laczkovich (DCG 48 (2012), Sect. 6.2), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalRG12GExcCap
 

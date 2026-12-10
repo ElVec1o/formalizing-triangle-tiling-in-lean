@@ -419,7 +419,7 @@ instances — `gb_left` etc. are literally this formula, unfolded and checked by
 
 Applied to a `b`-block (`L = b = f²−e²`, flanking sides `a = ef` and `c = f²`, the tile's other two
 sides), the two possible orientations give offsets `d = −e²/2` and `d = b + e²/2 = f² − e²/2`, and
-BOTH give the same apex height² `= e²(4f²−e²)/4` — the spike height of `SYNTHESIS_2026-09-13.md`
+BOTH give the same apex height² `= e²(4f²−e²)/4` — the spike height of `internal notes`
 §8, `e√D/2` with `D = 4f²−e²` (checked numerically at `N=83`, `(e,f)=(5,6)`: `d₁ = −12.5`,
 `h² = 743.75 = 25·119/4`, `D=119=4·36−25` ✓, matching work item `e2b8`'s Ramanujan seat exactly). -/
 

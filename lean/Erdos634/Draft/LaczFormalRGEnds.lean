@@ -1,5 +1,5 @@
 -- Draft/LaczFormalRGEnds.lean -- S3 of PLAN_THM21: port of LaczFormalGraphEnds to `RegionDissection` (dissection-dependent declarations only; the rest is used
--- from the original module).  UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Sect. 4), Beeson, Beeson-Zhang; port of the project's LaczFormalGraphEnds.
+-- from the original module).  Internal reading audit 2026-11-14, SOUND WITH GAPS (work items internal notes and internal notes, items named there; consumed bodies listed in G-NOV8-1 not read); no outside check.  Credit: Laczkovich (DCG 48 (2012), Sect. 4), Beeson, Beeson-Zhang; port of the project's LaczFormalGraphEnds.
 import Erdos634.Draft.LaczFormalRGWalk
 import Erdos634.Draft.LaczFormalGraphEnds
 

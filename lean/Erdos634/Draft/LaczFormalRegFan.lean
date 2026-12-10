@@ -11,10 +11,11 @@
 --  * Gamma_a edge from V along h_i (Laczkovich, Sect. 4): exactly one of the two first sides along h_i is a (u(l[i-1]) = 0 xor w(l[i]) = 0)
 --    and V is the START of a maximal segment, i.e. no ray h_j is opposite to h_i (sector sum = pi = n weight units).
 --  * Gamma_k edge (Sect. 8.1): both tiles at h_i have gamma at V and beta at the far end of the common side.
--- WHAT THIS IS NOT.  It is NOT linked to a real `CongruentDissection`: turning a geometric vertex of a tiling into such a fan (the
--- star of V, its cyclic order, the identification of "first sides" with the maximal-segment divisions) is the missing "lines of the
--- tiling" layer (work item internal working notes, batch 13).  The theorems below are therefore the
--- LOCAL halves only; no global statement (Lemma 8.1 (i)-(iii), Lemma 4.3 on a side of the polygon, Theorem 2.1) follows from them yet.
+-- WHAT THIS IS NOT (updated 2026-11-14).  The fan lemmas themselves are vertex-local: they are statements about a cyclic list of codes, not about a
+-- `CongruentDissection`.  Turning a geometric vertex of a tiling into such a fan (the star of V, its cyclic order, the identification of "first sides"
+-- with the maximal-segment divisions) was the missing "lines of the tiling" layer (work item internal working notes, batch 13);
+-- the link to a real dissection is now made by `LaczFormalGraphSideStep.side_step` and `LaczFormalRG4Side.side_step_all`, `edge_consec`
+-- (internal notes).  The theorems below are the LOCAL halves only.
 -- Verified by `decide +kernel` over all 6^k fans (k = 3, 6), every hypothesis exhibited by a witness and with negative controls.
 -- AUDITED 2026-10-26 (CH6 full read, no defect; was UNAUDITED).  Credit: Laczkovich (2012, Lemmas 4.2, 4.3, 8.1; 2020 for the vertex-count conventions), Beeson (graph Gamma_a, 'links';
 -- arXiv:1206.2229 Def. 4, Lemma 15), Beeson-Zhang (Gamma_a, Gamma_b, Gamma_c in arXiv:2604.01314).

@@ -28,7 +28,7 @@ divides `X+Y = 2c` and `Y−X = 2(b−a)`, forcing `3 ∣ c` or `p ∣ gcd(a,b)`
 `p = 2`, `v₂(b) ≥ 3` with the parity clause excluding `ω = ε−1`. That is the remaining debt, and
 until it is in Lean **`thm:spectrum` stays PROVED, not VERIFIED.**
 
-Numerically re-verified before formalizing (internal working notes, Rust): over all **138**
+Numerically re-verified before formalizing (`internal working notes`, Rust): over all **138**
 primitive non-equilateral triples with `a,b < 400` — the exact range `rem:zhang` cites — the
 conditions hold **iff** `e ∣ w`, with zero failures in either direction; and `(11,24,31)` with
 `N = 354` reproduces the paper's stated behaviour (integrality passes, parity fails).

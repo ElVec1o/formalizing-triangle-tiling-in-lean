@@ -1,6 +1,6 @@
 -- Draft/LaczFormalIIcWN95.lean -- Laczkovich (DCG 48 (2012), Sect. 6.3, p. 359), Lemma 6.2, R2: WHERE THE CHORD OF A CONCAVE VERTEX ENDS.
 -- Inputs: the chord `C k -> W` of `r2_chord_core` (WN94: open chord off the polygon, winding number 0 on it), `ExcInside` (all exceptional points are strictly inside the cycle: the printed "C1deg contains all exceptional
--- points", NAMED RESIDUE, not proved here) and the outermost property R1 (`r1_outermost_cycle`, WN84: every Gamma_kite vertex is a vertex of `C` or lies strictly inside).
+-- points", NAMED RESIDUE, not proved here (discharged in the unconditional chain: ExcInsideAll is proved by excInsideAll_proved, WN126; see iicNoKites_proved, WN127)) and the outermost property R1 (`r1_outermost_cycle`, WN84: every Gamma_kite vertex is a vertex of `C` or lies strictly inside).
 -- Conclusion (`r2_chord_end`): `W = C k'` is a vertex of the cycle, it is NOT straight and NOT concave (so convex, `0 < sigma * extAng k'`).
 -- Route: the end is a vertex of `kiteB` or an exceptional point (`gexc_end_cls`); a point of nonzero winding number cannot be the end of a chord of winding number 0 (`wind_const_segment`); so `W` is a vertex of `C`;
 -- if it were concave, the arrival direction (`gexc_arrive_dir` WN92) points into the interior wedge (`chord_arrival_wind_ne` WN93), where the winding number is `sigma <> 0`, but the chord has winding number 0.

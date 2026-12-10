@@ -1,5 +1,5 @@
 /-
-Draft/NSQMSetup.lean — work item FINISH, item NSQM (S5').  Copy of `RASetup.Row13.setup` that EXPORTS the integer `M` of
+Draft/NSQMSetup.lean — work item internal notes, item NSQM (S5').  Copy of `RASetup.Row13.setup` that EXPORTS the integer `M` of
 `Row13.boundary` (discarded in the original): `N = K M`, `K ≡ M ≡ N (mod 2)`, `M c (1+s) = X`.  UNAUDITED.  No sorry, no native_decide.
 -/
 import Erdos634.Draft.RASetup

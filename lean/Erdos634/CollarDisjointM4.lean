@@ -11,7 +11,7 @@ import Erdos634.Realizable
 
 Erdős #634. `thm:realize12`'s existence half needs `Δ_4` built as one flat `Dissection 176` from
 translated copies of `Tiling44Bridge.dissection` and `PgramTiling22`'s pieces
-(internal working notes's 2026-09-05 entries; `CollarGeometryM4.lean` confirmed the placement
+(`internal working notes`'s 2026-09-05 entries; `CollarGeometryM4.lean` confirmed the placement
 coordinates). The certificate needs, among other things, that every pair of the `176` pieces has
 disjoint interiors — most pairs (pieces from different "regions": the corner triangle, `Δ_2^apex`,
 each column) are separated by a straight line between the regions, the same
@@ -190,7 +190,7 @@ theorem piece_yBound {t : PgramTiling22.Tri} (ht : t ∈ PgramTiling22.tiles) (i
 
 A raw `PgramTiling22` piece is placed as a column piece by scaling ×2 about the origin, then
 translating: the bottom half of any column by a vector with `y = 0`, the top half by one with
-`y = 12√15` (per internal working notes's 2026-09-05 hand-derivation — the specific `x`-shift
+`y = 12√15` (per `internal working notes`'s 2026-09-05 hand-derivation — the specific `x`-shift
 varies with the column index, but never affects the `y`-bound). `scaledPiece_yBound` shows this
 places every piece's `y`-coordinate in `[0, 24√15]` regardless of which piece or which column, so
 one theorem (`column_piece_apex_disjoint`) gives disjointness from `Δ_2^apex` for all `88` column

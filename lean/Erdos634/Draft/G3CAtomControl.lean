@@ -1,4 +1,4 @@
--- Draft/G3CAtomControl.lean — G3C (work item FINISH, seat HILBERT). UNAUDITED. No sorry/native_decide/axioms.
+-- Draft/G3CAtomControl.lean — G3C (work item internal notes, seat HILBERT). UNAUDITED. No sorry/native_decide/axioms.
 -- REAL control for node S5 (`RAStatement`, R-A) and Row 13 joint witness: the certified 48-tiling of the
 -- isosceles ATOM A_4 at (e,f) = (1,2): target (legs 24, base 12; angles (alpha+beta, alpha+beta, alpha)) by the
 -- 3alpha+2beta tile (2,3,4) (cos alpha = 7/8, cos beta = 11/16).  N = 48 = b m^2 (b=3, m=4); not prime, so

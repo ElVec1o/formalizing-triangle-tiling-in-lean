@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalL22Strips
 /-!
 # Laczkovich Lemma 2.2 (iii) (chart form): the isosceles trapezoid with base angles `β`
 
-NOTE, UNAUDITED.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94, Lemma 2.2 (iii), Fig. 2), Beeson, Beeson-Zhang, Zhang.
+NOTE, internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes); no outside check.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94, Lemma 2.2 (iii), Fig. 2), Beeson, Beeson-Zhang, Zhang.
 
 Chart `(A, w, d)` with Gram data `|w| = W`, `|d| = D`, `⟨w, d⟩ = W D cos β`.  The isosceles trapezoid `ABCD`
 (`|BC| = |AD| = D`, angle `β` at `A` and `B`, `AB = W`, top side `DC = τ W`) is `trapSet τ` with

@@ -2,7 +2,7 @@
 -- `colG` replaces the weighted collinearity flag `col`: ray `i` has an opposite ray only if a block of consecutive corners starting at ray `i` has the type counts
 -- `(1,1,1)` or `(0,0,3)` (the only blocks of total angle `pi` when `alpha + beta = 2 gamma = 2 pi/3` and `a` is not a rational combination of `b, c`; proved in `RG4Arith.block_eq`).
 -- Decided by `decide +kernel` over all `6^6` fans, as the weighted checks of `LaczFormalRegFan`.
--- UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Lemma 8.1), Beeson, Beeson-Zhang.
+-- Internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes; the finite statements were re-decided in awk, Lean not re-run); no outside check.  Credit: Laczkovich (DCG 48 (2012), Lemma 8.1), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalRegFan
 
 namespace Erdos634.Draft.LaczFormal.RegFan

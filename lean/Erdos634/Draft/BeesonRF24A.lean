@@ -1,7 +1,7 @@
 import Mathlib
 
 /-!
-# Beeson, "Tilings of an isosceles triangle" (arXiv 1206.1974 v7), Theorem 11.18 repaired arithmetic (internal working notes, an earlier work stream)
+# Beeson, "Tilings of an isosceles triangle" (arXiv 1206.1974 v7), Theorem 11.18 repaired arithmetic (internal notes, the build)
 
 NOTE, UNAUDITED.  Credit: Michael Beeson (arXiv 1206.1974 v7, Lemmas 11.2, 11.11, 11.12, 11.13, 11.14, Theorem 11.18), Rosu, Zhang, Laczkovich, Paliy.
 Formalization debt, not progress on the /goal outcomes.

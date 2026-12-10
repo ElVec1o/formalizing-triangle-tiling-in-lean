@@ -4,7 +4,7 @@ import Erdos634.Draft.LaczFormalL24Wit
 /-!
 # Beeson's Theorem 23 in its valid range, and witnesses for the fourth triple of Laczkovich's Theorem 2.4
 
-NOTE, UNAUDITED.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94), Beeson (arXiv 1206.2229v4, Sect. 13.3,
+NOTE, UNAUDITED (reading audit of the parts read, 2026-11-14: SOUND WITH GAPS, internal notes; unread parts listed there, G-U6c3-2).  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94), Beeson (arXiv 1206.2229v4, Sect. 13.3,
 Theorem 23, Lemma 52), Beeson-Zhang, Zhang.
 
 Beeson, Theorem 23 (as printed): *Suppose `3α + 2β = π`, and let `ABC` be an isosceles triangle with base angles `α + β`.

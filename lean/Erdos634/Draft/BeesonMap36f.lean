@@ -85,7 +85,7 @@ theorem sumsq_of_ratmult {lam : ℝ} {N : ℕ} (hN : 0 < N) (hlam : 2 * lam ^ 2 
   obtain ⟨r, hr⟩ := hvS
   exact ⟨padicValNat q d - r, by omega⟩
 
-/-- Printed Lemma 7.5(i) for an irrational angle, in the position of `BeesonFan3.l74_full` (NOT proved; named hypothesis). -/
+/-- Printed Lemma 7.5(i) for an irrational angle, in the position of `BeesonFan3.l74_full` (proved: `BeesonL86.lemma75iStmt_proved`; in this file it is still only the statement). -/
 def Lemma75iStmt : Prop :=
   ∀ {N : ℕ} (D : CongruentDissection N) {lam : ℝ}, Irrational lam → 0 < lam → 2 * lam ^ 2 = N →
     sideLen D 0 ^ 2 + sideLen D 1 ^ 2 = sideLen D 2 ^ 2 → sideLen D 2 = 1 →

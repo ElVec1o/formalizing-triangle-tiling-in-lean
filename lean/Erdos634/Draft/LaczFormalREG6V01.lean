@@ -11,7 +11,7 @@ Print, case (v): `N = 2k >= 8`, each angle `alpha + beta`, sides `a_1..a_k, a_1.
 existential.  Here: `Concl5Lit C P x y rev` has `q = sin x / sin y` with the angles `x y` EXPLICIT parameters, the start vertex FIXED to `v 0`, and
 only the direction a parameter.  `theorem21_literal`: whenever `RegularPQ`, (i)-(iv),(vi)-(ix) as in the library, or (v) in this form for a
 rotated copy `P'` of the polygon (same carrier, same vertex set, same tiling `C`) and some `(x, y) = (angle0, angle1)` or `(angle1, angle0)`.
-Print note (internal working notes): the print writes `q^(k-1)` in the theorem and `q^k` in its proof; the theorem line is followed (V01c).
+Print note (PDFREAD_X3): the print writes `q^(k-1)` in the theorem and `q^k` in its proof; the theorem line is followed (V01c).
 Hypotheses witnessed: `RegularPQ` by every row of `thm21_branch_table` (instances from LaczFormal9z2).
 -/
 

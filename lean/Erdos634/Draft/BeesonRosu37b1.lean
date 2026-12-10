@@ -9,10 +9,10 @@ import Erdos634.Draft.SideRunGCornerMainB
 NOTE, UNAUDITED.  Credit: Michael Beeson and Rosu (arXiv 2607.23453 v2, Lemma 34, Lemma 30(D), Theorem 37), Beeson (arXiv 1206.2229
 v4), Laczkovich.  Formalization debt, not progress on the /goal outcomes.
 
-AUDIT WARNING 2026-10-22 (internal audit internal working notes): the existential conclusions of base_edges, leg_counts_thick (as used in thm37_no_a_edges_thick) are witnessed by (0,m,2m) / (0,0,k) by arithmetic alone, so the 'no a edge' claim is NOT in those statements; the tie to the chain's letters is only in the proofs. Do not cite them as geometry. The tied statement (counts = explicit sums of cA over the chain) is in BeesonRosu37c4a.counts_sums and the final theorem to come. base_counts (k<=z with the equation) is non-hollow; its (3,8,9)-(27,27,26) case agrees with the registry row NO_TILING (N=26).
+AUDIT WARNING 2026-10-22 (the AI assistant audit internal notes): the existential conclusions of base_edges, leg_counts_thick (as used in thm37_no_a_edges_thick) are witnessed by (0,m,2m) / (0,0,k) by arithmetic alone, so the 'no a edge' claim is NOT in those statements; the tie to the chain's letters is only in the proofs. Do not cite them as geometry. The tied statement (counts = explicit sums of cA over the chain) is in BeesonRosu37c4a.counts_sums and the final theorem to come. base_counts (k<=z with the equation) is non-hollow; its (3,8,9)-(27,27,26) case agrees with the registry row NO_TILING (N=26).
 
-STATEMENT MATCH (printed Lemma 34, as quoted in internal working notes and `paper_v2_outline.md`: "a side supports a run of
->= k consecutive c edges"; the v2 text itself is not in internal working notes, only v1, which has no Lemma 34).  The tile of Thm 37,
+STATEMENT MATCH (printed Lemma 34, as quoted in `internal working notes` and `paper_v2_outline.md`: "a side supports a run of
+>= k consecutive c edges"; the v2 text itself is not in `internal working notes`, only v1, which has no Lemma 34).  The tile of Thm 37,
 `(a,b,c) = (km, k^2-m^2, k^2)`, IS the base-beta tile `(ef, f^2-e^2, f^2)` with `e = m`, `f = k`; the isosceles-beta triangle
 `(beta, beta, 3 alpha)` with legs `k c = k^3` and base `m (b + 2c) = m (3k^2 - m^2)` IS `T_1(e, f)` (`SideRunGMain.thm_siderunall_T`).
 

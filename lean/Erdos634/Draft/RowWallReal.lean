@@ -4,7 +4,7 @@
 -- Imported by All.lean (All.lean line 420: import Erdos634.Draft.RowWallReal).
 --
 -- Build (scratch oleans; never .lake): Level2LemmaGReal olean in $S, then
---   Build only via the build script
+--   Build only via the build script <1|2|3> (never lake/lean directly; audit SL17, 2026-10-26).
 --
 -- LAYOUT.  §1 the `Λ₃` lattice `Λ(x,y) = A + x·w + y·v` (`w = P′ − A`, `v = c·uL`), its dual
 -- functionals `col` (constant on the row lines `L_j`) and `lev` (constant on the rows), and the

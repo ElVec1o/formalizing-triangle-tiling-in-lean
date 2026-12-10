@@ -3,7 +3,7 @@
 --   a, b commensurable, c not commensurable with a  ==>  Concl6 (centrally symmetric rational hexagon, (vi)).   (M <= 4 is `caseIVc_small`.)
 -- Route: the printed 'repeating the argument of IIIc' made explicit: the flux sign lemma is redone for gamma = pi/3 (`Tri.flux_cedge_ivc`, factor c - a - b), `ivc_flux_zero` gives Phi(A) = 0 for
 -- every anchor, every angle of A is pi/3 or 2pi/3 (`polygon_angle_pi3`), M <= 6 by angle sum, and the IIIc polygon lemmas (`poly5_kill`, `poly6_sym`, Lemma 7.2, which only see the polygon) finish.
--- NOTE, UNAUDITED.  Non-vacuity of the hypotheses: NAMED only (an irrational-alpha instance with M >= 5 is not exhibited; if none exists the branch is vacuous and the theorem still holds).
+-- NOTE, internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes, whole file; `ivc_final_ge5` is conditional on consumed `poly5_kill`, `poly6_sym`, `ivc_flux_zero`, read in fbg_Nov_part9_2026-11-14); no outside check.  Non-vacuity of the hypotheses: an irrational-alpha instance with M >= 5 is exhibited by `IVcHexWit` (M = 6; updated 2026-11-14).
 -- Credit: Laczkovich (DCG 48 (2012), Sect. 8.3, 7.3, Lemma 7.2), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalIVcPhi
 import Erdos634.Draft.LaczFormalIIIcFinal

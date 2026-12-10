@@ -4,7 +4,7 @@
 --   `link_graph_contra`  : the counting step of Lemma 10.4 / 10.6 (finite digraph, in-degree <= 1, out>0 wherever in>0, one vertex with out>0 and in=0: impossible);
 --   `cyc_parity`         : parity of unmatched edge ends in a cyclic fan (core of Lemma 10.3), `centre_ab_or_ac_bc`: at a centre (types 0,2,3) there is an a/b ray or both an a/c and a b/c ray;
 --   `lin_parity`         : the half-plane version (core of Lemma 10.5): a linear fan whose first ray has an x-end from sector 0 and whose last ray has none, with an even number of x-ends, has an interior mismatched ray involving x.
--- NOT here (printed gap, see PROGRESS): the link from a real fan (rays, sector edge lengths, Def. 6.1 links) to these abstract data.  NOTE, UNAUDITED.
+-- NOT here (printed gap, see internal notes): the link from a real fan (rays, sector edge lengths, Def. 6.1 links) to these abstract data.  NOTE, UNAUDITED.
 -- Credit: Beeson (arXiv 1206.1974v7, Lemmas 10.3-10.6, Thm 10.7), Beeson-Zhang (arXiv 2604.01314), Laczkovich (DCG 48 (2012), Lemma 8.1 style link graph).
 import Erdos634.Draft.LaczFormalRegArith
 

@@ -1,9 +1,9 @@
 -- Draft/LaczFormalIVcAngle.lean -- Laczkovich DCG 48 (2012), Sect. 8.3 (Subcase IVc, gamma = pi/3, alpha + beta = 2pi/3), the display
 --   b/a = sin beta / sin alpha = sin(2pi/3 - alpha)/sin alpha = (sqrt 3 / 2) cot alpha + 1/2:  if a, b are commensurable and alpha/pi is rational then alpha in {pi/6, pi/3, pi/2}.
 --   `ivc_alpha_classify` : 0 < alpha < 2pi/3, sin(2pi/3 - alpha) = q sin alpha (q rational), alpha = s pi (s rational)  ==>  alpha = pi/6 or pi/3 or pi/2.
---   The printed text then discards alpha = pi/3 (a = b = c contradicts 'c/a irrational') and uses the symmetry alpha <-> beta to reduce pi/6 to pi/2 (a = 2b); not formalized here.
+--   The printed text then discards alpha = pi/3 (a = b = c contradicts 'c/a irrational') and uses the symmetry alpha <-> beta to reduce pi/6 to pi/2 (a = 2b); not formalized here (alpha = pi/3 and the symmetry step are in IVcRat / Thm21Partial3.ivc_rat_alpha).
 --   `ivc_alpha_witness` (all three values satisfy the hypotheses, ratios 2, 1, 1/2), `ivc_alpha_pi4_control` (pi/4 does not: sqrt 3 irrational).
--- NOTE, UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Sect. 8.3), Beeson, Beeson-Zhang, Niven (Mathlib `Real.niven_angle_eq`).
+-- NOTE, internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes, whole file); no outside check.  Credit: Laczkovich (DCG 48 (2012), Sect. 8.3), Beeson, Beeson-Zhang, Niven (Mathlib `Real.niven_angle_eq`).
 import Mathlib.NumberTheory.Niven
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 

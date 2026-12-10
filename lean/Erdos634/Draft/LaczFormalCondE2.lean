@@ -1,6 +1,6 @@
 -- Draft/LaczFormalCondE2.lean -- CONDITION (E) of Laczkovich (arXiv 2002.12013, Sect. 1.3), part 2: the count identity
 -- sum_{P in V} cnt P l = N (the paper's  sum p_j = sum q_j = sum r_j = N ), and the abstract linear-programming (Farkas) step.
--- UNAUDITED.  Credit: Laczkovich (Condition (E)); the Farkas-certificate method is ours.
+-- Internal reading audit 2026-11-14, SOUND WITH GAPS (work items internal notes, `sum_cnt`, and fbg_Nov_part12_2026-11-14, read in full, no defect found; Lean not re-run); no outside check.  Credit: Laczkovich (Condition (E)); the Farkas-certificate method is ours.
 import Erdos634.Draft.LaczFormalCondE
 
 open scoped BigOperators Classical

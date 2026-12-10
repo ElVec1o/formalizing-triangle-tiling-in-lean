@@ -12,7 +12,7 @@ consecutive tiles `y`, `z` (sharing a ray: `Par (F.p z) (F.q y)`) such that exac
 is a `c` edge: an `a/c` or `b/c` edge at `Q = Y`.
 
 WITNESS STATUS: none.  No real right-tile dissection of the corpus has a `LinkC`, so the hypotheses are not shown jointly satisfiable on a
-real tiling (they are satisfiable separately: BeesonL71A/B/G witnesses); see PROGRESS_L71.md.
+real tiling (they are satisfiable separately: BeesonL71A/B/G witnesses); see internal notes.
 -/
 
 open Erdos634.Geometry Erdos634.BeesonMap22a Erdos634.CertCoord Erdos634.Draft.LaczFormal.Graph Erdos634.Draft.BeesonFan

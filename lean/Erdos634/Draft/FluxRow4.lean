@@ -1,5 +1,5 @@
 -- Draft/FluxRow4.lean — consumer corollary for row 4 (L2 + L3 + L4 → P5 input,
--- internal working notes:134): the two sign invariants of the `γ = 2α` tile.
+-- internal working notes): the two sign invariants of the `γ = 2α` tile.
 -- Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).  Design: internal working notes §4.2 row 4 (`Row4.invariants`).
 --
 -- Grid `L = ℤπ + ℤα` (`GridChar.rank2 α`), `χ₁ = (−1)^j`, `χ₂ = (−1)^(j+k)` on `jπ + kα`.

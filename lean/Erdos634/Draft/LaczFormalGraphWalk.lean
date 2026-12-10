@@ -1,7 +1,7 @@
 -- Draft/LaczFormalGraphWalk.lean -- D4 (global): the WALK of tiles along a side of the target.  `TriStep T d U U'`: the tile `T` has a side `U -> U'`
 -- along `d` and lies on the left of `d`; `WalkL` is a chain of such steps.  Lemma 4.3(ii) of Laczkovich along the side of A, in the form
 -- "a walk whose first tile has type pair (beta,gamma) or (gamma,beta) on the line consists of tiles with the same type pair", from the local translate
--- step `side_step` and the identification of the walk tiles with the end tiles of the side fans.  UNAUDITED.
+-- step `side_step` and the identification of the walk tiles with the end tiles of the side fans.  UNAUDITED (reading audit of lines 1-190, 225-272, 500-540, 2026-11-14, SOUND WITH GAPS, internal notes).
 -- Credit: Laczkovich (DCG 48 (2012), Lemma 4.3 and its proof by Fig. 3); Beeson (1206.2229, boundary walks).
 import Erdos634.Draft.LaczFormalGraphSideStep
 import Erdos634.Draft.LaczFormalGraphCorner

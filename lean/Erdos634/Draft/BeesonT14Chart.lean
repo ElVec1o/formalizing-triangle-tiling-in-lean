@@ -5,7 +5,7 @@ import Erdos634.Draft.ZhangThm7
 
 A point `(X, W)` of the chart `CS alpha beta` is the plane point `(alpha * X, beta * W)`.
 `CS alpha beta p` is the set of plane points whose chart pair satisfies `p`.
-Credit Beeson (arXiv 1206.2229), Beeson-Zhang, Zhang (arXiv 2512.22696), Laczkovich.  UNAUDITED.
+Credit Beeson (arXiv 1206.2229), Beeson-Zhang, Zhang (arXiv 2512.22696), Laczkovich.  Internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes); no outside check.
 -/
 
 namespace Erdos634.BeesonT14Chart

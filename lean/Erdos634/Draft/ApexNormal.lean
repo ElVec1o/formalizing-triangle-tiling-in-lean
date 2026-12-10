@@ -7,7 +7,7 @@
 --
 -- Build: ApexLegWord, ApexWitness44, ApexFrameReal (and their deps) oleans in $S, then
 --   (plus ApexR2Frame, MirrorStripR2Glue oleans)
---   Build only via the build script
+--   Build only via the build script <1|2|3> (never lake/lean directly; audit SL17, 2026-10-26).
 import Erdos634.Draft.ApexFrameReal
 import Erdos634.Draft.ApexWitness44
 import Erdos634.Draft.ApexR2Frame

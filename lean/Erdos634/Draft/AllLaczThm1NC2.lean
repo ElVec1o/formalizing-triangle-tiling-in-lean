@@ -1,4 +1,4 @@
--- Draft/AllLaczThm1NC2.lean -- aggregator for Laczkovich Combinatorica 10 (1990) Theorem 1, NON-CONVEX polygons (internal working notes, V12).
+-- Draft/AllLaczThm1NC2.lean -- aggregator for Laczkovich Combinatorica 10 (1990) Theorem 1, NON-CONVEX polygons (internal notes, V12).
 --   NC2A-D  PolygonStripAffine: bounded Z whose frontier lies in non-crossing segments; section length affine on a strip free of vertex abscissas.
 --   NC2E    reach_all / sides_dirRel / boundary_segment_dirRel with hypothesis "region minus finite set preconnected"; star-shaped lemma.
 --   NC2F-G  PolyHyp, abscissas_poly, ordinates_poly, laczkovich1990_thm1_polygon (conditional on PolyHyp.vert and PolyHyp.pre).

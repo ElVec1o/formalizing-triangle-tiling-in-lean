@@ -1,6 +1,6 @@
 /-
-Draft/SideRunMain.lean -- Stage 5a of the formalization of the side theorem of work item GAP3: Theorems B and C of
-internal working notes in side-length form.
+Draft/SideRunMain.lean -- Stage 5a of the formalization of the side theorem of work item internal notes: Theorems B and C of
+`internal working notes` in side-length form.
 
 Tile `(n, n²−1, n²)`, `n ≥ 2`.
 * `no_dissection_T` (**Theorem B**): for `1 ≤ M`, `2M < n`, no congruent dissection (any number of tiles) has a

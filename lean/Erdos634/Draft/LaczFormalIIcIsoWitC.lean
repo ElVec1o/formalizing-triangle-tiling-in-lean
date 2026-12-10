@@ -1,5 +1,5 @@
 -- Draft/LaczFormalIIcIsoWitC.lean -- NON-VACUITY witness for `IIcIsoCore`, step C: covering, pairwise disjointness, congruence; `octDiss : CongruentRegionDissection 8`.
--- NOTE, UNAUDITED.  Credit: Laczkovich (DCG 48 (2012)), Beeson, Beeson-Zhang.
+-- NOTE, internal reading audit 2026-11-14 (read line by line), SOUND WITH GAPS (work item internal notes); Lean not re-run; no outside check.  Credit: Laczkovich (DCG 48 (2012)), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalIIcIsoWitB
 
 open Erdos634.Geometry Erdos634.CertCoord Erdos634.RegionDissection Erdos634.Draft.LaczFormal.Thm21

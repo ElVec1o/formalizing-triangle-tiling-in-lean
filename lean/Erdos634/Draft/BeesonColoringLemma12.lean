@@ -19,7 +19,7 @@ that the interiors are disjoint) and `G.weight_odd` gives opposite signs.
 Adjacency (non edge-to-edge dissections allowed): `Dissection.Adj D i j`: `i != j` and some edge of `i` and some edge of
 `j` both contain two distinct common points `p != q` (a common boundary segment of positive length, lying on an edge of
 each tile).  Beeson's "tiles touching along a line segment"; for a dissection that is edge-to-edge this is "share an
-edge".  Not proved here: that the adjacency graph is connected (so the colouring is unique up to swapping colours).
+edge".  Not proved here: that the adjacency graph is connected (so the colouring is unique up to swapping colours) (proved in `BeesonColoringConn`).
 -/
 
 open scoped Classical

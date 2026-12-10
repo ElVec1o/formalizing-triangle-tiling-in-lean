@@ -1,4 +1,4 @@
--- Draft/FluxGRow3TargetDirs.lean — row 3 (internal working notes scope), Proposition RP Step 5: the three
+-- Draft/FluxGRow3TargetDirs.lean — row 3 (internal notes scope), Proposition RP Step 5: the three
 -- boundary-edge directions of the isosceles target `targetIso`, and their grid degrees relative to
 -- the `BC` edge. Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).
 --

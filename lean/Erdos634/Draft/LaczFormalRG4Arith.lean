@@ -1,6 +1,6 @@
 -- Draft/LaczFormalRG4Arith.lean -- Theorem 2.1, Case IV (gamma = pi/3): the angle arithmetic.  With `gamma = pi/3` we have `alpha + beta = 2 pi/3`; a block of corner angles that sums to
 -- `pi` has equally many `alpha` and `beta` corners unless `alpha in {pi/6, pi/3, pi/2}`, and those three values make `a` a rational multiple of `b` (excluded by `NotComb a b c`).
--- UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Sect. 8, proof of Lemma 8.1), Beeson, Beeson-Zhang.
+-- Internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes, read in full, no defect found; Lean not re-run); no outside check.  Credit: Laczkovich (DCG 48 (2012), Sect. 8, proof of Lemma 8.1), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalRGCaseV3
 
 open scoped Classical

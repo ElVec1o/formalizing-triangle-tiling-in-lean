@@ -1,6 +1,6 @@
 /-
-Draft/SideRunWords.lean -- Stage 0 of the formalization of the side theorem of work item GAP3
-(internal working notes): tile `(a, b, c) = (f, f²−1, f²)`, `f ≥ 2`.
+Draft/SideRunWords.lean -- Stage 0 of the formalization of the side theorem of work item internal notes
+(`internal working notes`): tile `(a, b, c) = (f, f²−1, f²)`, `f ≥ 2`.
 
 Pure arithmetic and combinatorics, no geometry.
 

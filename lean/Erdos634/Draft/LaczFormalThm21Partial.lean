@@ -1,4 +1,5 @@
 -- Draft/LaczFormalThm21Partial.lean -- **Laczkovich (DCG 48 (2012)) Theorem 2.1: the PARTIAL assembly.**  NOT `Theorem21`.
+-- Update 2026-11-14: the class IIc is now in Lean (`LaczFormalThm21Final.iic_claim_unconditional`); the sentence below is the state of this file when written.
 -- `Thm21Excluded T` names the four classes of regular polygon tilings whose case is not yet in Lean:
 --   IIc  (gamma < pi/2, != pi/3; a,b commensurable, a,c not),      IIIa (gamma = 2pi/3, a not a combination of b,c),
 --   IIIb (gamma = 2pi/3, b not a combination of a,c),               IVc5 (gamma = pi/3; a,b commensurable, a,c not; M >= 5).

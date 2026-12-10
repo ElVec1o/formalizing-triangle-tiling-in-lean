@@ -4,7 +4,7 @@ import Erdos634.Draft.B633EA
 /-!
 # B633EB: the descent driver and the generic step/size lemmas for the 2-isogeny descent on `E_{a,b}`
 
-NOTE, UNAUDITED.  Credit: Beeson-Laczkovich-Zhang (statements), work item `E19_22_PROOFS_2026-10-26` (PROOFS.md, Theorem R), Fermat, Euler, Mordell, Cassels.
+NOTE, UNAUDITED.  Credit: Beeson-Laczkovich-Zhang (statements), work item `internal notes` (PROOFS.md, Theorem R), Fermat, Euler, Mordell, Cassels.
 -/
 
 namespace Erdos634.Draft.B633EB

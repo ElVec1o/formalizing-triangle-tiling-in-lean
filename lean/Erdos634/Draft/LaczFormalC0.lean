@@ -4,7 +4,7 @@ import Erdos634.Draft.LaczFormalJunctionRules
 # Band corner rule C0, at the level of tokens
 
 Erdős #634, base-`β` band.  Credit: the AI assistant (item 3, the placement-rule program), Beeson–Roșu (the
-tile, the band grammar), Beeson, Laczkovich, Paliy.  Hand proof: internal working notes
+tile, the band grammar), Beeson, Laczkovich, Paliy.  Hand proof: `internal working notes`
 (and its audit).  STATUS: UNAUDITED by a second reader; axiom-clean (see the `#print axioms` at the end).
 
 ## Statement (rule C0)

@@ -1,5 +1,5 @@
 -- Draft/LaczFormalRGCaseVgen.lean -- Case V (gamma = pi/2) for a convex polygon with ANY number `M` of vertices: all angles are `pi/2` (`polygon_angle_pi2`) and the angle sum
--- `poly_angle_sum` forces `M = 4`; then `caseV` (quadrilateral) applies.  Removes the "PolyTiling N 4" assumption of `caseV` (the gap recorded in PROGRESS 2026-10-21, step 4).
+-- `poly_angle_sum` forces `M = 4`; then `caseV` (quadrilateral) applies.  Removes the "PolyTiling N 4" assumption of `caseV` (the gap recorded in internal notes 2026-10-21, step 4).
 -- UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Sect. 9), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalRGCaseV3
 import Erdos634.Draft.LaczFormalRG4AngleSum

@@ -1,7 +1,7 @@
 import Mathlib.Tactic
 
 /-!
-# APRIME seat 1 — straight-vertex lemma, pair transition table, counting identity
+# internal notes seat 1 — straight-vertex lemma, pair transition table, counting identity
 for the γ = 2α tile (angles α, β = π − 3α, γ = 2α).  UNAUDITED.
 
 Source: `internal working notes` §1–3 (hand proofs, re-checked here).

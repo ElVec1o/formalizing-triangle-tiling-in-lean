@@ -35,8 +35,8 @@ namespace Erdos634.Draft.LaczFormal.RG
 variable {N M : ℕ} [NeZero M]
 
 
-/-- **The local data at a side vertex, `Γ_c` version.**  `V` in the relative interior of the edge `i` (`γ = π/3`, no edge of `Γ_c` starts at `V` because `V` is a boundary point):
-a three-tile fan; either the three types at `V` are distinct, or all three corners at `V` are `γ` (the exceptional vertex `3γ = π`); the first sides on the two inner rays have the
+/-- **The local data at a side vertex, `Γ_c` version.**  `V` in the relative interior of side `i`, normal (counts (1,1,1)); no edge of `Γ_c` starts at `V` (`V` is a boundary point);
+a three-tile fan with three distinct types; the first sides on the two inner rays have the
 same `c`-status. -/
 theorem edge_vertex_data_n2 (D : CongruentRegionDissection N) [HasFansC D.toRegionDissection] (P : ConvPoly M) (hreg : D.region = P.carrier)
     (idx : Fin N → Equiv.Perm (Fin 3)) (h : CaseC D idx) (i : Fin M) (hnorm : ∀ V : Plane, (∃ j k, (D.tile j).pts k = V) → (∃ t : ℝ, 0 < t ∧ t < 1 ∧ V = (1 - t) • P.v i + t • P.v (i + 1)) → cnt D idx V 0 = 1 ∧ cnt D idx V 1 = 1 ∧ cnt D idx V 2 = 1) {t : ℝ} (ht0 : 0 < t) (ht1 : t < 1) {V : Plane}

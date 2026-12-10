@@ -13,7 +13,7 @@ this set, for any `Dissection N` of a triangle (the convex hypothesis of Lemma 3
 
 Scope of THIS file: triangle targets only.  (STATUS updated 2026-10-24: convex polygons are covered in `L1990Thm1F/G`, and
 non-convex simple polygons in `L1990NC2*`/`L1990NC3*`, final theorem `L1990NC3.laczkovich1990_thm1_simplePolygon`;
-background in internal working notes.  A non-congruent witness of the theorem below is in `L1990Thm1Wit2.lean`.)
+background in `internal working notes`.  A non-congruent witness of the theorem below is in `L1990Thm1Wit2.lean`.)
 -/
 
 namespace Erdos634.Laczkovich.L1990T1D

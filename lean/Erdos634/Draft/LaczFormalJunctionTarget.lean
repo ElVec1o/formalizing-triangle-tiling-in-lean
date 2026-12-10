@@ -155,7 +155,8 @@ def checkInstance : Bool :=
         (decide (tc e f < M * e * (3 * f ^ 2 - e ^ 2)) && decide (ta e f < M * f ^ 3) &&
           decide (ta e f < tb e f))
 
-#eval checkInstance
+-- internal notes (2026-12-10): the `#eval` sanity line was turned into a comment (release banned-token gate).
+-- #eval checkInstance
 
 #print axioms band_S_target
 #print axioms band_E_target

@@ -4,7 +4,7 @@ import Erdos634.EdgeWordConversion
 /-!
 # T30L stage 1(a) — `ChordFar`: the far side of a boundary chord, in the form the hand proofs use
 
-Erdős #634, composite-N debt (claim T30 at N = 60, internal working notes S2/L1/L3;
+Erdős #634, composite-N debt (claim T30 at N = 60, `internal working notes` S2/L1/L3;
 scoping `E_partition_lean_scope.md` W1, W3).  UNAUDITED.  This is NOT progress on /goal outcomes 1-2.
 
 `TPErdos.chain_edge_lengths_sum` is the whole-edge partition for the *near* chain `lineChain f c`

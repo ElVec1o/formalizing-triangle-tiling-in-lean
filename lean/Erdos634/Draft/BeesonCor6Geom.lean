@@ -6,7 +6,7 @@ import Erdos634.CoversGeneral
 /-!
 # Beeson (arXiv 1206.2229v4) Fig. 27: the geometry of the assembly for Corollary 6
 
-NOTE, UNAUDITED.  Credit: Beeson (arXiv 1206.2229, Sect. 13.4, Fig. 27, adapted from Laczkovich), Beeson-Zhang, Zhang.
+NOTE, UNAUDITED (reading audit of the parts read, 2026-11-14: SOUND WITH GAPS, internal notes; unread parts listed there, G-U6c3-2).  Printed Beeson Cor 6 count "L^2(b+c)^2 + c^2 + bc" lacks brackets; the Lean count is the bracketed L^2((b+c)^2 + c^2 + bc) = L^2(b+c)(b+2c).  Credit: Beeson (arXiv 1206.2229, Sect. 13.4, Fig. 27, adapted from Laczkovich), Beeson-Zhang, Zhang.
 
 Tile `(a,b,c)` with `a^2 + c b = c^2`, realised as `T0 = (0,0), (c,0), (w,h)`, `w = b(b+c)/(2c)`, `w^2 + h^2 = b^2`.
 Skew coordinates `(x,y) |-> (c x + w y, h y)` (`B = origin`, `u = (c,0)`, `v = (w,h)`; `u.v = b(b+c)/2`).  With `p > 0`:

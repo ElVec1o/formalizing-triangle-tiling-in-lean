@@ -4,7 +4,7 @@ import Erdos634.Draft.B633EB
 /-!
 # B633EC: E22 (Prop 22 of Beeson-Laczkovich-Zhang) by 2-isogeny descent on `E_{6,-3} : y^2 = x (x^2 + 6x - 3)` (partner `E_{-12,48}`)
 
-NOTE, UNAUDITED.  Credit: Beeson-Laczkovich-Zhang (Prop 22), work item `E19_22_PROOFS_2026-10-26` (PROOFS.md CT22), Fermat, Euler, Mordell, Cassels.
+NOTE, UNAUDITED.  Credit: Beeson-Laczkovich-Zhang (Prop 22), work item `internal notes` (PROOFS.md CT22), Fermat, Euler, Mordell, Cassels.
 -/
 
 namespace Erdos634.Draft.B633EC

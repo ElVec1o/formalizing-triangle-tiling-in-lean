@@ -1,5 +1,5 @@
 -- Draft/FluxInterior.lean — `lem:cancel`, layer 1, part 2: opposite covering of an interior
--- edge and the interior cancellation `X = −X`.  Imported into All.lean (All.lean; header corrected 2026-10-03); on the theoremP_6 closure (UNAUDITED).
+-- edge and the interior cancellation `X = −X`.  Imported into All.lean (All.lean; header corrected 2026-10-03); on the theoremP_6 closure (UNAUDITED; reading audit 2026-11-14, SOUND WITH GAPS, internal notes).
 -- Design: internal working notes §2.3 steps 1–2, §3.2.
 --
 -- Formalization debt on the prime-case VERIFIED path; not progress on the three /goal outcomes.

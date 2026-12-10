@@ -1,4 +1,4 @@
--- Draft/LaczFormalIIcL8j.lean -- Laczkovich (DCG 48 (2012)), Sect. 6.3, L8 `gexc_disjoint`, step 3: `no_inner_cross` (B1).
+-- Draft/LaczFormalIIcL8j.lean -- Laczkovich (DCG 48 (2012)), Sect. 6.3, L8 `gexc_disjoint`, step 3: `no_inner_cross` (B1) (proved in LaczFormalIIcL8k).
 -- A tile T1 with a point Q in the OPEN side of one of its sides (a tile having Q "inside a side") cannot sit on a point Q of the inner part of a walk (division of a segment into tile sides) along a
 -- line NOT parallel to that side: the left division of the walk has, at Q, a tile whose wedge at Q towards +d or towards -d points strictly to the side of T1, so the interiors of the two tiles meet
 -- (`tiles_overlap`), the tiles coincide, and a triangle cannot have Q in the open side of one side and in a second side not parallel to it.

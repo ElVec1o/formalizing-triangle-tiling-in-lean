@@ -6,7 +6,7 @@ import Erdos634.Draft.BeesonT14Grid
 Tile `(a,b,c) = (g s t, g (s^2-t^2), g s^2)` (`3 alpha + 2 beta = pi`, `c < 2 b` iff `2 t^2 < s^2`),
 scale `j` (`l = j c`).  All vertices of Fig. 17 are polynomial in `(g,s,t,j)` in the chart
 `(X, W) -> (X / (2 s^4), rt0 W / (2 s^4))`, `rt0^2 = 4 s^2 - t^2`.
-Credit Beeson (arXiv 1206.2229), Beeson-Zhang, Zhang (arXiv 2512.22696), Laczkovich.  UNAUDITED.
+Credit Beeson (arXiv 1206.2229), Beeson-Zhang, Zhang (arXiv 2512.22696), Laczkovich.  Internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes); no outside check.
 -/
 
 namespace Erdos634.BeesonT14Gen

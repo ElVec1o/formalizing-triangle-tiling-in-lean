@@ -2,8 +2,7 @@
 -- `IIcIsoCore` is Lemma 6.3 for the isosceles model, stated on the corner-count branch ONLY (every corner of P carries labels (1,1,0), a Gamma_except edge starts at every vertex):
 --   conclusion `Concl7 D P \/ Concl5 D P` (regular M-gon, or the centrally symmetric 2k-gon with q = 1).  The dispatch of `lemma61`/`lemma61_core` (conclusion (i), or the corner-count branch,
 --   or contradiction) does not use `AngGen` and is reused verbatim.   `iic_iso_claim_of_core : IIcIsoCore -> IIcIsoClaim`.
--- What `IIcIsoCore` still needs (NOT proved): the Fig. 5 / Gamma_except analysis for omega 0 = omega 1 (the label-distinctness consumers of `straight_run_labels` in RG12GExc*, IIcSharp5/7), see PROGRESS_IIcIso.md.
--- STATUS UPDATE: `IIcIsoCore` is now PROVED (`LaczFormalIIcIsoK.iic_iso_core`) and the Case IIc hypothesis block is witnessed by the octagon (IsoWitA..M, commit 8883acc3); the "NOT proved" note above is stale.
+-- STATUS UPDATE: `IIcIsoCore` is now PROVED (`LaczFormalIIcIsoK.iic_iso_core`) and the Case IIc hypothesis block is witnessed by the octagon (IsoWitA..M, commit 8883acc3); the former "What `IIcIsoCore` still needs (NOT proved)" paragraph was stale and was removed 2026-11-14.
 -- NOTE, UNAUDITED.  This file is the conditional reduction `IIcIsoCore -> IIcIsoClaim`, kept as stated. Credit: Laczkovich (DCG 48 (2012)), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalIIcG11i
 import Erdos634.Draft.LaczFormalIIcIsoB

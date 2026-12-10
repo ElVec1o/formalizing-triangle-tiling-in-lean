@@ -10,7 +10,7 @@ Formalization debt, not progress on the /goal outcomes.
 * `hnob_angles`: a tile edge of length `b` lying in a segment `PR` of length `b` has `{P, R}` as endpoints; with `b != a, c` its endpoint angles are `alpha, gamma`; if `gamma`
   is not at `P` (this is `hPgamma_31`'s conclusion) then `alpha` is at `P` and `gamma` at `R`.
 
-NOT proved here (see PROGRESS_FAN.md): the rest of `hnob`.  The outline "two `alpha` at `P`, `l8_boundary_vertex` gives (1,1,1)" does not go through as
+NOT proved here (see internal notes): the rest of `hnob`.  The outline "two `alpha` at `P`, `l8_boundary_vertex` gives (1,1,1)" does not go through as
 stated, because `l8_boundary_vertex` needs a tile with `gamma` AT `P` and `hPgamma_31` says there is none among the chain tiles in `PR`.
 -/
 

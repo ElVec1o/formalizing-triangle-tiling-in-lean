@@ -1,5 +1,5 @@
 -- Draft/LaczFormalRG4Gk.lean -- Case IV (gamma = pi/3): port of the weight-free part of LaczFormalGraphGk (corner data `cd`, code lists `lst`, `gk_side`, `gk_adj`) to `RegionDissection`.
--- UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), proof of Lemma 8.1), Beeson, Beeson-Zhang; port of the project's LaczFormalGraphGk.
+-- Internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes; Lean not re-run); no outside check.  Credit: Laczkovich (DCG 48 (2012), proof of Lemma 8.1), Beeson, Beeson-Zhang; port of the project's LaczFormalGraphGk.
 import Erdos634.Draft.LaczFormalRG4Arith
 import Erdos634.Draft.LaczFormalGraphGk
 import Erdos634.Draft.LaczFormalRG4RegFan
@@ -194,7 +194,7 @@ theorem gk_adj (hemp : IsEmpty κ) {Z : Plane} (hE : GkEdge D.toRegionDissection
     have h1 := tl_adj F hemp j0
     rw [hj0] at h1
     have h2 : Par (F.p (tl F hemp (j0 + 1))) (F.p y) := h1.trans hxy.symm
-    exact corner_start_unique F (hcor _) (hcor _) h2
+    exact corner_start_unique F h2
   have hZX : Z - X ≠ 0 := by
     intro h0
     have : Z = X := sub_eq_zero.mp h0
@@ -213,7 +213,7 @@ theorem gk_adj (hemp : IsEmpty κ) {Z : Plane} (hE : GkEdge D.toRegionDissection
     obtain ⟨n, hn1, hn2⟩ := succ_of xj xi (by rw [hpi, hqj]; exact hrefl)
     exact ⟨n, by rw [hn1]; exact ej1, by rw [hn1]; exact ej2, by rw [hn2]; exact ei1, by rw [hn2]; exact ei2⟩
   · exfalso
-    have : xi = xj := corner_start_unique F (hcor xi) (hcor xj) (by rw [hpi, hpj]; exact hrefl)
+    have : xi = xj := corner_start_unique F (by rw [hpi, hpj]; exact hrefl)
     exact hij (congrArg Subtype.val this)
 
 

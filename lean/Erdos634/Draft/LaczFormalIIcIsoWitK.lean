@@ -1,5 +1,5 @@
 -- Draft/LaczFormalIIcIsoWitK.lean -- NON-VACUITY witness for `IIcIsoCore`, step K: `GExc octDiss idx (V j) O` at EVERY vertex of the regular octagon (the maximal segment is the diameter through `V j`; both gamma-runs end at the centre).
--- NOTE, UNAUDITED.  Credit: Laczkovich (DCG 48 (2012)), Beeson, Beeson-Zhang.
+-- NOTE, internal reading audit 2026-11-14 (read line by line), SOUND WITH GAPS (work item internal notes); Lean not re-run; no outside check.  Credit: Laczkovich (DCG 48 (2012)), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalIIcIsoWitJ
 import Erdos634.Draft.LaczFormalRG12GExc
 
@@ -7,6 +7,7 @@ open Erdos634.Geometry Erdos634.CertCoord Erdos634.RegionDissection Erdos634.Dra
 
 namespace Erdos634.Draft.LaczFormal.IsoWit
 
+/-- Unused (reading note 2026-11-14, fbg_Nov_part14): the head is `oct.v 0` only. -/
 theorem gammaHead_apex (i : Fin 8) : GammaHead octDiss idx (i, oct.v 0, mkPt 0 0) := by
   refine ⟨2, tp2 i, ?_⟩
   simp [idx]

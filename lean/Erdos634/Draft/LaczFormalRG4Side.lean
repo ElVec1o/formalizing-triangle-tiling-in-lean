@@ -1,6 +1,6 @@
 -- Draft/LaczFormalRG4Side.lean -- Case IV (gamma = pi/3): the fan at a vertex in the relative interior of an edge of the polygon, the "side normal" data (three corner tiles with distinct types
 -- and no differing first sides on the inner rays) when no edge of `Gamma_a u Gamma_k` starts there (Lemma 8.1 (iii)), packaged for the local step lemmas (`side_step`).
--- UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Lemma 8.1 (iii), Lemma 4.3), Beeson, Beeson-Zhang; ports of LaczFormalGraphBdy, LaczFormalGraphWalk.
+-- Internal reading audit 2026-11-14, SOUND WITH GAPS (work items internal notes and fbg_Nov_part11_2026-11-14, `side_step_all`, `fan_start_unique`, `fan_end_unique`, lines 150-566; hypotheses of `edge_consec` not witnessed in the corpus, G-NOV11-1); no outside check.  Credit: Laczkovich (DCG 48 (2012), Lemma 8.1 (iii), Lemma 4.3), Beeson, Beeson-Zhang; ports of LaczFormalGraphBdy, LaczFormalGraphWalk.
 import Erdos634.Draft.LaczFormalRG4Bal
 import Erdos634.Draft.LaczFormalGraphBdy
 

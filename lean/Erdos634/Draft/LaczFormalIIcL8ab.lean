@@ -26,7 +26,7 @@ theorem lemma63 [NeZero M] (D : CongruentRegionDissection N) [HasFansC D.toRegio
   · push Not at hdiff
     exact Or.inl (lemma63_one D P hreg idx hC hab hac h1 h3 G hcor W hW (fun j => hdiff j))
 
-/-- Lemma 6.2 for generic angles: no type-(B) kite vertex (NOT proved). -/
+/-- Lemma 6.2 for generic angles: no type-(B) kite vertex (when written: NOT proved; now proved by `iicNoKites_proved`, WN127, axioms standard). -/
 def IIcNoKites : Prop :=
   ∀ (N M : ℕ) [NeZero M] (T : PolyTiling N M) (idx : Fin N → Equiv.Perm (Fin 3)), CaseC T.C idx →
     angleAt T.C.model 2 < Real.pi / 2 → angleAt T.C.model 2 ≠ Real.pi / 3 → Comm (slen T.C 0) (slen T.C 1) → ¬ Comm (slen T.C 0) (slen T.C 2) →

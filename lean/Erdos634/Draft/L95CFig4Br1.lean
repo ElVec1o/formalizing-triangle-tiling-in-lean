@@ -6,7 +6,7 @@ import Erdos634.Draft.L95CBridge
 # L95C Fig4Br: the printed Theorem 2.4 (first triple) FROM THE PICTURE (Stage C2 bridge, 2026-10-26)
 
 NOTE / UNAUDITED.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94, Thm 2.4, Fig. 4), Beeson, Beeson-Zhang, Zhang, Roșu, Paliy, Herdt, Mihaletzky.
-GENERATED parts by internal working notes  Part 1: squared sides of the Fig. 4 points as perfect squares:
+GENERATED parts by internal working notes.  Part 1: squared sides of the Fig. 4 points as perfect squares:
 `dsq(F4_X, F4_Y) = 16 s^4 c^2 (N/D)^2`, `c = cos(alpha/2)`; the ratio `N/D` (a rational function of `s`) is the side divided by `c` in the picture scaled by `4 s^2`.
 -/
 

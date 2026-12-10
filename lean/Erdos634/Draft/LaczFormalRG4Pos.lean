@@ -1,5 +1,5 @@
 -- Draft/LaczFormalRG4Pos.lean -- Case IV: the position of a tiling vertex in a dissection of a convex polygon: interior, interior point of an edge, or a vertex of the polygon.
--- UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Sect. 4), Beeson, Beeson-Zhang.
+-- Internal reading audit 2026-11-14, SOUND WITH GAPS (work items internal notes and fbg_Nov_part15_2026-11-14; Lean not re-run); no outside check.  Credit: Laczkovich (DCG 48 (2012), Sect. 4), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalRG4Arith
 
 open scoped Classical

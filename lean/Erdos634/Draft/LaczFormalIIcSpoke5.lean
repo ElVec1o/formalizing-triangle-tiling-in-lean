@@ -5,7 +5,7 @@
 -- Route: item (c) `gexc_spoke_angles` gives the labels of the two boundary tiles at each corner; `corner_out_c` makes the outgoing boundary step a c-step, so the head label of the first tile of the side is the other of {0,1};
 -- `side_labels_propagate` (the body of `edge_multiple_c`, needs normal interior vertices, which follow from interiority of the exceptional vertices) carries (a at the tail, b at the head) to the last tile of the side, which is the incoming
 -- tile of the next corner; there the two labels differ and are not gamma, so the outgoing label of the next corner equals a.
--- NOTE, UNAUDITED.  The global hypothesis block is that of `gexc_matching` (Case IIc, P = N); satisfiability is witnessed by GenWitK (204-tile octagon, genTiling_thm21) and IsoWitM (WITNESS_IIC_2026-10-22.md).  Credit: Laczkovich (DCG 48 (2012), Sect. 6.3), Beeson, Beeson-Zhang.
+-- NOTE, UNAUDITED.  The global hypothesis block is that of `gexc_matching` (Case IIc, P = N); satisfiability is witnessed by GenWitK (204-tile octagon, genTiling_thm21) and IsoWitM (internal notes).  Credit: Laczkovich (DCG 48 (2012), Sect. 6.3), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalIIcSpoke4
 
 open scoped Classical Fin.NatCast

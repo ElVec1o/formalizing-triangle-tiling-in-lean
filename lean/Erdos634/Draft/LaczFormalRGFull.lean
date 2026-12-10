@@ -1,5 +1,5 @@
 -- Draft/LaczFormalRGFull.lean -- S3 of PLAN_THM21: port of LaczFormalGraphFull to `RegionDissection` (dissection-dependent declarations only; the rest is used
--- from the original module).  UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Sect. 4), Beeson, Beeson-Zhang; port of the project's LaczFormalGraphFull.
+-- from the original module).  Internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes, lines 1-130; Lean not re-run); no outside check.  Credit: Laczkovich (DCG 48 (2012), Sect. 4), Beeson, Beeson-Zhang; port of the project's LaczFormalGraphFull.
 import Erdos634.Draft.LaczFormalRGCnt
 import Erdos634.Draft.LaczFormalGraphFull
 

@@ -1,5 +1,5 @@
 /-
-Draft/NSQMArith.lean — work item FINISH, item NSQM (S5').  Pure arithmetic of the refined S5 leaf.
+Draft/NSQMArith.lean — work item internal notes, item NSQM (S5').  Pure arithmetic of the refined S5 leaf.
   S5pFree N : no t ≥ 2, coprime 0<e<f with N = t² (f²−e²).
   S5pChk N  : decidable closed form (no t ≥ 2, t² ∣ N, with N/t² odd ≥ 3 or ≡ 0 mod 8).      S5pChk ⇔ S5pFree.
   RADvdM N  : `N ∣ (f−e) K` for every (e,f,K,M) with N = K M, K ≡ M ≡ N (2), K (f−e) = M (f+e).

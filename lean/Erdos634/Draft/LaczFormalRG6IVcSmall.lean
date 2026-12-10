@@ -3,7 +3,8 @@
 -- "Gamma_c is empty" (Lemma 4.6); here only the weaker fact "no edge of Gamma_c starts on the boundary" (`gc_no_boundary`, a consequence of balance) is used, together with the local
 -- step along a side in the relabeled model (`side_step_all` for `alpha <-> gamma`), the 3 gamma vertex (all three corners gamma) treated directly.
 -- A quadrilateral with no two adjacent corners `pi/3` is a parallelogram and then conclusion (i) holds (rational polygon, `sin alpha / sin beta = a/b`).
--- NOT done here: Lemma 4.6, Lemma 4.8, the Phi/chi argument for N >= 5 (hexagons), the case alpha rational.  UNAUDITED.
+-- NOT done here: Lemma 4.6, Lemma 4.8, the Phi/chi argument for N >= 5 (hexagons), the case alpha rational (the omitted parts are in IVcPhi, IVcFinal, IVcRat .. IVcRatBr8a).  UNAUDITED.
+-- `gc_no_boundary` is exactly the first paragraph of the printed proof of Lemma 4.6 (in-degree = out-degree, no edge reaches the boundary, so none starts there); Lemma 4.4's hypothesis "no edge of Gamma_c starts from V" is supplied by it.
 -- Credit: Laczkovich (DCG 48 (2012), Sect. 4 and 8.3), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalRG5GammaC
 import Erdos634.Draft.LaczFormalRG4Walk

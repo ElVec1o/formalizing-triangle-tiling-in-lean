@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalL22Trap1
 /-!
 # Laczkovich Lemma 2.2 (ii) (chart form): every trapezoid with angles `β, α+β` is dissected
 
-NOTE, UNAUDITED.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94, Lemma 2.2 (ii)), Beeson, Beeson-Zhang, Zhang.
+NOTE, internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes); no outside check.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94, Lemma 2.2 (ii)), Beeson, Beeson-Zhang, Zhang.
 
 Second case of the paper (`DC/BC ≤ sin β / sin α`): cut the legs into `n` equal parts; the `n` strips are trapezoids of
 the same angles whose top side is long enough for the first case (`trap_case1`).  Here the choice of `n` makes

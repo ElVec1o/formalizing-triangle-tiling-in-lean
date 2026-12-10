@@ -1,25 +1,8 @@
-import Erdos634.Draft.AllBeeson
-import Erdos634.Draft.AllBeesonColoring
-import Erdos634.Draft.AllBeesonIso
-import Erdos634.Draft.AllLacz
-import Erdos634.Draft.AllLaczA
-import Erdos634.Draft.AllLaczBZ
-import Erdos634.Draft.AllLaczBZL7
-import Erdos634.Draft.AllLaczCoverage
-import Erdos634.Draft.AllLaczExist
-import Erdos634.Draft.AllLaczFluxPoly
-import Erdos634.Draft.AllLaczIIc
-import Erdos634.Draft.AllLaczIIcGen
-import Erdos634.Draft.AllLaczIIcWN
-import Erdos634.Draft.AllLaczThm21
-import Erdos634.Draft.AllLaczThm21PartB
-import Erdos634.Draft.AllLaczThm21Top
-import Erdos634.Draft.AllLaczThm21Top2
-import Erdos634.Draft.AllLaczThm21Top3
-import Erdos634.Draft.AllLaczThm21Top4
-import Erdos634.Draft.AllLaczThm32
-import Erdos634.Draft.AllLaczThm33
-import Erdos634.Draft.AllLaczThm5
-import Erdos634.Draft.AllLaczWalk
-import Erdos634.Draft.AllV2
-import Erdos634.Draft.AllV3
+/- Top module of the release: imports the six part roots. Building it builds every part; build one part at a
+   time instead (see README.md). -/
+import Erdos634.Release.Core
+import Erdos634.Release.Laczkovich
+import Erdos634.Release.BeesonRosuZhang
+import Erdos634.Release.Beeson
+import Erdos634.Release.ThirdPartyBeeson
+import Erdos634.Release.Erdos633

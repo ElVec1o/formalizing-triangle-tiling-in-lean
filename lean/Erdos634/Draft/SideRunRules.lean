@@ -1,6 +1,6 @@
 /-
-Draft/SideRunRules.lean -- Stage 4b of the formalization of the side theorem of work item GAP3: the word rules and the
-SIDE THEOREM (internal working notes, section 3).
+Draft/SideRunRules.lean -- Stage 4b of the formalization of the side theorem of work item internal notes: the word rules and the
+SIDE THEOREM (`internal working notes`, section 3).
 
 * `Corners n L ax ay`: the corner `B` of the target `Q = (0,0)`, `B = (L,0)`, `A = (ax, ay)` has angle `β` (the side
   `BA` runs along the `a`-edge of a `C1` tile), and the corner `Q` has angle `β` (first form) or `α + β` (second

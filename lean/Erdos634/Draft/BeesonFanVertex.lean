@@ -17,7 +17,7 @@ Wraps the existing `LaczFormalGraphLocal.vertex_fan_interior` and `LaczFormalGra
 * `shared_ray`: consecutive tiles of the fan share a segment of positive length along the common ray.
 
 NOT here: the target-corner version (spokes = tiles + 1, angle sum = the corner angle), which is the same argument with the two
-virtual sectors of `LaczFormalGraphCorner.vertex_fan_corner`; see PROGRESS_FAN.md.
+virtual sectors of `LaczFormalGraphCorner.vertex_fan_corner`; see internal notes.
 -/
 
 open scoped Classical

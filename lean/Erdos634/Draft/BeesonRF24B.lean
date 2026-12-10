@@ -1,7 +1,7 @@
 import Erdos634.Draft.BeesonRF24A
 
 /-!
-# Beeson (arXiv 1206.1974 v7), Lemma 11.11 and Theorem 11.18: the counting layer, in abstract form (internal working notes, an earlier work stream)
+# Beeson (arXiv 1206.1974 v7), Lemma 11.11 and Theorem 11.18: the counting layer, in abstract form (internal notes, the build)
 
 NOTE, UNAUDITED.  Credit: Michael Beeson (arXiv 1206.1974 v7, Lemma 11.11, Theorem 11.18), Rosu, Zhang, Laczkovich, Paliy.  Formalization debt, not progress on the /goal outcomes.
 

@@ -1,7 +1,7 @@
 import Erdos634.Draft.BeesonIso2b
 
 /-!
-# Beeson (arXiv 1206.1974 v7), Lemma 11.13 on the legs: a leg with no `b` step ends (starts) with the beta corner of the apex tile (internal working notes, an earlier work stream)
+# Beeson (arXiv 1206.1974 v7), Lemma 11.13 on the legs: a leg with no `b` step ends (starts) with the beta corner of the apex tile (internal notes, the build)
 
 NOTE, UNAUDITED.  Credit: Michael Beeson (arXiv 1206.1974 v7, Lemmas 11.10, 11.13, Theorem 11.18), Rosu, Zhang, Laczkovich (DCG 48 (2012), Sect. 4), Paliy.  Formalization debt, not progress on the /goal outcomes.
 

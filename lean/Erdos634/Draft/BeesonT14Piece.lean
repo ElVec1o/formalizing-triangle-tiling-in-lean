@@ -6,7 +6,7 @@ import Erdos634.Draft.BeesonT14Abs
 For a tile `T0 = (0,0),(c,0),(xb,yb)` with squared sides `c^2` (01), `bb` (02), `aa` (12), and a chart
 with scale `lam` and `rt0 * rt0 = D0` (chart point `(X,W)` is the plane point `(X/lam, rt0 W/lam)`), a triangle
 whose chart side lengths satisfy `dX^2 + D0 dW^2 = lam^2 m^2 (side)^2` is tiled by `m^2` tiles.
-Credit Beeson (arXiv 1206.2229), Beeson-Zhang, Zhang (arXiv 2512.22696), Laczkovich.  UNAUDITED.
+Credit Beeson (arXiv 1206.2229), Beeson-Zhang, Zhang (arXiv 2512.22696), Laczkovich.  Internal reading audit 2026-11-14, SOUND WITH GAPS (work items internal notes and fbg_Nov_part8_2026-11-14); consumed bodies listed in G-NOV8-1 not read; no outside check.
 -/
 
 namespace Erdos634.BeesonT14Piece

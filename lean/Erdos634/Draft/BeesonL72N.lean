@@ -9,7 +9,7 @@ Formalization debt, not progress on the /goal outcomes.
 
 The nodes are the vertices of the tiling (`VertTiling D`, a finite type); the links are `LinkC'`.  `lemma72_ii` takes Lemma 7.2 (i) ("every link `PQ` is followed by a link `QR`") as the
 hypothesis `h_i` and returns the printed (ii): every node with an incoming link has in-degree = out-degree = 1.  The in-degree bound is the proved
-`linkC'_in_degree`.  (i) itself is NOT proved (wall walk along the a/c ray + the no-relation exclusion; see PROGRESS_L71.md).
+`linkC'_in_degree`.  (i) itself is NOT proved (wall walk along the a/c ray + the no-relation exclusion; see internal notes).
 -/
 
 open Erdos634.Geometry Erdos634.Draft.BeesonL71 Erdos634.BeesonL72

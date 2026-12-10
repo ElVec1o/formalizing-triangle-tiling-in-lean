@@ -6,8 +6,8 @@
 --     (Corner out-edges are in B too but are NOT used: a non-clean side is witnessed by an OPEN-interior vertex only, so no double counting issue arises.)
 --   * `caseIII_hdef`: 3 #(non-clean) + P <= R, using the unit sum  P + 2R = 3 (M-2)  (`corner_data`).
 --   * `caseIIIa_repaired`: regular PolyTiling, gamma = 2 pi/3, NotComb a b c  ==>  Concl1.   `caseIIIb_repaired`: NotComb b a c ==> Concl1 (relabelling alpha <-> beta, as `caseIII_count'`).
--- NOTE, UNAUDITED.  Non-vacuity: NO tiling with NotComb data and M >= 4 is known in the corpus (the theorem says there is none outside Concl1); the hypotheses regular/gamma = 2pi/3/NotComb are
--- satisfiable abstractly (a, b, c with a not a nonneg. rational combination of b, c) but no polygon tiling witnessing them is exhibited: honest statement, as in LaczFormalIIIcGlue for the IIIc side.
+-- NOTE, UNAUDITED.  Non-vacuity: a witness with M = 4 exists (`LaczFormalIIIaWit.caseIIIa_witness`, a 2-tile parallelogram with NotComb data a = 1, b = sqrt 2, c = sqrt(3 + sqrt 2), landing in Concl1); none with M >= 5; Theorem 2.1 predicts none outside Concl1.
+-- (Updated 2026-11-14; the hypotheses regular/gamma = 2pi/3/NotComb are satisfiable abstractly: a, b, c with a not a nonneg. rational combination of b, c.)
 -- Credit: Laczkovich (DCG 48 (2012), Sect. 4, 7), Beeson-Zhang (arXiv 2604.01314), Beeson.
 import Erdos634.Draft.LaczFormalBZDefects
 import Erdos634.Draft.LaczFormalBZ7

@@ -10,7 +10,7 @@ target — every macro-tile subdivided the same way. That is not what `thm:reali
 induction needs: there, `Δ_m` (already tiled) and a collar piece (also already tiled) are two
 *different* regions with disjoint interiors whose union is the bigger target `Δ_{m+2}`, and the
 piece counts are added (`M+N`), not multiplied. No such union tool existed in the corpus before
-this file — confirmed by search, see internal working notes's 2026-09-04 entry.
+this file — confirmed by search, see `internal working notes`'s 2026-09-04 entry.
 
 `unionDissection` supplies it, for plain `Dissection`s: given `D1 : Dissection M`, `D2 : Dissection
 N` whose targets' carriers have disjoint interiors and union to a bigger triangle `T`'s carrier, the

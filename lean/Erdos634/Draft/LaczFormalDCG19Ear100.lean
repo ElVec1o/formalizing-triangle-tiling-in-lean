@@ -1,4 +1,4 @@
--- Draft/LaczFormalDCG19Ear100.lean -- CLOSES audit gap G1 (internal working notes, deep pass): the L-hexagon dissection `DL` (PolyC, three right isosceles tiles TA,TB,TC)
+-- Draft/LaczFormalDCG19Ear100.lean -- CLOSES audit gap G1 (internal audit, deep pass): the L-hexagon dissection `DL` (PolyC, three right isosceles tiles TA,TB,TC)
 --   has region exactly `hexSet` (Ear99Hex), hence `DL.toRegionDissection.region = loopRegion hexLoop`, and
 --   `(TriplesR (loopRegion hexLoop)).Nonempty`, witnessed by the angle triple (1/2,1/4,1/4) of the right isosceles model T0.
 --   So the bound `thm4_Lhexagon` is about a set that really contains an irregular dissection triple.

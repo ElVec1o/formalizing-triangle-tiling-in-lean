@@ -4,7 +4,7 @@ import Erdos634.Draft.LaczFormalJunctionArith
 /-!
 # Band junction rules: wedge arithmetic and the conditional Theorem 1
 
-Erdős #634, base-`β` band.  Formalizes `PROOF_C1.md` (work item KILLATTR_2026-10-21, audit internal working notes).
+Erdős #634, base-`β` band.  Formalizes `PROOF_C1.md` (work item internal notes, audit `internal audit`).
 Credit: the AI assistant (band lemma / item-3 proposal, C1/C2/C3 observations), Beeson–Roșu (tiles, band
 grammar), Beeson, Laczkovich, Paliy.
 

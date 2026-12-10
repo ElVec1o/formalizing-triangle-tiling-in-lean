@@ -4,7 +4,7 @@
 -- (leg a)/(leg b) or of (leg b)/(leg a)  [i.e. `side0/side3 = q a/b` or `side3/side0 = q a/b`].
 -- Ingredients: `side_comb` (Combi4a), the area equation `poly4_area`, the vertex relation p alpha + q beta + r gamma = e pi/2 (`vertex_A`, the corner counts have
 -- equal totals `sum_cnt_vtx`, so a point with p > q exists), the printed list (8) (`alpha_list`, Combi4b), the five cases (Combi2, Combi3c).
--- NOT in this file: the REGULAR case (Theorem 2.1 for the relabelled model), see PROGRESS.
+-- NOT in this file: the REGULAR case (Theorem 2.1 for the relabelled model), see internal notes.
 -- NOTE, UNAUDITED.  Credit: Laczkovich (Discrete Comput. Geom. 48 (2012), Lemma 3.8, Theorem 2.1; Combinatorica 10 (1990)), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalCombi4a
 import Erdos634.Draft.LaczFormalCombi4b

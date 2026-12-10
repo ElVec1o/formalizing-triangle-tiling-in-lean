@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalL22Trap
 /-!
 # Laczkovich Lemma 2.2 (ii), first case (chart form): `trap_case1`
 
-NOTE, UNAUDITED.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94, Lemma 2.2 (ii), Fig. 1), Beeson,
+NOTE, internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes); no outside check.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94, Lemma 2.2 (ii), Fig. 1), Beeson,
 Beeson-Zhang, Zhang.  See `LaczFormalL22Trap` for the setting.
 -/
 

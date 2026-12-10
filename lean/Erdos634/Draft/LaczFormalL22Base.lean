@@ -6,7 +6,7 @@ import Erdos634.SssCongruent
 /-!
 # Laczkovich (Discrete Math 140 (1995)), Sect. 2: base layer for Lemma 2.2 and Theorem 2.4
 
-NOTE, UNAUDITED.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94), Beeson, Beeson-Zhang, Zhang.
+NOTE, internal reading audit 2026-11-14, SOUND WITH GAPS (work items internal notes and fbg_Nov_part16_2026-11-14); axioms from Oct logs, not re-run 2026-11-14; no outside check.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94), Beeson, Beeson-Zhang, Zhang.
 
 Vocabulary used by the later files.
 

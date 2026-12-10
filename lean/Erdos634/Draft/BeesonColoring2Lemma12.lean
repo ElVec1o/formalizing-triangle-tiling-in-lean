@@ -12,7 +12,7 @@ can be coloured black/white so that tiles on opposite sides of each interior edg
 tile at vertex B is specified to be black".  Here: `lemma12_printed_h1unc`: for every tile `i0` there is exactly one proper
 colouring with `i0` black (existence: flux route `exists_signs1_h1unc`, Lemma 1 from `lemma1_unconditional`; uniqueness up to
 swapping: `Dissection.colouring_unique'`, connectivity of the adjacency graph, `BeesonColoringConn`); each vertex of the target
-lies in some tile (so "the tile at B" exists).  NOT here: Beeson's path-parity proof (see PROGRESS_COLOR.md).
+lies in some tile (so "the tile at B" exists).  NOT here: Beeson's path-parity proof (see internal notes).
 -/
 
 open scoped Classical

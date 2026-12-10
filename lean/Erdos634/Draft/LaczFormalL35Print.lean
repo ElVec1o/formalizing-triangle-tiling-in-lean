@@ -5,7 +5,7 @@ import Erdos634.SssTri
 /-!
 # Laczkovich Theorems 2.4 and 2.5 AS PRINTED (angle hypotheses, arbitrary triangle `T`)
 
-NOTE, UNAUDITED.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94, Theorems 2.4 and 2.5), Beeson (arXiv 1206.2229),
+NOTE, internal reading audit 2026-11-14, SOUND WITH GAPS (work items internal notes and fbg_Nov_part16_2026-11-14); axioms from Oct logs, not re-run 2026-11-14; no outside check.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94, Theorems 2.4 and 2.5), Beeson (arXiv 1206.2229),
 Beeson-Zhang, Zhang.
 
 Printed statements:

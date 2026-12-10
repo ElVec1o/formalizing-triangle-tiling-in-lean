@@ -1,0 +1,75 @@
+# Builds the release parts from scratch on GitHub-hosted runners, one module at a time, then
+# runs the axiom gate per part. Heavy modules (G3CIso2673, G3CF1n3240: recorded peaks 13.7-14.7 GB) and the
+# certificate modules are not in this repository (optional part, archived separately).
+# Time plan (serial sums of per-module times measured on the development machine; a hosted runner may be slower):
+#   core ~7.4 h -> 3 chunks; laczkovich ~5.4 h -> 2 chunks; brz + thirdparty + beeson + e633 ~1.3 h -> 1 chunk.
+#   (After the proposed G3C cut: core ~8.3 h, laczkovich ~7.3 h: still 3 + 2 chunks, budget 320 min each.)
+name: build-parts
+on:
+  workflow_dispatch:
+  push:
+    tags: ['v*']
+jobs:
+  core-1:
+    uses: ./.github/workflows/build-chunk.yml
+    with: { parts: core, save-key: "rel-${{ github.run_id }}-core-1" }
+  core-2:
+    needs: core-1
+    uses: ./.github/workflows/build-chunk.yml
+    with: { parts: core, restore-key: "rel-${{ github.run_id }}-core-1", save-key: "rel-${{ github.run_id }}-core-2" }
+  core-3:
+    needs: core-2
+    uses: ./.github/workflows/build-chunk.yml
+    with: { parts: core, restore-key: "rel-${{ github.run_id }}-core-2", save-key: "rel-${{ github.run_id }}-core-3", final: true }
+  lacz-1:
+    needs: core-3
+    uses: ./.github/workflows/build-chunk.yml
+    with: { parts: lacz, restore-key: "rel-${{ github.run_id }}-core-3", save-key: "rel-${{ github.run_id }}-lacz-1" }
+  lacz-2:
+    needs: lacz-1
+    uses: ./.github/workflows/build-chunk.yml
+    with: { parts: lacz, restore-key: "rel-${{ github.run_id }}-lacz-1", save-key: "rel-${{ github.run_id }}-lacz-2", final: true }
+  beeson-family:
+    needs: core-3
+    uses: ./.github/workflows/build-chunk.yml
+    # order matters: thirdparty imports BeesonColT29 (brz); beeson imports thirdparty (Wk84B1)
+    with: { parts: "brz thirdparty beeson e633", restore-key: "rel-${{ github.run_id }}-core-3", save-key: "rel-${{ github.run_id }}-bfam", final: true }
+  axioms:
+    needs: [lacz-2, beeson-family]
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { part: Core, key: lacz-2 }
+          - { part: Laczkovich, key: lacz-2 }
+          - { part: BeesonRosuZhang, key: bfam }
+          - { part: ThirdPartyBeeson, key: bfam }
+          - { part: Beeson, key: bfam }
+          - { part: Erdos633, key: bfam }
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    defaults:
+      run:
+        working-directory: lean
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o elan-init.sh
+          bash elan-init.sh -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - run: lake exe cache get
+      - uses: actions/cache/restore@v4
+        with:
+          path: |
+            lean/.lake/build
+            lean/.lake/release-progress
+          key: "rel-${{ github.run_id }}-${{ matrix.key }}"
+          fail-on-cache-miss: true
+      - name: Build the part aggregate (all its modules are already built)
+        run: lake build Erdos634.Release.${{ matrix.part }}
+      - name: Axiom gate
+        run: bash ../ci/scripts/axioms_gate.sh ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "axioms-${{ matrix.part }}", path: "lean/axioms-${{ matrix.part }}.txt" }

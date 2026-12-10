@@ -7,7 +7,7 @@ import Erdos634.Draft.TJCHand
 # Laczkovich, Combinatorica 10 (1990), Theorem 1 -- witness 2: a dissection into NON-congruent triangles
 
 NOTE, UNAUDITED.  Credit: Miklos Laczkovich (Combinatorica 10 (1990), Theorem 1), Beeson-Zhang.  Formalization debt, not progress
-on the /goal outcomes.  (Audit GAP-4 of internal working notes.)
+on the /goal outcomes.  (Audit GAP-4 of `internal working notes`.)
 
 `Erdos634.Draft.TJCHand.D : Dissection 3` cuts the triangle `T = (0,0),(4,0),(0,4)` into
 `P = (0,0),(2,0),(1,2)`, `Q = (0,0),(1,2),(0,4)`, `R = (2,0),(4,0),(0,4)`.  The tiles are pairwise NON-congruent (areas

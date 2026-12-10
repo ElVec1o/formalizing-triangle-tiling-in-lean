@@ -1,4 +1,4 @@
--- Draft/G3CS3Control.lean — G3C (work item FINISH, seat HILBERT). UNAUDITED. No sorry/native_decide.
+-- Draft/G3CS3Control.lean — G3C (work item internal notes, seat HILBERT). UNAUDITED. No sorry/native_decide.
 -- Premise-satisfiability + negative control for leaf S3Closed (`CompositeGen2.S3Closed`): the certified 84-tiling
 -- (`R84TilingBridge.dissection`, tile (2,3,4)*8 = (16,24,32), target (192,192,336) with angles (alpha, alpha, alpha+2beta)).
 -- Shows `not (S3Closed 84)` and `not (S3Chk 84)` (the leaf's decidable arithmetic check fails at the real N, (e,d)=(1,1)).

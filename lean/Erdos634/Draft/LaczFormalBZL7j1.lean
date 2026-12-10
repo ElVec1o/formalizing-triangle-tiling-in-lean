@@ -9,7 +9,7 @@ import Erdos634.Draft.LaczFormalRG9Geo
 --   `bz_poly_sides_all_c`    : same, and c not commensurable with a  ==>  every side of the polygon is a positive integer multiple of c            (BZ Lemma 3.4, any M).
 --   `poly_regular_of_balanced`, `bz_poly_balanced` : if moreover #alpha = #beta at every polygon corner then T is REGULAR and Laczkovich Thm 2.1 (via `thm21_partial4`, `bz_L7_polygon`) gives
 --                              Concl1 (M = 4) or Comm a b /\ Comm a c or Concl6 (M = 6); hence Comm a b /\ Comm a c for M not in {4, 6}.
--- NOT proved (gap, quoted in PROGRESS): for M >= 4 with ALL sides multiples of c and unbalanced corners the flux contradiction of `bz_allc_false` (triangle inequality + sign product) does not extend:
+-- NOT proved (gap, quoted in internal notes): for M >= 4 with ALL sides multiples of c and unbalanced corners the flux contradiction of `bz_allc_false` (triangle inequality + sign product) does not extend:
 --   a rhombus pattern n = (1,1,1,1), signs (+,+,-,-) satisfies  sum eps_i n_i = 0,  prod eps_i = 1  and the polygon inequality.  NOTE, UNAUDITED.
 -- Credit: Beeson-Zhang (arXiv 2604.01314v1, Lemmas 3.4-3.6), Laczkovich (DCG 48 (2012), Thm 2.1, Sect. 4, 7), Beeson.
 

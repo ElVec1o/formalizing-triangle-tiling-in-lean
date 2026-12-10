@@ -346,7 +346,7 @@ theorem cone_forces_horizontal (e1x e1y e2x e2y : ℝ)
 The `a`-advance case of the trichotomy moves the question one position along the wall toward its
 far end.  The wall is finite, so the recursion is a descent on the distance to the exit; the
 terminal position is blocked because the wall's end is a boundary point where the advance has no
-work item.  This is the induction that consumes the trichotomy, in the same relation to it as
+room.  This is the induction that consumes the trichotomy, in the same relation to it as
 `MarchStep.march_dies` stands to the chirality split. -/
 
 /-- **Finite descent along the wall.**  If the escape at distance `n + 1` from the exit forces the

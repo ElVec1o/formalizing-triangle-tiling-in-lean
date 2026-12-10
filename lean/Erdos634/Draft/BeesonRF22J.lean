@@ -1,7 +1,7 @@
 import Erdos634.Draft.BeesonMap18g
 
 /-!
-# Beeson (arXiv 1206.1974 v7), Theorem 11.18: the arithmetic filter without Lemma 11.13 on the legs (internal working notes, an earlier work stream)
+# Beeson (arXiv 1206.1974 v7), Theorem 11.18: the arithmetic filter without Lemma 11.13 on the legs (internal notes, the build)
 
 NOTE, UNAUDITED.  Credit: Michael Beeson (arXiv 1206.1974 v7, Lemmas 11.11-11.14, 11.16, 11.17, Theorem 11.18), Rosu, Zhang, Laczkovich, Paliy.  Formalization debt, not progress on the /goal outcomes.
 

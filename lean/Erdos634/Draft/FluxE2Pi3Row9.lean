@@ -1,4 +1,4 @@
--- Draft/FluxE2Pi3Row9.lean — ROW 9, "Lemma CF" (internal working notes,
+-- Draft/FluxE2Pi3Row9.lean — ROW 9, "Lemma CF" (`internal working notes`,
 -- §3.B Step 2): the boundary closed forms `Φ_{f_α} = ±μ(a+2b−2c)`, `Φ_{f_β} = ±μ(a+2b+2c)` on the
 -- base-α isosceles target, from `Draft/FluxE2Pi3Boundary.lean`'s general grid-boundary lemma; then
 -- composed with `Draft/FluxERow9Arith.lean`'s `Row9.iso_arith_core` as far as the geometry here
@@ -80,7 +80,7 @@ is out of this task's scope (it is `prop:rationality` and Lemma P's Bezout step,
 neither attempted here). This is stated plainly rather than forced: attempting a direct `rw` from
 `lemmaCF_alpha`/`_beta`'s real `Φ_{f_α}` into `iso_arith_core`'s integer `b·N = k²(a+2b)` would be a
 type error (`ℝ` vs `ℤ`) papered over by an unjustified cast, which is exactly the vacuous-conditional
-failure mode the project notes warns against. -/
+failure mode internal working notes warns against. -/
 
 /-! ## Witness: `BaseAlphaData` has a real geometric instance (angle/side consistency only)
 

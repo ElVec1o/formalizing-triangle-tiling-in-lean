@@ -6,7 +6,7 @@
 --   DEVIATION from the blueprint text: stated for tile edges of the side walks (what B2, B6 and the bridge consume), and with NO hypothesis on gamma, alpha,
 --   M (the argument does not use them; the blueprint's list of IVc hypotheses is a superset).  Hypotheses are those of `polytiling_rational`.
 --   `ivc_rat_boundary_c_dichotomy_lengths` : the length form (all sides positive multiples of c, or all sides n_a a + n_b b), as a corollary.
---   Witness: the hypotheses (regular, Comm a b, not Comm a c) are the ones of `ivc_rat_witness`/`ivc_final_ge5`; the hexagon of Part B P6 satisfies them (not rebuilt here).
+--   Witness: the hypotheses (regular, Comm a b, not Comm a c) are the ones of `ivc_rat_witness`/`ivc_final_ge5`; the hexagon of Part B P6 satisfies them (not rebuilt here). Update 2026-11-15: the hypotheses are witnessed in Lean by `rhexC_regular` (LaczFormalIVcRatWit2: regular hexagon of side 2 cut into 12 copies of the tile (1, 2, sqrt 3), a ~ b, c not ~ a, M = 6); the irrational-branch witness is `hexT` (LaczFormalIVcHexWit.hex_witness).
 -- NOTE, UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Lemma 4.7, Sect. 8.3), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalRG5GammaC
 

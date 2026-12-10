@@ -4,10 +4,10 @@
 -- `{s, t} = {3, N}` (`m₁ = N`, `m₂ = 3`), for both branches `γ = 2π/3` and `γ = π/3`, `α ∉ ℚπ`,
 -- reflections allowed, NOT necessarily edge-to-edge.  Imported via AllNew8.lean → All.lean (stale "NOT imported" header corrected 2026-10-04).
 --
--- CONDITIONAL, NOT A RESULT YET: the corpus has NO Lean dissection of an equilateral target by a
--- `2π/3` or `π/3` tile with `α ∉ ℚπ` (real ones exist on paper, e.g. Herdt's `N = 1944` by
--- `(3,8,7)`, `EquilateralScaling` header).  Only sub-hypotheses are witnessed
--- (Draft/FluxCRow5Witness.lean).  Theorem E itself still needs E7b (π/3 sign class and "no c-edge
+-- Update 2026-11-14 (comment only): real Lean dissections of an equilateral target by a `2π/3` or `π/3`
+-- tile DO exist (`G3CEqui135Control`, N = 1215; `G3CSixtyControl`, N = 1440), and `Row5.theoremE_twoPiThree` /
+-- `theoremE_sixty` are applied to them in the audit scratch `FBG_flux_Scratch20261114.lean` (fbg_U8b).
+-- Sub-hypotheses are also witnessed separately (Draft/FluxCRow5Witness.lean).  Theorem E itself still needs E7b (π/3 sign class and "no c-edge
 -- on ∂ABC"), E8 (side words `S = pa + qb + rc`) and the two irrationality closings.
 --
 -- Formalization debt on the prime-case VERIFIED path; not progress on the three /goal outcomes.

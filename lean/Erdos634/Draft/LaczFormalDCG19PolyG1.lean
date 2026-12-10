@@ -2,7 +2,7 @@
 --   ray convention) and the ALGEBRAIC part of the ear decomposition: parity(P) = parity(P without the ear vertex v) + parity(triangle u v w) in ZMod 2, for EVERY point.
 --   `crossc a b x` : the ray from x in direction +x_0 crosses the half-open edge [a,b); `parL` the crossing number of a closed vertex list; `parL_ear`.
 --   `SimplePoly n` : vertices, non-adjacent edges disjoint, adjacent edges meet only at the shared vertex, positive signed area; `region` = boundary + odd crossing number.
---   NOT done (exact blockers in PROGRESS_THM4POLY.md): parity of a triangle = its open interior; local constancy of parity off the boundary; ear/diagonal existence.
+--   NOT done (exact blockers in internal notes): parity of a triangle = its open interior; local constancy of parity off the boundary; ear/diagonal existence.
 -- NOTE, UNAUDITED.  Credit: Laczkovich (DCG 19 (1998), Thm 4), Beeson-Zhang.
 import Erdos634.Draft.LaczFormalDCG19PolyF
 

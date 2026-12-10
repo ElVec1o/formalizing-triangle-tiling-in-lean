@@ -15,7 +15,7 @@
 -- fixed coordinates (P32); here they are re-derived for the frame of an arbitrary real dissection.
 --
 -- Build: ApexFrameReal, MirrorStripR2Glue oleans in $S, then
---   Build only via the build script
+--   Build only via the build script <1|2|3> (never lake/lean directly; audit SL17, 2026-10-26).
 import Erdos634.Draft.ApexFrameReal
 import Erdos634.Draft.MirrorStripR2Glue
 

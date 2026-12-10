@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalL22Par
 /-!
 # Laczkovich Sect. 2: chart-level toolkit for the trapezoid lemmas
 
-NOTE, UNAUDITED.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94), Beeson, Beeson-Zhang, Zhang.
+NOTE, internal reading audit 2026-11-14, SOUND WITH GAPS (work items internal notes and fbg_Nov_part16_2026-11-14); axioms from Oct logs, not re-run 2026-11-14; no outside check.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94), Beeson, Beeson-Zhang, Zhang.
 
 * relabelling of `Δ` (`RTri.rot`, `RatSimDiss.relabel`): the lemmas are proved with the angle at vertex `0`; the
   angle at another vertex is obtained by rotating the labels;

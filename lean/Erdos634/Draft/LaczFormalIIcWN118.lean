@@ -1,5 +1,6 @@
 -- Draft/LaczFormalIIcWN118.lean -- Laczkovich (DCG 48 (2012), Sect. 6.3), Lemma 6.2: `iicNoKites_of_supply7`, the conditional with the supply shrunk to ONE hypothesis after R1, R2, R3, R4.
 -- PROVED: R1 (outermost cycle), R2 (chord family of the concave vertices), R3 (chords from the corners of `A`: exterior to the corner polygon, pairwise disjoint), R4 (Fig. 8 shapes of the ring quadrilaterals), the fan lemma, the printed-gap repair (corner polygon).
+-- Superseded note (2026-11-14): ExcInsideAll is proved in WN119-126; see WN127 (`iicSupply7_proved`, `iicNoKites_proved`).
 -- NAMED RESIDUE (`IIcSupply7`): (E) `ExcInsideAll` ONLY -- every exceptional point lies strictly inside every closed Gamma_kite chain (printed "C1deg contains all exceptional points", p. 359).
 -- NOTE, UNAUDITED.  No witness of the supply by design.  Credit: Laczkovich (DCG 48 (2012), Sect. 6.3), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalIIcWN117

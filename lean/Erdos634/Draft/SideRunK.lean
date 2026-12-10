@@ -1,7 +1,7 @@
 /-
-Draft/SideRunK.lean -- Stage 3b of the formalization of the side theorem of work item GAP3: Lemma N, the claim
+Draft/SideRunK.lean -- Stage 3b of the formalization of the side theorem of work item internal notes: Lemma N, the claim
 `K(s, j0)` by induction on `s − j0`, and the run lemma `L_k` for every `k < n`
-(internal working notes, sections 2-3).
+(`internal working notes`, sections 2-3).
 
 * `Ctx.m_clamp_nat`, `Ctx.D_of`: the tile across the `a`-edge of `U(i,j)` is `D(i,j)` as soon as the claim holds
   for the size `i+1` and `N_i(j)` is not a tile (steps (2a), (2b) of the proof);

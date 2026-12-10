@@ -11,7 +11,7 @@ Beeson-Rosu, Zhang, Laczkovich, Paliy.  Formalization debt, not progress on the 
 carrying, on the two sides of `rho`, one `c` edge and one non-`c` edge, then some `R` makes `QR` a `LinkC'` link.  It is exactly `wall_walk_maximal` (maximal run of `c` edges on the
 `c` side, the relation argument `wall_relation_contra`, and the `LinkC'` clauses); its ingredients so far proved: `relation_of_two_partitions`, `wall_hyps_of_internal`, `straddle_dichotomy`,
 `hNS_or_straddle`, `wall_relation_contra`, `edge_len_unique`.
-`h_i_of_mismatch`: `LinkOfMismatch` + `lemma71_real` give `h_i` of `lemma72_ii`.  Also: the same `LinkOfMismatch` at a BOUNDARY vertex would give `BoundaryAnalogue` (see PROGRESS_L71.md).
+`h_i_of_mismatch`: `LinkOfMismatch` + `lemma71_real` give `h_i` of `lemma72_ii`.  Also: the same `LinkOfMismatch` at a BOUNDARY vertex would give `BoundaryAnalogue` (see internal notes).
 -/
 
 open Erdos634.Geometry Erdos634.Draft.LaczFormal.Graph Erdos634.Draft.BeesonL71 Erdos634.BeesonMap22a Erdos634.BeesonL71

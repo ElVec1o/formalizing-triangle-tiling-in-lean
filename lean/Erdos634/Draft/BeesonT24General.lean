@@ -9,7 +9,9 @@ import Erdos634.Draft.BeesonT14General
 (`mu = lam a b (a+c)`), the isosceles triangle with base `mu a` and legs `mu c` (base angles `alpha + beta`)
 is tiled by `p^2 + q^2 + u^2 + t^2 + v^2 + 2 t r + 2 w h` copies of a triangle with sides `c, b, a`
 (`p = a c rho, q = b c rho, t = a^2 rho, w = lam a (a+c) - c rho, u = c w, v = a w`).
-Credit Beeson (arXiv 1206.2229), Beeson-Zhang, Zhang (arXiv 2512.22696), Laczkovich.  UNAUDITED.
+In the Lean statement the differences `lam a (a+c) - c rho` and `mu - c^2 rho` are natural-number subtractions; they are
+the true differences because `hr` and `hh` force them non-negative (see the `obtain ⟨w, hw⟩` and `obtain ⟨r, hrr⟩` steps in the proof, "w and r as naturals").
+Credit Beeson (arXiv 1206.2229), Beeson-Zhang, Zhang (arXiv 2512.22696), Laczkovich.  Internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes); no outside check.
 -/
 
 namespace Erdos634.BeesonT24General

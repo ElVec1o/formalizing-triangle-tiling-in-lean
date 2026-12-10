@@ -3,14 +3,14 @@ import Erdos634.Draft.LaczFormalUDims
 /-!
 # The band theorem, conditional on the rule `M(j)` of the hand proof
 
-**Update 2026-10-21 (work item LEAN_MJ): the hypothesis `MRule e f` is now a theorem, `MRule_holds e f`
+**Update 2026-10-21 (work item internal notes): the hypothesis `MRule e f` is now a theorem, `MRule_holds e f`
 (`LaczFormalMJFinal`), and `band_theorem_free` there is this theorem without the hypothesis.  The text below describes
 the state before that proof.**
 
 Erdős #634, base-`β` band.  Credit: the AI assistant (item 3, band program: Band Lemma, Prop. B1, the induction `M(j)`),
 Beeson–Roșu (Lemmas 28–37), Beeson, Laczkovich, Paliy, Zhang.  UNAUDITED.  Axiom-clean; no `sorry`.
 
-`PROOF_BAND.md` (internal working notes; audit internal working notes: sound with gaps):
+`PROOF_BAND.md` (`internal working notes`; audit `internal notes`: sound with gaps):
 for `e ≥ 2`, `M ≥ 2`, `f ≤ 2Me < f + e` the triangle `T_M(e,f)` has no dissection.  The proof is
 (1) B1 (no `a`-token, `2Me` `c`-tokens): **now Lean** (`b1_of_total`, from `band_lemma` and `thm_siderunall`);
 (2) the corner tokens, the walk, the run: **Lean** (`LaczFormalWalk*`);

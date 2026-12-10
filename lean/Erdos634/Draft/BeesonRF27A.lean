@@ -1,11 +1,11 @@
 import Mathlib
 
 /-!
-# Beeson (arXiv 1206.1974 v7), Theorem 11.18 range 16..44: the arithmetic filter needs NO three-tile "Z" count (internal working notes, an earlier work stream)
+# Beeson (arXiv 1206.1974 v7), Theorem 11.18 range 16..44: the arithmetic filter needs NO three-tile "Z" count (internal notes, the build)
 
 NOTE, UNAUDITED.  Credit: Michael Beeson (arXiv 1206.1974 v7, Lemmas 11.11-11.14, Theorem 11.18), Rosu, Zhang, Laczkovich, Paliy.  Formalization debt, not progress on the /goal outcomes.
 
-Finding (internal working notes).  `BeesonRF27A.t1118_weak` used `4 s1 <= N+1` and `2 s1 + s2 <= N`, which came from `|Z| >= 3` (three tiles touching neither leg) and `|U cap V| <= 2`.
+Finding (internal notes).  `BeesonRF27A.t1118_weak` used `4 s1 <= N+1` and `2 s1 + s2 <= N`, which came from `|Z| >= 3` (three tiles touching neither leg) and `|U cap V| <= 2`.
 Lemma 11.10 + 11.9 give only `|Z| >= 2`, and `|Z| >= 3` is not derived anywhere.  Here the filter is redone with the WEAKER counts that follow from `|U cup V| <= N` and `|U cap V| <= 2` alone
 (no `Z` at all): `n1 + n2 <= N + 2`, `n1 >= 2 s1 - 1`, `n1 <= n2` give `4 s1 <= N + 4` and `2 s1 + s2 <= N + 3`.
 `t1118_weak`: no data with these weaker bounds for `N in 16..44`, `N not in {20,28,36,44}` (kernel check, `CoreW N`).  So the `Z` count is not needed; the survivors are the same four values.

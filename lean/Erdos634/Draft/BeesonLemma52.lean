@@ -4,11 +4,11 @@ import Mathlib.Tactic
 # Beeson (arXiv 1206.2229v4) Lemma 52: the dichotomy for a rational tile with `3 alpha + 2 beta = pi`
 
 Tile `(a,b,c)`, `b = c - a^2/c`, i.e. `a^2 = c (c - b)`, `0 < b < c` natural numbers.  The printed
-identity is `b (a^2+b^2) - a^2 c = -(c^3 - 2 b c^2 + b^2 c - b^3)` (the signs are lost in the text
-extraction; verified here by `ring`), and for rational `b/c` neither side vanishes (rational root
+identity is `b (a^2+b^2) - a^2 c = -(c^3 - 2 b c^2 + b^2 c - b^3)` (the minus sign of the printed
+right-hand side is dropped by text extraction; verified here by `ring`), and for rational `b/c` neither side vanishes (rational root
 test: `x^3 = (1-x)^2` has no rational root in `(0,1)`).  Hence exactly one of (i)
 `c + b^2/c < a^2/b + b` and (ii) `a^2 c < b (a^2+b^2)` holds.  Credit Beeson (arXiv 1206.2229),
-Laczkovich.  UNAUDITED.
+Laczkovich.  Internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes); axioms from Oct logs, not re-run 2026-11-14; no outside check.
 -/
 
 namespace Erdos634.BeesonLemma52

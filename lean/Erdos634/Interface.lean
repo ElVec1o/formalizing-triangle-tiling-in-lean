@@ -91,7 +91,7 @@ theorem side_walk_of_Q'_eq (e f m : Nat) (D : BaseBeta e f m) (q : Nat) (hq : D.
   exact D.walk_side
 
 /-- **`side_no_b` at m = 1, member (1,2).** With `e = 1, f = 2` the side equation and the γ-trap
-leave no space for a b-edge: `P'·2 + Q'·3 + R'·4 = 8` with `R' ≥ 1` forces `Q' = 0`. -/
+leave no room for a b-edge: `P'·2 + Q'·3 + R'·4 = 8` with `R' ≥ 1` forces `Q' = 0`. -/
 theorem side_no_b_1_2 (D : BaseBeta 1 2 1) : D.Q' = 0 := by
   have h := D.walk_side
   have hr := D.gamma_trap

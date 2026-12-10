@@ -1,5 +1,5 @@
 /-
-Draft/H1iSLMain.lean — atom H1.i (sign lemma SL) of internal working notes §4.
+Draft/H1iSLMain.lean — atom H1.i (sign lemma SL) of `internal working notes` §4.
 
 Setting.  `D : CongruentDissection N`, `K ⊆ ℝ` a subfield containing every tile/target corner coordinate and every tile
 edge length (`hlen`; in Case D, after the similarity `b = 1`, the lengths are `a, b, c ∈ K`), `ψ : K →+* ℝ` any ring

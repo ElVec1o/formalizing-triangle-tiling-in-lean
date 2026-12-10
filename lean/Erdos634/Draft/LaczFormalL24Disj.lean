@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalL24Cover
 /-!
 # Theorem 2.4, first triple: pairwise disjointness of the five pieces of Fig. 4
 
-NOTE, UNAUDITED.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94, Theorem 2.4, Fig. 4), Beeson, Beeson-Zhang, Zhang.
+NOTE, internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes); no outside check.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94, Theorem 2.4, Fig. 4), Beeson, Beeson-Zhang, Zhang.
 Five separating lines: `BC`, `t = 1`, `s = τ`, `CD`, `AD`.
 -/
 

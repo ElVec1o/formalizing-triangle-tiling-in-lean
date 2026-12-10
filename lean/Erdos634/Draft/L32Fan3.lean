@@ -17,7 +17,7 @@ IRREGULAR in the sense of `IrregularIdx` (corner counts B (1,0,0), C (1,0,0), M 
 `alpha` (similar triangles have equal angle multisets), so these are continuum many non-similar triangles with irregular tilings.
 
 This covers only the case N = 3 of the printed Remark 2.3 (whose own fan has N-2 = 1 tile for N = 3, hence is not irregular);
-N = 4 is `L32Fan4`; N >= 5 is recorded as open in internal working notes.
+N = 4 is `L32Fan4`; N >= 5 is recorded as open in `internal working notes`.
 -/
 
 namespace Erdos634.Draft.L32Fan3

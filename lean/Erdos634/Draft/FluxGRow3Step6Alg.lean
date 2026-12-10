@@ -1,4 +1,4 @@
--- Draft/FluxGRow3Step6Alg.lean — row 3 (internal working notes), Proposition RP, Step 6 for GENERAL N:
+-- Draft/FluxGRow3Step6Alg.lean — row 3 (internal notes), Proposition RP, Step 6 for GENERAL N:
 -- the coefficient algebra, with no geometry. Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).
 --
 -- Formalization debt on an already paper-level-PROVED result (row3 PROOF.md, Prop RP). Not /goal

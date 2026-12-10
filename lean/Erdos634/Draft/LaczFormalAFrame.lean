@@ -5,7 +5,7 @@ import Erdos634.Draft.SideRunGArith
 # Lemma A(j) (thick analogue of M(j)): the exchanged frame, the exact statement, the arithmetic, the threshold control
 
 Erdős #634, base-`β` row.  Credit: the AI assistant (Lemma A(k) proposal), Beeson–Roșu, Beeson, Laczkovich, Paliy; hand proof
-internal working notes.  UNAUDITED.  Axiom-clean; no `sorry`.
+`internal working notes`.  UNAUDITED.  Axiom-clean; no `sorry`.
 
 PROVED here (unconditional): the cell angles of the exchanged frame (`AFrame`: `|e0| = a` along the base, `|v| = c` along the
 leg, `|v − e0| = b`; `aBG` cells `UpA`: `β` at `(x,y)`, `γ` at `(x+1,y)`, `α` at `(x,y+1)`; `DownA`: `α` at `(x+1,y)`,

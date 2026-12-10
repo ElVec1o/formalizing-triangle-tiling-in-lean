@@ -8,9 +8,10 @@ NOTE, UNAUDITED.  Credit: Michael Beeson (arXiv 1206.2229 v4, Lemma 8), Beeson-R
 Formalization debt, not progress on the /goal outcomes.
 
 * `tile_last_ray_unique`: at most one tile ends on a given virtual ray.
-* `neighbor_identity`: `Q` a non-corner point of side `m`, Tile 1 (`t1`, `beta` at `Q`, edge `QP` on the side) and Tile 3 (`t3`, `gamma` at `Q`, an edge on the side
+* `neighbor_identity` is NOT in this file: it is `BeesonFan8Identity.neighbor_identity` (BeesonFan8Identity.lean:20), which imports this file.  This file contains `tile_last_ray_unique` only.
+  (Earlier wording of this header, kept for orientation; the exact statement is in BeesonFan8Identity.lean: `Q` a non-corner point of side `m`, Tile 1 (`t1`, `beta` at `Q`, edge `QP` on the side) and Tile 3 (`t3`, `gamma` at `Q`, an edge on the side
   ending at `Q`), `alpha/beta` irrational, `gamma > pi/2`, `a < b`, `a < c`, `|QP| = c`.  Then the third tile `z` at `Q` has `alpha` at `Q`, a vertex `W` of
-  `z` lies on the ray `QR`, and `R` is in the open edge `QW`.
+  `z` lies on the ray `QR`, and `R` is in the open edge `QW`.)
 -/
 
 open Erdos634.Geometry Erdos634.BeesonMap22a Erdos634.Draft.LaczFormal.Graph

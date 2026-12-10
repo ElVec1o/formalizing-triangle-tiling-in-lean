@@ -1,7 +1,7 @@
 -- Draft/LaczFormalRG4Walk.lean -- Case IV (gamma = pi/3): walks of tiles along an edge of the polygon.  The junction of two consecutive tiles lies in the open edge;
 -- the local step lemma `edge_consec` propagates (i) a {beta,gamma} type pair, (ii) alpha at the tail forwards, (iii) alpha at the head backwards, along the whole walk:
 -- the four RULES R1 (pair copied from first to last tile), R1' (from last to first), R2 (alpha at the first tile's tail gives alpha at the last tile's tail), R3 (alpha at the last tile's head gives alpha at the first tile's head).
--- UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Lemma 4.3 and its proof, Fig. 3), Beeson, Beeson-Zhang.
+-- Internal reading audit 2026-11-14, SOUND WITH GAPS (work items internal notes and fbg_Nov_part11_2026-11-14, `walk_prop_forward/backward`, `walk_rules`; hypotheses of `walk_rules` and `edge_multiple` not witnessed in the corpus, G-NOV11-1); no outside check.  Credit: Laczkovich (DCG 48 (2012), Lemma 4.3 and its proof, Fig. 3), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalRG4Side
 
 open scoped Classical

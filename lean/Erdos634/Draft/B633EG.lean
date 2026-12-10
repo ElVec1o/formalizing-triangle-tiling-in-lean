@@ -7,7 +7,7 @@ import Erdos634.Draft.B633NL3
 /-!
 # B633EG: Props 19-22 of Beeson-Laczkovich-Zhang PROVED (`B633ND.E19 .. E22`), and the hypothesis-free forms of every statement that used them
 
-NOTE, UNAUDITED.  Credit: Beeson-Laczkovich-Zhang (Props 19-22 and everything below), work item `E19_22_PROOFS_2026-10-26` (the 2-isogeny descent proofs), Fermat, Euler, Mordell, Cassels.
+NOTE, UNAUDITED.  Credit: Beeson-Laczkovich-Zhang (Props 19-22 and everything below), work item `internal notes` (the 2-isogeny descent proofs), Fermat, Euler, Mordell, Cassels.
 `e19 .. e22` are the named hypotheses of `B633ND` (the four rank-0 elliptic-curve facts), now THEOREMS (`B633EF.E19_proved`, `B633ED.E20_proved`, `B633EE.E21_proved`, `B633EC.E22_proved`; standard axioms, no `sorry`).
 The hypothesis-free forms: `thm1_iff_unc` (Erdos 633 Theorem 1, the full iff), `thm1_backward_unc`, `thm3_unc` (Theorem 3), `prop26_unc`, `prop27_unc`, `prop28_unc`, `prop30_unc`, `thm32_exist1_unc`, `thm32_exist2_unc`
 (the existence halves of Theorem 32).  The older statements (with the four hypotheses) are unchanged and remain valid.

@@ -1,7 +1,7 @@
 -- Draft/LaczFormalRG4GkHead.lean -- Case IV (gamma = pi/3): Lemma 8.1(i), the `Gamma_k` part, for a dissection of a convex polygon and arbitrary tile angles with `alpha + beta = 2 gamma = 2 pi/3`.
 -- The head `X` of an edge of `Gamma_k` is the tail of an edge of `Gamma_a` or of `Gamma_k`.  Weight-free replacement of `LaczFormalGraphGk.gk_head_out`
 -- (which was for the three equilateral-target tiles only): collinearity of rays is decided by the type counts of blocks (`RegFan.colG`, `block_eq`).
--- UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), proof of Lemma 8.1), Beeson, Beeson-Zhang.
+-- Internal reading audit 2026-11-14, SOUND WITH GAPS (work items internal notes and fbg_Nov_part15_2026-11-14; Lean not re-run); no outside check.  Credit: Laczkovich (DCG 48 (2012), proof of Lemma 8.1), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalRG4GkFan
 
 open scoped Classical

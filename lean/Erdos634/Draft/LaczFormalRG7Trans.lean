@@ -2,7 +2,7 @@
 -- two tiles on the same side of a line with a common vertex `H` on the line, `H` an inner point of a side of a tile on the other side, such that exactly one of the two sides on the line has
 -- length `a`  ==>  an edge of `Gamma_a` starts at `H` (no hypothesis that `H` is the head of an edge).  Four variants (both tiles left / right of the line; order `a, not a` or `not a, a`)
 -- are covered by two lemmas (`trans_left`, `trans_right`), each with the hypothesis `(a, not a) or (not a, a)`.  Then the `Gamma_c` form (`gc_transition_*`).
--- UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Lemmas 4.2, 4.5), Beeson, Beeson-Zhang; the proof reuses the project's `ga_head_sectors_*`, `head_cfg_edge`.
+-- Internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes); no outside check.  Credit: Laczkovich (DCG 48 (2012), Lemmas 4.2, 4.5), Beeson, Beeson-Zhang; the proof reuses the project's `ga_head_sectors_*`, `head_cfg_edge`.
 import Erdos634.Draft.LaczFormalRG5GammaC
 
 open scoped Classical Fin.NatCast

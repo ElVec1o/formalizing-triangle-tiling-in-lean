@@ -1,7 +1,7 @@
 /-
 # Lemma S, Lemma C's Consequence (T1): the odd-character criterion for R(a)
 
-Source: internal working notes P2, Lemma C, "Consequence (T1)":
+Source: `internal working notes` P2, Lemma C, "Consequence (T1)":
 
   e ∈ R(a) ⟺ Σ_j e_j [x_j]_χ = 0 for every odd χ mod n,
   where [x]_χ is the right side of Lemma C without the factor B_{1,χ̄*}.

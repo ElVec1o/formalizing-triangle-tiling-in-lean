@@ -2,7 +2,7 @@
 -- `ct g u w` = triangle with vertices (g+u, g+w, g) (model order: alpha, beta, gamma), `Par g u w` = the parallelogram g + [0,1]u + [0,1]w,
 -- `cellD` = the two-triangle `CongruentRegionDissection 2` of `Par` (second tile = point reflection), all congruent to the model `iTiling.C.model`
 -- (the tile (1,3,sqrt7), gamma = pi/3) whenever |u|^2 = 9, |w|^2 = 1, u.w = 3/2 (either orientation).  `regular_union`: RegularPQ is preserved by `unionCongruentRegion`.
--- NOTE, UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Sect. 2 (vi), 8.3), Beeson-Zhang.
+-- NOTE, internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes); no outside check.  Credit: Laczkovich (DCG 48 (2012), Sect. 2 (vi), 8.3), Beeson-Zhang.
 import Erdos634.Draft.LaczFormalIVcIrrWit
 import Erdos634.SssCongruent
 

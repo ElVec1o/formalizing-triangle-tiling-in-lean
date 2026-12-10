@@ -8,7 +8,7 @@ import Erdos634.Draft.LaczFormalL26Beeson
 # Beeson (arXiv 1206.2229v4) Corollary 5: every rational tile with `3 alpha + 2 beta = pi` has an isosceles
 triangle with base angles `alpha + beta` that is tiled (up to similarity) by it
 
-NOTE, UNAUDITED.  Credit: Beeson (arXiv 1206.2229), Laczkovich (Discrete Math. 140 (1995)), Beeson-Zhang, Zhang.
+NOTE, UNAUDITED (reading audit of the parts read, 2026-11-14: SOUND WITH GAPS, internal notes; unread parts listed there, G-U6c3-2).  Credit: Beeson (arXiv 1206.2229), Laczkovich (Discrete Math. 140 (1995)), Beeson-Zhang, Zhang.
 
 Printed: *Let `3 alpha + 2 beta = pi` and the tile be rational.  Then for some `N`, some isosceles triangle with base
 angles `alpha + beta` can be `N`-tiled by the tile.*  Proof printed: by Lemma 52 either Laczkovich's construction
@@ -25,6 +25,8 @@ GAP CHECK (honest): the split is NOT at the truncated 0.5698.  Thm 23 as printed
 the rational root test shows equality never holds, so there is no gap.  `cor5_rational` removes the integer
 assumption: any `R : RTri` (rational sides) with `b c = c^2 - a^2` is rescaled to coprime naturals (`rat_scale`) and
 the conclusion transported by `scaleTri`.
+Numbering and scale: v5 of the Beeson paper numbers this statement Corollary 4; the printed tile scale is 1, the Lean statement has tile
+scale `s` (dilate the whole dissection by `1/s`).
 -/
 
 namespace Erdos634.BeesonCor5

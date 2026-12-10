@@ -1,7 +1,7 @@
 -- Draft/LaczFormalIIcWN83.lean -- Laczkovich (DCG 48 (2012), Sect. 6.3, p. 359), Lemma 6.2, R1 at tile level: the OUTERMOST Gamma_kite cycle.
--- Printed: "C_{i+1} in C_i-interior"; C_1 contains all other cycles.  Here: (a) `chain_mem_of_share`: two closed Gamma_kite chains sharing a vertex have the same vertex set (predecessors are unique, `gkite_pred_le_one`);
+-- Printed: "C_{i+1} in C_i-interior"; C_1 contains all other cycles.  Here: (a) `chain_mem_of_share`: if two closed Gamma_kite chains share a vertex then the starting vertex of each lies on the other (predecessors are unique, `gkite_pred_le_one`);
 -- (b) `gkite_cycles_edge_disjoint`: vertex-disjoint cycles are EDGE-disjoint (`gkite_edges_meet`: distinct edges meet only in common endpoints);
--- (c) `r1_outermost_cycle`: given a point `z` of nonzero winding number inside EVERY cycle (hypothesis `hz`: the printed "C1deg and C2deg contain the exceptional points", NOT proved here), some cycle `C` carries every Gamma_kite vertex
+-- (c) `r1_outermost_cycle` (stated in LaczFormalIIcWN84, not in this file): given a point `z` of nonzero winding number inside EVERY cycle (hypothesis `hz`: the printed "C1deg and C2deg contain the exceptional points", NOT proved here), some cycle `C` carries every Gamma_kite vertex
 -- either as one of its vertices or in its degree region `{wind <> 0}`.  The edge of maximal real part over all Gamma_kite edges selects `C`.
 -- NOTE, UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Sect. 6.3), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalIIcWN82

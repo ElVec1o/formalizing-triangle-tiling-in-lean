@@ -3,7 +3,7 @@ Draft/SideRunGJChord.lean -- written 14 October 2026.  UNAUDITED.  In `AllThresh
 plan for `thm:cornerrun` (piece 1): the ℓ-CHORD PRINCIPLE WITH (K1) AT AN ARBITRARY ROW `j*`.
 
 Paper: Theorem `thm:cornerrun`; the proof uses the statement `K(s', j0)` with (K1) at `0 ≤ j* ≤ j0` ("the general form is needed for
-Theorem `thm:cornerrun`, and the proof is the same"); internal working notes, Section on Theorem C.
+Theorem `thm:cornerrun`, and the proof is the same"); `internal working notes`, Section on Theorem C.
 
 ====================================================================================================================================
 STEP 0.  PLAN FOR `thm:cornerrun` AND `cor:thickw` (written after reading the whole paper proof of both, lines 3940-4400 of
@@ -36,7 +36,7 @@ DECISION ON DUPLICATION (taken 14 October 2026 by the project): option (R).  The
     need no change (dot notation finds the parent namespace).  So only `rowG`, `noNG`, `K_allG`, `run_diesG` are re-proved over
     `CtxJ` (modules J3, J4), with the `js = 0` statements re-derived as corollaries.
 
-MODULES (estimated lines; each built by `code/a build script, ~5 min).
+MODULES (estimated lines; each built by `the build script`, ~5 min).
   J1  SideRunGJChord      ~330   THIS FILE: `K1J`, `chordJ`, `CtxJ`, `phiJ`, `of_K1J`, `of_ctxG`.
   J2  (not needed under (R))
   J3  SideRunGJRow        ~280   `AGJ`, `rowJ` (js <= j), `rowG_via_J`.

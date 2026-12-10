@@ -3,7 +3,7 @@
 --                       (Lemma 10.1 and the "no two gamma at a boundary vertex" step of Lemma 10.6, printed with p, q);
 --   `witness_1125_center` : the certified 1125-tiling of the isosceles (150,150,225)*16 triangle by the tile (4,5,6)*16 (Herdt/Zhang, G3GControl.D) satisfies EVERY hypothesis of
 --                       `exists_center_a2` (Beeson Lemma 10.2) and so has a centre vertex (counts (0,2,3)).  (The witness is for the hypotheses of the Lean lemma, i.e. non-vacuity.)
--- NOT here: link graphs Gamma_b, Gamma_a, Gamma_c on a real fan, Lemmas 10.3-10.6 geometric parts (see PROGRESS).  NOTE, UNAUDITED.
+-- NOT here: link graphs Gamma_b, Gamma_a, Gamma_c on a real fan, Lemmas 10.3-10.6 geometric parts (see internal notes).  NOTE, UNAUDITED.
 -- Credit: Beeson (arXiv 1206.1974v7), Herdt, Zhang (the 1125-tiling), Beeson-Zhang (arXiv 2604.01314), Laczkovich.
 import Erdos634.Draft.LaczFormalBZL7e1
 import Erdos634.Draft.LaczFormalBZL7d5b

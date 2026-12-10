@@ -8,7 +8,7 @@ Tile `(a, b, c) = (u², v² - u², uv)`, `γ = 2α`, `u < v < 2u`.  If `(v²-u²
 The macro-dissection (seven tile-similar triangles of scales `K·{u⁵v, u⁶, u⁴b, u³vb, uvb², u²v²b, v²b²}` + one
 `α`-parallelogram `U × V`, `U = K u⁵ v b`, `V = K ((v²-u²)³v² - u⁸)`) is due to M. Laczkovich (reported in Beeson,
 "Tilings of an isosceles triangle", sec. 9; our reconstruction `rust/g3g/src/bin/recon.rs`, uniformization in `(u,v)` by
-the DISCOVERY work item).  The geometry is `Draft.LaczGeom`, the tilings of the pieces are `Draft.LaczTile`; here: assembly,
+the internal notes work item).  The geometry is `Draft.LaczGeom`, the tilings of the pieces are `Draft.LaczTile`; here: assembly,
 volume count, natural-number statement.  UNAUDITED.  No sorry, no native_decide.
 -/
 import Erdos634.Draft.LaczTile

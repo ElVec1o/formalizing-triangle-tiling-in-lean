@@ -2,7 +2,7 @@ import Erdos634.Draft.LaczFormalREG6BOIS
 import Erdos634.VertexFigureReal
 
 /-!
-# Beeson TT-I (arXiv 1206.2231) Lemma 1, geometric step (internal working notes)
+# Beeson TT-I (arXiv 1206.2231) Lemma 1, geometric step (internal notes)
 
 NOTE, UNAUDITED.  Credit: Beeson (arXiv 1206.2231), Beeson-Rosu, Zhang, Laczkovich.  Formalization debt, not /goal progress.
 

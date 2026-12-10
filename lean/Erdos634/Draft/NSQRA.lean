@@ -1,4 +1,4 @@
--- Draft/NSQRA.lean — work item FINISH, seat GONTHIER, item NSQ.  R-A (S5, target (α+β, α+β, α)) WITHOUT `Squarefree N`:
+-- Draft/NSQRA.lean — work item internal notes, seat GONTHIER, item NSQ.  R-A (S5, target (α+β, α+β, α)) WITHOUT `Squarefree N`:
 -- copy of `RASquarefree.raStatement_sqfree` where the single squarefree step `ra_arith_sqfree` is replaced by the arithmetic
 -- hypothesis `RADvd N` (`N ∣ (f−e) K`).  UNAUDITED.  Formalization debt, NOT /goal progress.  No sorry, no native_decide.
 import Erdos634.Draft.RAAssemble

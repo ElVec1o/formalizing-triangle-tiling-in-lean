@@ -21,7 +21,7 @@ open hypothesis left, the local wall
 `RouteOneBoundaryA.flank_at_route1uniform`, `NormalPosition.flank_at_route1uniform_of_congruent`),
 tagged `OPEN` in the companion as `rem:routeoneopen`.
 
-the project notes records that "the `e = 1` side and the `e ≥ 2` side are the same wall in different
+`internal working notes` records that "the `e = 1` side and the `e ≥ 2` side are the same wall in different
 costumes", and `erdos-634-obstructions.tex`'s `prop:threecostumes` *(iii)* says
 `conj:advance` "is the crossing question by construction".  That is a statement about the paper's
 informal `def:crossQ`:

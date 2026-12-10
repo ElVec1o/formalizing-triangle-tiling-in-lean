@@ -2,7 +2,7 @@
 -- (audit internal working notes, gaps 2, 4, 5).  What is proved here, with the DEFECT BOUND as an explicit hypothesis `hdef`:
 --   * `corner_units`/`corner_data`: each polygon vertex carries (cnt0, cnt2) in {(1,0),(2,0),(0,1)} (angle pi/3, 2 pi/3, 2 pi/3), and the units sum to 3 (M-2);
 --   * `caseIII_close`: if the number of non-clean sides (a side is clean iff `NormSide` and `NoEdgeSide`, the two hypotheses of Lemma 4.3) satisfies  3 * #nonclean + P <= R
---     (P = sum of cnt0, R = sum of cnt2 over the polygon vertices; to be supplied by `caseIII_defects` of the other work stream), then M = 4, the corners are (G, A, G, A), and every side is clean;
+--     (P = sum of cnt0, R = sum of cnt2 over the polygon vertices; to be supplied by `caseIII_defects` of the other AI reader), then M = 4, the corners are (G, A, G, A), and every side is clean;
 --     the pigeonhole of the audit (a clean side with single-gamma corners at both ends) is closed by `side_no_gg_a` (Lemma 4.3 (i)), the `gamma at tail/head` fact is extracted exactly as in `caseI_a`;
 --   * `caseIII_concl1`: in that case Conclusion (i) of Theorem 2.1 (Lemma 4.3 (ii) `gamma_vertex_multiple` + Lemma 4.1 `lemma41_poly`, parallelogram via `quad_parallelogram_gen`).
 -- The parallelogram identity v0+v2=v1+v3 from the angles was ALREADY `quad_parallelogram_gen` (RG9Geo): audit gap 5 needed no new geometry.
@@ -149,7 +149,7 @@ theorem caseIII_close (D : CongruentRegionDissection N) [HasFansC D.toRegionDiss
 
 set_option maxHeartbeats 3200000 in
 /-- **Conclusion (i) of Theorem 2.1 from the corner-side closure** (Case IIIa; IIIb by the relabelling of `caseIII_count'`, not done here).  Hypothesis `hdef` is the defect bound of the L71 repair
-(`3 * #non-clean sides + P <= R`), supplied by the other work stream's `caseIII_defects`; `NotComb a b c` is the IIIa hypothesis. -/
+(`3 * #non-clean sides + P <= R`), supplied by the other AI reader's `caseIII_defects`; `NotComb a b c` is the IIIa hypothesis. -/
 theorem caseIII_concl1 (T : PolyTiling N M) (idx : Fin N → Equiv.Perm (Fin 3)) (hA : ∀ i v, angleAt T.C.model (idx i v) = angleAt (T.C.tile i) v)
     (hcnt : ∀ X, cnt T.C idx X 0 = cnt T.C idx X 1) (hγ : angleAt T.C.model 2 = 2 * Real.pi / 3)
     (hnc : NotComb (slen T.C 0) (slen T.C 1) (slen T.C 2))

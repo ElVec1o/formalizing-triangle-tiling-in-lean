@@ -1,5 +1,5 @@
 /-
-Draft/SideRunTools.lean -- general tools for the formalization of the side theorem of work item GAP3 (no fact about a
+Draft/SideRunTools.lean -- general tools for the formalization of the side theorem of work item internal notes (no fact about a
 particular target or lattice).
 
 * `lin a b`: the linear functional `p ↦ a p₀ + b p₁`;

@@ -40,7 +40,7 @@ placement rule.
   exhibited as actual coordinate triangles: two tiles for B1, six for B2, each proved congruent to
   `(6,5,9)` (`sides_*`), each proved inside the target (`inside_*`), with pairwise disjoint
   interiors (`disj_*`).  Without these the blocking lemmas would be statements about a
-  configuration that might not exist — the vacuity trap the project notes names.
+  configuration that might not exist — the vacuity trap `internal working notes` names.
 
 Every coordinate is exact in `ℚ(√32)`; `rr = √32 = 4√2`.  No `sorry`; axioms are the standard three.
 -/

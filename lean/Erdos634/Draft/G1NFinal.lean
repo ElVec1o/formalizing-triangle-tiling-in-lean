@@ -7,7 +7,8 @@ import Erdos634.Draft.R8F2to4Bridge
 import Erdos634.Draft.F1FreeProof
 import Erdos634.Draft.FluxCRow5TwoPiThreeFull
 import Erdos634.Draft.FluxERow2S
-import Erdos634.Draft.G3CIsoControl
+-- internal notes cut (2026-12-10): was `import Erdos634.Draft.G3CIsoControl`; the control moved to `Erdos634.Draft.G1NFinalControls`.
+import Erdos634.Draft.G3CAng
 
 /-!
 # G1N (2026-10-03), part 1: `prop:reduction` for PRIME N with NO integer-tile hypothesis.   NEW file.  UNAUDITED.
@@ -202,20 +203,8 @@ theorem reduction_tiling_final {N : ℕ} (D : CongruentDissection N) (hN : N.Pri
       ¬ (∀ i, D.target.angleAt i = Real.pi / 3) :=
   (tp_prime_excluded D hN h3 hα hm hns).elim
 
-/-! ## Witnesses / negative control.
-Every hypothesis of `tp_prime_excluded` except `N.Prime` is satisfied by the REAL certified 2673-tile tiling
-(`G3CIsoControl.D`: tile `1890 (3,5,7)`, isosceles target), and `2673` is not prime. -/
-
-open Erdos634.Draft.G3CIsoControl in
-theorem control_hypotheses_minus_prime :
-    ∃ (N : ℕ) (D : CongruentDissection N) (α a b c : ℝ), 3 < N ∧ ¬ N.Prime ∧ IrrPi α ∧
-      D.model.TwoPiThreeData α a b c ∧ ¬ SimilarTM D := by
-  refine ⟨_, D, α, 1890 * 3, 1890 * 5, 1890 * 7, ?_, ?_, α_irr, data, ?_⟩
-  · rw [Erdos634.Draft.G3CIso2673.cert_len]; norm_num
-  · rw [Erdos634.Draft.G3CIso2673.cert_len]; exact Erdos634.Draft.ISUMain.control_N_not_prime
-  obtain ⟨-, -, ⟨i, j, hij, h⟩, -⟩ := Erdos634.Draft.ISUMain.control_hypotheses
-  exact not_similar D α_irr data
-    ⟨i, j, hij, Erdos634.Draft.ISUMain.angleAt_eq_of_oppLen_eq _ i j hij h⟩
+/-! ## Witnesses / negative control: moved (internal notes cut, 2026-12-10) to `Erdos634.Draft.G1NFinalControls`,
+same namespace and name (`control_hypotheses_minus_prime`, on the certified 2673-tile tiling). -/
 
 end Erdos634.Draft.G1NFinal
 
@@ -224,4 +213,3 @@ end Erdos634.Draft.G1NFinal
 #print axioms Erdos634.Draft.G1NFinal.tp_prime_excluded
 #print axioms Erdos634.Draft.G1NFinal.tp_prime_excluded_mod3
 #print axioms Erdos634.Draft.G1NFinal.reduction_tiling_final
-#print axioms Erdos634.Draft.G1NFinal.control_hypotheses_minus_prime

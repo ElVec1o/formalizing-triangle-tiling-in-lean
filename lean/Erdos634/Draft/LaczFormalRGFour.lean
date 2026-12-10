@@ -1,5 +1,5 @@
 -- Draft/LaczFormalRGFour.lean -- S3 of PLAN_THM21: port of LaczFormalGraphFour to `RegionDissection` (dissection-dependent declarations only; the rest is used
--- from the original module).  UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Sect. 4), Beeson, Beeson-Zhang; port of the project's LaczFormalGraphFour.
+-- from the original module).  Internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes; Lean not re-run); no outside check.  Credit: Laczkovich (DCG 48 (2012), Sect. 4), Beeson, Beeson-Zhang; port of the project's LaczFormalGraphFour.
 import Erdos634.Draft.LaczFormalRGHeadFan
 import Erdos634.Draft.LaczFormalGraphFour
 
@@ -128,7 +128,8 @@ theorem gk_of_codes (D : CongruentRegionDissection N) (idx : Fin N → Equiv.Per
 
 
 /-- **Lemma 4.2 for real tilings (head with three corner tiles).**  At a head `H` (configuration `HeadCfg`) whose three corner tiles have pairwise distinct types
-(a normal vertex, `α+β+γ = π`) or are all of type `γ` (`3γ = π`), an edge of `Γ_a` or of `Γ_k` starts at `H`. -/
+(a normal vertex, `α+β+γ = π`) or are all of type `γ` (`3γ = π`), an edge of `Γ_a` or of `Γ_k` starts at `H`.
+(The normal-vertex branch is Laczkovich 2012 Lemma 4.2; the three-`γ` branch and the `Γ_k` alternative are Lemma 8.1 (i).) -/
 theorem head_out_edge (D : CongruentRegionDissection N) [HasFansC D.toRegionDissection] (idx : Fin N → Equiv.Perm (Fin 3))
     (hidx : ∀ i k k', dist ((D.tile i).pts k) ((D.tile i).pts k') = dist (D.model.pts (idx i k)) (D.model.pts (idx i k')))
     (hnc : NotComb (slen D 0) (slen D 1) (slen D 2)) (hab : slen D 0 ≠ slen D 1) (hac : slen D 0 ≠ slen D 2)

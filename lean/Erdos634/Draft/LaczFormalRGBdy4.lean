@@ -1,6 +1,6 @@
 -- Draft/LaczFormalRGBdy4.lean -- S4 of PLAN_THM21: at a vertex `U` in the relative interior of an edge of the polygon, the two tile sides of the walk along the edge that meet at `U`
--- are both of length `a` or both not (Laczkovich Lemma 9.1 (iii), the argument "an edge of Gamma_a must start from U_i"), for `gamma = pi/2`.
--- UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Lemma 9.1 (iii)), Beeson, Beeson-Zhang.
+-- are both of length `a` or both not (Laczkovich Lemma 9.1 (iii), the argument "an edge of Gamma_a must start from U_i"), under the parity hypothesis `HalfPar` (which `halfPar_of_pi2` derives from `gamma = pi/2` and regular counts; printed Laczkovich Lemma 9.1 is the `gamma = pi/2` case).
+-- Internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes, `bdy_step_status`, full body; consumed bodies listed there not read); no outside check.  Credit: Laczkovich (DCG 48 (2012), Lemma 9.1 (iii)), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalRGWalk2
 import Erdos634.Draft.LaczFormalRGBal
 

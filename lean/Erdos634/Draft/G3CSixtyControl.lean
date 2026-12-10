@@ -1,4 +1,4 @@
--- Draft/G3CSixtyControl.lean — G3C (work item FINISH, seat HILBERT). UNAUDITED. No sorry/native_decide/axioms.
+-- Draft/G3CSixtyControl.lean — G3C (work item internal notes, seat HILBERT). UNAUDITED. No sorry/native_decide/axioms.
 -- Premise-satisfiability control for node C3 (`LemmaPStatement`, lemma P / `lemmaP_general`): the certified
 -- 1440-tiling (Zhang Thm 5 / Herdt, m = 6) of the EQUILATERAL triangle of side 240 by the irrational pi/3-angle
 -- tile (5,8,7) (7 opposite pi/3).  Lemma P is true prime-free, so no refutation exists; this shows its premises

@@ -7,7 +7,7 @@ NOTE, UNAUDITED.  Credit: Michael Beeson (1206.1974 v7, Lemma 7.2 (i)), Beeson-R
 Formalization debt, not progress on the /goal outcomes.
 
 `no_straddle_ray`: if a chain edge `e₁` of `lineChain f c0` has `X` as an endpoint and its other endpoint on the ray `X + s v`, `s > 0`, then no edge `e₂` of the SAME chain,
-collinear with `v` through `X`, has `X` in its open interior (the two edges would overlap in more than a point, `sameside_edges_subsingleton`).
+whose endpoints are `X + a v` and `X + b v`, has `X` in its open interior (the two edges would overlap in more than a point, `sameside_edges_subsingleton`).
 `pt_param`: a point of a wall-line is `X + a • (k • v)` for any reference point `X = Q + x • v` of the wall and any `k ≠ 0`.
 -/
 

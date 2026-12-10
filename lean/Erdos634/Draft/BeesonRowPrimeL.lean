@@ -9,7 +9,7 @@ NOTE, UNAUDITED.  Credit: Michael Beeson (arXiv 2607.23453 v1; arXiv 1206.2229 v
 Beeson-Zhang, Laczkovich (DCG 48 (2012)).  Formalization debt, not progress on the /goal outcomes.  No H1 is needed:
 everything here is arithmetic, or trigonometry of a single tile defined from its sides by the law of cosines.
 
-Map rows (MAP_RECOUNT_2026-10-22_v5): R-L11, R-L12 (= printed Lemma 11, trigonometric formulas, together with the
+Map rows (internal notes): R-L11, R-L12 (= printed Lemma 11, trigonometric formulas, together with the
 printed Lemma 10 formulas for alpha), R-L13 (printed Lemma 12, pairwise coprime), R-L14 (printed Lemma 16, 3 does not
 divide c), R-L15 (printed Lemma 13, the gcd of the three vertices), R-L16 (printed Lemma 15, a+b composite),
 R-L17 (printed Lemma 14, integrality of the scale).  Previously the arithmetic ones existed only for `Nat.Coprime a b`

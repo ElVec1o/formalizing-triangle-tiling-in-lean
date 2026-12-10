@@ -1,7 +1,7 @@
 /-
 # Lemma S, Lemma G for every r ≥ 1 (the r ≥ 2 case is new here; r = 1 is `LemmaSG`)
 
-Source: internal working notes P2:
+Source: `internal working notes` P2:
 
   **Lemma G** (p ≥ 7 prime; r ≥ 1; ε ∈ {±1}; g ∈ 𝒢). If ψ(g) takes one value over all primitive ψ
   with ψ(−1) = ε, then g = ±1.

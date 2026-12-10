@@ -4,7 +4,7 @@ import Erdos634.Draft.BeesonOther1811J1
 # Beeson 1811.09723 v5, Lemma 14: controls (N = 40, gamma = pi/3: the table is needed)
 
 NOTE, UNAUDITED.  Credit: Michael Beeson (Lemma 14, Table 5, Fig. 24), Laczkovich, Zhang, Herdt, Rosu, Paliy.  Certificate (Rust: rational roots and an independent brute force agree):
-internal working notes.
+`internal working notes`.
 -/
 
 namespace Erdos634.Draft.BeesonOther1811J

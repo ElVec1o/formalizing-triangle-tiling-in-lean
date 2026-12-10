@@ -1,5 +1,5 @@
 /-
-Draft/SideRunFrame.lean -- Stage 1 of the formalization of the side theorem of work item GAP3: a frame for a side of a
+Draft/SideRunFrame.lean -- Stage 1 of the formalization of the side theorem of work item internal notes: a frame for a side of a
 triangular target lying on the x-axis, the target above it.
 
 * `Tg L ax ay`: the target `Q = (0,0)`, `B = (L,0)`, `A = (ax, ay)`, `L, ay > 0`; its three side functionals

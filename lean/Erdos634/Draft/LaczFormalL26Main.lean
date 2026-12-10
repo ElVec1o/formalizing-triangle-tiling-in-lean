@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalL26Tiles
 /-!
 # Laczkovich Theorem 2.4, fourth triple: the trapezoid and the assembly
 
-NOTE, UNAUDITED.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94, Theorem 2.4, Fig. 5), Beeson (arXiv 1206.2229,
+NOTE, internal reading audit 2026-11-14, SOUND WITH GAPS (work items internal notes and fbg_Nov_part16_2026-11-14); axioms from Oct logs, not re-run 2026-11-14; no outside check.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94, Theorem 2.4, Fig. 5), Beeson (arXiv 1206.2229,
 Sect. 13.3, Theorem 23), Beeson-Zhang, Zhang.
 
 `chart_FG`: the trapezoid `L R Q S` (Lemma 2.2 (ii), `trap_ii` for the swapped triangle `R.sw01`, scaled chart

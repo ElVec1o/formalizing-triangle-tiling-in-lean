@@ -1,22 +1,36 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 title: "Formalizing triangle tiling in Lean"
-version: "3.0"
-date-released: "2026-10-26"
-doi: 10.5281/zenodo.23671483
+version: "4.0"
+date-released: "{{RELEASE_DATE}}"
+doi: "{{DOI_V4}}"
+repository-code: "https://github.com/ElVec1o/formalizing-triangle-tiling-in-lean"
 authors:
   - family-names: Bonfioli
     given-names: Vico
 abstract: >-
-  Lean 4 / Mathlib formalization of results on tilings of polygons and triangles by congruent and similar
-  triangles (Laczkovich, Beeson, Beeson-Rosu, Beeson-Laczkovich-Zhang, Beeson-Zhang, Zhang, Snover-Waiveris-Williams), with coverage tables and
-  a document of printed gaps found while formalizing. Nine statements of Laczkovich carry the label
-  VERIFIED (internal); all checks behind the label were made inside the project, and all theorems are
-  unaudited by anyone outside the project. Version 3.0 adds, without new labels, the Laczkovich 1995 constructions
-  and the Beeson-Rosu and Beeson-Laczkovich-Zhang (Erdos 633) formalizations.
+  Lean 4 / Mathlib formalization of published results on tilings of polygons and triangles by congruent and by
+  similar triangles (Laczkovich; Beeson; Beeson and Roșu; Beeson and Zhang; Zhang; Beeson, Laczkovich and Zhang),
+  split into parts that build separately, with an index from each paper statement to its Lean declarations, its
+  recorded status, any recorded statement read, its witness and its axioms. All theorems are checked by the Lean
+  kernel; all statement reads were made inside the project and none has been checked by anyone outside it. Includes
+  Lean code by M. Beeson under the Apache License 2.0 (see NOTICE and THIRD_PARTY.md).
 keywords:
   - triangle tiling
+  - dissection
   - Lean 4
   - Mathlib
   - formal verification
-license: CC-BY-4.0
+license:
+  - MIT
+  - CC-BY-4.0
+  - Apache-2.0
+references:
+  - type: software
+    title: "TriangleTilingPrimeLean"
+    authors:
+      - family-names: Beeson
+        given-names: Michael
+    repository-code: "https://github.com/mjbeeson/TriangleTilingPrimeLean"
+    commit: "7880520e81b39e48af61ebf59548ccccfe2d8371"
+    license: Apache-2.0

@@ -7,7 +7,7 @@ Credit: Beeson (1206.1974v7 Lemmas 4.1, 4.2, 4.4, 4.5; 1206.2229v4 Definition 14
 (2607.23453v2 Lemma 10, Definition 10.2); Zhang, Laczkovich for the surrounding project.
 Formalization debt about third-party statements; not progress on the /goal outcomes.
 
-Printed statements are quoted in internal working notes.  Printed Lemma 4.4 ("the integer solutions
+Printed statements are quoted in `internal working notes`.  Printed Lemma 4.4 ("the integer solutions
 have the form (m^2-k^2, 2mk, m^2+k^2)") is false as written (it omits scaling and the swap); `lemma44_printed_false`
 exhibits (6,8,10), and `lemma44_classification`/`lemma44_primitive` give the corrected (Mathlib) forms.
 -/

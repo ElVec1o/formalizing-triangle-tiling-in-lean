@@ -3,7 +3,7 @@
 -- is cut into FIVE parallelogram cells (the (1,3), (3,1) parallelograms and the (3,3) rhombus as three (1,3) strips), each cut along its short diagonal into two copies of the
 -- tile (1, 3, sqrt7), gamma = pi/3: 10 tiles, `RegularPQ`.  `hex_witness` applies `ivc_final_ge5` to this `PolyTiling` and obtains `Concl6`.
 -- So EVERY hypothesis of `ivc_final_ge5` (including 5 <= M, here M = 6) is witnessed; the branch is not vacuous.
--- NOTE, UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Sect. 2 (vi), 8.3), Beeson-Zhang.
+-- NOTE, internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes); no outside check.  Credit: Laczkovich (DCG 48 (2012), Sect. 2 (vi), 8.3), Beeson-Zhang.
 import Erdos634.Draft.LaczFormalHexCell
 import Erdos634.Draft.LaczFormalIVcFinal
 

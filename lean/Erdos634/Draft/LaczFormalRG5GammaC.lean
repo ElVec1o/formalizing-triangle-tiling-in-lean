@@ -4,7 +4,9 @@
 --    out-degree = in-degree at every vertex; no edge starts at a point that is not an interior point of the polygon.
 --  * Lemma 4.7: at every vertex of the polygon the `c`-status of the first tile along the outgoing side equals that of the last tile along the incoming side; hence all sides of the polygon
 --    are integer multiples of `c`, or all are combinations of `a, b`.  When `a, b` are commensurable the polygon is rational.
--- UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Lemmas 4.4-4.7), Beeson, Beeson-Zhang.
+-- Internal reading audit 2026-11-14, SOUND WITH GAPS (work items internal notes and fbg_Nov_part9_2026-11-14); no outside check.
+-- Non-vacuity of `CaseC` (fbg_Nov_part9): `hexT` (`IVcHexWit`, M = 6, tile (1,3,sqrt 7)) gives `CaseC hexT.C idx`.
+-- Credit: Laczkovich (DCG 48 (2012), Lemmas 4.4-4.7), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalRGCaseVgen
 import Erdos634.Draft.LaczFormalRG4IVa
 import Erdos634.Draft.LaczFormalRG4Comm

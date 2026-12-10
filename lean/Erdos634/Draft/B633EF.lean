@@ -4,7 +4,7 @@ import Erdos634.Draft.B633EE
 /-!
 # B633EF: E19 (Prop 19 of Beeson-Laczkovich-Zhang) by descent on `E_{-1,1} : y^2 = x^3 - x^2 + x` with Euler's substitution (partner `E_{2,-3}`)
 
-NOTE, UNAUDITED.  Credit: Beeson-Laczkovich-Zhang (Prop 19), work item `E19_22_PROOFS_2026-10-26` (PROOFS.md CT19, section 6), Euler (the map `(u, v, w) -> (w - uv, u^2 - v^2, (u^2 + v^2)(w - uv))`), Fermat, Mordell.
+NOTE, UNAUDITED.  Credit: Beeson-Laczkovich-Zhang (Prop 19), work item `internal notes` (PROOFS.md CT19, section 6), Euler (the map `(u, v, w) -> (w - uv, u^2 - v^2, (u^2 + v^2)(w - uv))`), Fermat, Mordell.
 -/
 
 namespace Erdos634.Draft.B633EF

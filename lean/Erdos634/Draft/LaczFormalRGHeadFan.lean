@@ -1,5 +1,5 @@
 -- Draft/LaczFormalRGHeadFan.lean -- S3 of PLAN_THM21: port of LaczFormalGraphHeadFan to `RegionDissection` (dissection-dependent declarations only; the rest is used
--- from the original module).  UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Sect. 4), Beeson, Beeson-Zhang; port of the project's LaczFormalGraphHeadFan.
+-- from the original module).  Internal reading audit 2026-11-14, SOUND WITH GAPS (work items internal notes and fbg_Nov_part15_2026-11-14; Lean not re-run); no outside check.  Credit: Laczkovich (DCG 48 (2012), Sect. 4), Beeson, Beeson-Zhang; port of the project's LaczFormalGraphHeadFan.
 import Erdos634.Draft.LaczFormalRGHead
 import Erdos634.Draft.LaczFormalGraphHeadFan
 

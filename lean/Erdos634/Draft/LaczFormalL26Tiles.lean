@@ -3,8 +3,10 @@ import Erdos634.Draft.LaczFormalL26Ident
 /-!
 # Laczkovich Theorem 2.4, fourth triple `(α, α+β, α+β)`, Fig. 5 (first picture): the chart dissection
 
-NOTE, UNAUDITED.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94, Theorem 2.4, Fig. 5), Beeson (arXiv 1206.2229,
+NOTE, internal reading audit 2026-11-14, SOUND WITH GAPS (work items internal notes and fbg_Nov_part16_2026-11-14); axioms from Oct logs, not re-run 2026-11-14; no outside check.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94, Theorem 2.4, Fig. 5), Beeson (arXiv 1206.2229,
 Sect. 13.3, Theorem 23), Beeson-Zhang, Zhang.
+Scope: Laczkovich Thm 2.4, fourth triple, for rational `a₀ = a/c` with `N(a₀) > 0` only (side form); the printed theorem claims all
+`α` with `sin(α/2)` rational; the complement is Beeson Thm 24 / Cor 5.
 
 `fourth_chart`: for a rational tile `Δ = (a, b, c)` with `a = a₀ c`, `b = (1 - a₀²) c` and `N(a₀) = a₀⁶ - 2a₀⁴ + 3a₀² - 1 > 0`
 (equivalently `(b/c)³ < (1 - b/c)²`), the target triangle `T = L R P` of `LaczFormalL26Geo` is, in the chart

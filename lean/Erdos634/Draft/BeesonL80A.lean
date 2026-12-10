@@ -7,12 +7,11 @@ import Erdos634.Draft.BeesonL79A
 NOTE, UNAUDITED.  Credit: Michael Beeson (1206.1974 v7, Lemma 7.2 (i), Cor. 7.3, Lemma 7.5), Beeson-Rosu, Zhang, Laczkovich, Paliy.
 Formalization debt, not progress on the /goal outcomes.
 
-Audit finding G1/G8/G10 (internal working notes, DEEP PASS D3, D7): `BeesonL77.LinkOfMismatch D c` has NO no-relation hypothesis, so it is FALSE for dissections that carry a
-relation `j c = u a + v b`, while the printed Lemma 7.2 (i) assumes there is none.  Here the hypothesis is stated and carried:
+Audit finding G1/G8/G10 (internal audit, DEEP PASS D3, D7): `BeesonL77.LinkOfMismatch D c` carries no no-relation hypothesis, whereas the printed Lemma 7.2 (i) assumes there is none (relation `j c = u a + v b`); it is not claimed here that the unrestricted statement is false.  Here the hypothesis is stated and carried:
 * `NoRelationAt D c` : no relation `j c = u a + v b` (`j > 0`); `NoRelation D = NoRelationAt D (sideLen D 2)` by `Iff.rfl`.
 * `LinkOfMismatch' D c` : `NoRelationAt D c →` the old statement.   `h_i_of_mismatch'` takes `NoRelationAt D c` explicitly.
 * `Lemma75iInputsNR` : the package `Lemma75iInputs'''` with `NoRelation D` as an explicit antecedent of `BoundaryAnalogue`.
-`Lemma75iInputs'''` implies `Lemma75iInputsNR` (weaker); the converse needs NoRelation derived from the other hypotheses (printed p. 16, NOT proved here).
+`Lemma75iInputs'''` implies `Lemma75iInputsNR` (weaker); the converse needed NoRelation derived from the other hypotheses.  Superseded: `Lemma75iInputs'''` is proved unconditionally in `BeesonL86E` (`lemma75iInputs'''_proved`), so `Lemma75iInputsNR` also follows; this file is not imported by that chain (only by `AllV2g`).
 -/
 
 open Erdos634.Geometry Erdos634.EdgeWordConversion Erdos634.Draft.TheoremPConditional Erdos634.Draft.BeesonL77 Erdos634.Draft.BeesonL79 Erdos634.Draft.BeesonL73 Erdos634.Draft.BeesonL71 Erdos634.BeesonMap22a Erdos634.BeesonL71

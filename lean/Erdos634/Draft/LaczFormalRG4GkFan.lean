@@ -1,6 +1,6 @@
 -- Draft/LaczFormalRG4GkFan.lean -- Case IV (gamma = pi/3): for a dissection of a convex polygon, the corner angles at a tiling vertex that is not an interior point of the polygon add up to at most `pi`;
 -- hence the head `X` of an edge of `Gamma_k` (two `beta` corners, regular counts) is an interior point whose fan is complete with six corner tiles, of type `(3,3,0)` or `(2,2,2)`.
--- UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), proof of Lemma 8.1), Beeson, Beeson-Zhang.
+-- Internal reading audit 2026-11-14 (read line by line), SOUND WITH GAPS (work item internal notes); Lean not re-run; no outside check.  Credit: Laczkovich (DCG 48 (2012), proof of Lemma 8.1), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalRG4Gk
 import Erdos634.Draft.LaczFormalRG4Pos
 

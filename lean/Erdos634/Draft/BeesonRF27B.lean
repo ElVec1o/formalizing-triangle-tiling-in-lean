@@ -2,13 +2,13 @@ import Erdos634.Draft.BeesonRF27A
 import Erdos634.Draft.BeesonIso2b
 
 /-!
-# Beeson (arXiv 1206.1974 v7), Lemma 11.11: counting layer without the `Z` count, and at least three tiles at a boundary vertex (internal working notes, an earlier work stream)
+# Beeson (arXiv 1206.1974 v7), Lemma 11.11: counting layer without the `Z` count, and at least three tiles at a boundary vertex (internal notes, the build)
 
 NOTE, UNAUDITED.  Credit: Michael Beeson (arXiv 1206.1974 v7, Lemma 11.11, Theorem 11.18), Rosu, Zhang, Laczkovich (DCG 48 (2012), Sect. 4), Paliy.  Formalization debt, not progress on the /goal outcomes.
 
 * `count_weak`, `leg_counts_weak`, `t1118_cond_weak`: for finsets `U`, `V` of tile indices with `|U cap V| <= 2` (and NO `Z`), `n1 + n2 <= N + 2`; hence `4 s1 <= N + 4` and `2 s1 + s2 <= N + 3`, and with
   `RF27A.t1118_weak` the exclusion of `N in 16..44 \ {20,28,36,44}` follows from `s1 + t1 <= |U|`, `s1 <= t1 + 1`, `s2 <= |V|`, `|U| <= |V|`, at most one leg with `q = 0`, `r, r' >= 1`.
-  This removes the obstruction `|Z| >= 3` of internal working notes (O1 (a)): `|Z| >= 2` is all Lemma 11.10 gives, and no `Z` is needed.
+  This removes the obstruction `|Z| >= 3` of internal notes (O1 (a)): `|Z| >= 2` is all Lemma 11.10 gives, and no `Z` is needed.
 * `three_corners_side_vertex`: for a real `CongruentRegionDissection` of a convex polygon by the tile `(alpha, beta, 2 alpha)` (`beta = pi - 3 alpha`, `alpha` not a rational multiple of `pi`), a tile vertex
   `X` on the boundary which is not a polygon corner carries exactly one beta corner and `cnt0 + 2 cnt2 = 3`, so at least three tile corners; `three_tiles_side_vertex`: at least three DISTINCT tiles have a vertex at `X`.
   This is the first paragraph of Lemma 11.11 (at least three tiles at a boundary vertex), the ingredient for `t >= s - 1`.

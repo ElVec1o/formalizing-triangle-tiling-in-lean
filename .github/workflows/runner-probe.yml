@@ -1,0 +1,107 @@
+# 2026-12-11. Runner probe for formalizing-triangle-tiling-in-lean (PUBLIC repository).
+#
+# Purpose: before trusting the full build-parts.yml run, measure on the real GitHub-hosted runner
+#   (1) what the runner actually has (CPU, RAM, swap, free disk), and
+#   (2) the peak memory of the heaviest release modules, GA2OC75a first (7.58 GB on the development Mac, lane 1,
+#       2026-12-10), built one module at a time with /usr/bin/time -v.
+#
+# GitHub rules this relies on (docs.github.com, read 2026-12-11; pages carry no date):
+#   * ubuntu-latest in a PUBLIC repository: 4 CPU, 16 GB RAM, 14 GB SSD; free and unlimited.
+#     In a PRIVATE repository: 2 CPU, 8 GB RAM, 14 GB SSD, and only about $12/month of included compute on GitHub Free
+#     (usage is blocked when it runs out, unless a payment method is on file). Do NOT run this in a private repository:
+#     8 GB is too close to GA2OC75a's peak.
+#   * One job runs at most 6 hours (360 min); a workflow run at most 35 days; Free plan: 20 concurrent jobs.
+#   * actions/cache: 10 GB per repository (least recently used entries are evicted above that). Our build products for
+#     the whole release set are about 3.3 GB, Mathlib's about 2.4 GB (restored by `lake exe cache get`, not by our cache).
+#   * Larger runners are only for Team / Enterprise Cloud organisations, so the 16 GB runner is the ceiling here.
+#   * workflow_dispatch only runs workflows present on the DEFAULT branch, so this probe triggers on a push to the
+#     branch `ci-probe` instead. Pushing that branch to the public repository publishes the v4.0 sources it carries:
+#     the author decides when (it is part of publishing).
+#
+# Cost: hardware job ~1 min. Peak job: GA2OC75a is module 1,727 of the 2,360 in the core list (dependencies first),
+# about 4.8 h of serial build on the development Mac; the runner may be slower, so it is split into two chained jobs
+# with the progress kept in the build cache (same mechanism as build-chunk.yml).
+name: runner-probe
+on:
+  push:
+    branches: [ci-probe]
+jobs:
+  hardware:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Runner hardware
+        run: |
+          echo "== nproc"; nproc
+          echo "== lscpu"; lscpu | sed -n '1,20p'
+          echo "== memory (MB)"; free -m
+          echo "== swap"; swapon --show || true
+          echo "== disk"; df -h / "$GITHUB_WORKSPACE" /tmp
+          echo "== ulimit"; ulimit -a
+          { echo "nproc=$(nproc)"; free -m | awk '/Mem:/{print "mem_total_mb="$2}'; \
+            df -BG --output=avail / | tail -1 | tr -d ' G' | sed 's/^/disk_free_gb=/'; } | tee hardware.txt
+      - uses: actions/upload-artifact@v4
+        with: { name: probe-hardware, path: hardware.txt, retention-days: 14 }
+
+  peak-1:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    defaults: { run: { working-directory: lean } }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan (toolchain from lean/lean-toolchain)
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o elan-init.sh
+          bash elan-init.sh -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - run: lake exe cache get
+      - name: Build core up to GA2OC75a, one module at a time, recording peak RSS
+        id: build
+        run: |
+          set +e
+          sed '/^Erdos634\.Draft\.GA2OC75a$/q' release/parts/core.txt > ../probe_list.txt
+          PEAKS=1 bash ../ci/scripts/build_part.sh ../probe_list.txt 330
+          rc=$?; echo "rc=$rc" >> "$GITHUB_OUTPUT"
+          df -h / ; free -m
+          if [ $rc -eq 75 ]; then exit 0; fi; exit $rc
+      - name: Save build cache
+        if: always() && steps.build.outcome != 'cancelled'
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            lean/.lake/build
+            lean/.lake/release-progress
+          key: probe-${{ github.run_id }}-1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: probe-peaks-1, path: lean/build-logs, retention-days: 14 }
+
+  peak-2:
+    needs: peak-1
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    defaults: { run: { working-directory: lean } }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o elan-init.sh
+          bash elan-init.sh -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - run: lake exe cache get
+      - uses: actions/cache/restore@v4
+        with:
+          path: |
+            lean/.lake/build
+            lean/.lake/release-progress
+          key: probe-${{ github.run_id }}-1
+          fail-on-cache-miss: true
+      - name: Finish the list (GA2OC75a last) and report the heaviest modules
+        run: |
+          sed '/^Erdos634\.Draft\.GA2OC75a$/q' release/parts/core.txt > ../probe_list.txt
+          PEAKS=1 bash ../ci/scripts/build_part.sh ../probe_list.txt 330
+          echo "== 15 largest peaks (kB, module)"; sort -k2 -n -r build-logs/*/peaks.tsv | head -15
+          df -h / ; free -m
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: probe-peaks-2, path: lean/build-logs, retention-days: 14 }

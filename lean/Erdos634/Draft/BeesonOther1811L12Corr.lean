@@ -15,7 +15,7 @@ reading "corner tiles only" the count 3 is what Beeson's proof delivers.  We do 
 * `lemma12_corrected_count`: ABSTRACT combinatorial form of what the proof delivers.  Hypotheses (H1) the three corner tiles are distinct join tiles,
   (H2) every join tile is attached to one corner (`e`: its joining edge is that corner's c-edge, which is what the printed proof shows), (H3) at most two
   tiles carry a given joining edge (one on each side of it).  Then `3 <= |J| <= 6`.  (H2) is the geometric content of the printed proof and (H3) is
-  interior-disjointness of tiles; BOTH ARE HYPOTHESES HERE, not proved from a dissection model (blocker recorded in internal working notes/NOTES.md).
+  interior-disjointness of tiles; BOTH ARE HYPOTHESES HERE, not proved from a dissection model (blocker recorded in internal notes).
   `lemma12_count_eq_three_iff`: `|J| = 3` iff there is no tile across a corner tile's c-edge.  `lemma12_count_witness`: a model satisfying H1-H3 with `|J| = 6`.
   `joinCount_1440_range`: the real instance (Herdt, `joinCount = 6`) lies in the corrected range `3..6` and is not `3`.
 * `lemma13_general`: the inclusion-exclusion of Lemma 13 as a theorem about finite sets.  `S i` (`i < 3`) = tiles with an edge or vertex on side `i`

@@ -1,6 +1,6 @@
 -- Draft/LaczFormalFluxPolySame.lean -- FLUX-CANCELLATION for polygon targets: same-side chain edges of a `RegionDissection` meet in at most a point
 -- (port of EdgeChain.lean no_second_tile_same_side / two_edge_data_clash / sameside_edges_subsingleton; target-free).
--- NOTE / UNAUDITED.  Credit: Laczkovich (DCG 48 (2012)), Beeson, Beeson-Zhang.
+-- NOTE / internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes); no outside check.  Credit: Laczkovich (DCG 48 (2012)), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalFluxPolyInt
 
 open scoped Classical

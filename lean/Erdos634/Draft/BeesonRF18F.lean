@@ -5,7 +5,7 @@ import Erdos634.Draft.BeesonL88C
 # Beeson 1206.1974 v7, Corollary 7.3: witness for `BeesonRF18.cor73_real`
 
 NOTE, UNAUDITED.  Credit: Michael Beeson (1206.1974 v7, Cor 7.3), Beeson-Rosu, Zhang, Laczkovich, Paliy.  Formalization debt, not progress on the /goal outcomes.
-The real 10-tile dissection of `ISO sqrt5 (2 sqrt5)` by the (1, 2, sqrt5) right tile (witness of another work stream, `BeesonL88.witness_instance`, which also gives `NoRelation`)
+The real 10-tile dissection of `ISO sqrt5 (2 sqrt5)` by the (1, 2, sqrt5) right tile (witness of another AI reader, `BeesonL88.witness_instance`, which also gives `NoRelation`)
 satisfies every hypothesis of `cor73_real`; the conclusion is the printed dichotomy of Corollary 7.3 on that tiling.
 -/
 

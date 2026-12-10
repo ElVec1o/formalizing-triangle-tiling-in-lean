@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalL26Main
 /-!
 # Laczkovich Theorem 2.4, fourth triple `(α, α+β, α+β)`, in the range `N(a₀) > 0`
 
-NOTE, UNAUDITED.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94, Theorem 2.4, Fig. 5), Beeson (arXiv 1206.2229,
+NOTE, UNAUDITED (reading audit of the parts read, 2026-11-14: SOUND WITH GAPS, internal notes; unread parts listed there, G-U6c3-2).  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94, Theorem 2.4, Fig. 5), Beeson (arXiv 1206.2229,
 Sect. 13.3, Theorem 23 and Lemma 52), Beeson-Zhang, Zhang.
 
 PRINT GAP: the paper says only "Similar constructions apply for the other triples listed in (1); see Fig. 5".  The first

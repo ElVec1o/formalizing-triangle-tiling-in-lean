@@ -8,7 +8,7 @@ import Erdos634.WallChain
 /-!
 # Trace covering: the ordered whole-edge covering of a line from a point
 
-Erdős #634, the geometric layer of Theorem H (internal working notes §2.5, §4 row TC;
+Erdős #634, the geometric layer of Theorem H (`internal working notes` §2.5, §4 row TC;
 blocker F2).  Statement (the reviewer's form, `review_H_1/REVIEW.md` §5, repair R-5): let `ℓ` be a
 line, `X ∈ ℓ` a point through which **no edge on `ℓ` passes** (no tile edge lying on `ℓ` has `X` in its
 relative interior).  If the ray of `ℓ` from `X` starts with a tile edge (of either side), then both

@@ -1,7 +1,7 @@
 /-
 # Lemma S, Lemma C (the character formula with Euler factors)
 
-Source: internal working notes, P2 "Level-2 statements", Lemma C
+Source: `internal working notes`, P2 "Level-2 statements", Lemma C
 (and §3.1 for the proof):
 
   (n ≥ 1; x ∈ (1/n)ℤ/ℤ of order n_x, b_x = n_x·x; χ a Dirichlet character mod n with conductor f

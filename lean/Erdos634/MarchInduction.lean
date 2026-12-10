@@ -9,7 +9,7 @@ import Erdos634.MarchFlank
 
 # The layer-1 march as an induction: the configuration, its translation law, and the `a|a` junction step
 
-Written 2026-09-12, after work item `data` (internal working notes §5, `report_experimental.md`
+Written 2026-09-12, after work item `data` (`internal working notes` §5, `report_experimental.md`
 §3, `report_targetA.md`).  The corpus had every *local* fact of the layer-1 march at `e = 1`
 (tile `(f, f²−1, f²)`, target `baseBetaTarget 1 f`, base `L = 3f² − 1`) in coordinates
 (`MarchCoords`, `MarchKills`, `MarchKillsFan`) but not the *composition*: an induction along the

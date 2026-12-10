@@ -7,7 +7,7 @@ import Erdos634.Draft.BeesonFan8Full
 NOTE, UNAUDITED.  Credit: Michael Beeson (arXiv 1206.2229 v4, Lemma 8), Beeson-Rosu Lemma 31, Zhang, Laczkovich, Paliy.
 Formalization debt, not progress on the /goal outcomes.
 
-Beeson-Rosu Lemma 31 is Lemma 8 with the extra printed hypothesis (v) (side `AC` is not a single tile edge), formalized by an earlier work stream as
+Beeson-Rosu Lemma 31 is Lemma 8 with the extra printed hypothesis (v) (side `AC` is not a single tile edge), formalized by the build as
 `BeesonFan8Full.lemma31_two_c_edges`.  Here the printed Lemma 8 hypothesis (iii) ("every angle of ABC is less than gamma") is turned into the
 `hnoA`, `hnoC` of that theorem (a tile's angle at a point is at most the target's, `BeesonL8E.tile_angle_le_target`), and `b < c` is DERIVED from
 `gamma > pi/2` (`BeesonFan5.model_b_lt_c`).  Still hypotheses: printed (v) (`NotSingleEdge`, not in Lemma 8 as printed) and `a < b` (the printed

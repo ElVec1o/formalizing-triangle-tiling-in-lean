@@ -1,4 +1,4 @@
--- Draft/RASquarefree.lean — R-A with `Squarefree N` in place of `N.Prime` (work item ALLN, Erdős F1):
+-- Draft/RASquarefree.lean — R-A with `Squarefree N` in place of `N.Prime` (work item internal notes, Erdős F1):
 -- the only primality use in RAStatementProof is `ra_arith`.  Generalised here.  UNAUDITED.
 -- (copy of RAStatementProof with the hypothesis replaced)
 -- Route: relabel target → Row13.setup → N(q+p) = K²(q−p) → `ra_arith` (f²−e² = Nσ²) → target sides →

@@ -10,7 +10,7 @@ Formalization debt, not progress on the /goal outcomes.
 Lean reading of printed (iii) (see BeesonL71D header for both wordings): the extension edge lies on the ray `Y + t (Y - X)`, `t > 0`; `ext_spoke_par` uses exactly this reading.
 
 If tile `i` (a tile of the fan `F` at `V = Y`) has its edge `m` on the segment `XY` with `Y` an endpoint of that edge, then one of its two spokes
-`F.p x`, `F.q x` is positively parallel to `toV2 (X - Y)` (`Par`).  This is item (1) of PROGRESS_L71.md for the PQ spoke.
+`F.p x`, `F.q x` is positively parallel to `toV2 (X - Y)` (`Par`).  This is item (1) of internal notes for the PQ spoke.
 -/
 
 namespace Erdos634.Draft.BeesonL71

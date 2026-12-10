@@ -1,4 +1,4 @@
--- Draft/FluxGRow3LemmaA.lean — row 3 (internal working notes scope), Lemma A's case split.
+-- Draft/FluxGRow3LemmaA.lean — row 3 (internal notes scope), Lemma A's case split.
 -- Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).  Source: internal working notes ("row3" below), §2
 -- Lemma A, steps 1-6, and P65's own finding about the two solution families.
 --

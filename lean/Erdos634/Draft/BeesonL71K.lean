@@ -6,7 +6,7 @@ import Erdos634.Draft.BeesonL71J
 NOTE, UNAUDITED.  Credit: Michael Beeson (1206.1974 v7, Lemma 7.1), Beeson-Rosu, Zhang, Laczkovich, Paliy.
 Formalization debt, not progress on the /goal outcomes.
 
-`vertex_pattern`: for the right-tile model (`kR`, `c` = hypotenuse, `alpha <> beta`), a tile `x` of the fan at `V`, vertex at `V`, local angle
+`vertex_pattern`: for the right-tile model (`kR`, `c` = hypotenuse, `alpha <> beta`; the case `alpha = beta` is covered by `BeesonL71O.vertex_pattern_iso`), a tile `x` of the fan at `V`, vertex at `V`, local angle
 `mA D g`: if `g = kR` neither spoke has `nsq = c^2` (both are legs); otherwise exactly one does.
 -/
 

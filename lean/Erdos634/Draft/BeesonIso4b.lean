@@ -23,7 +23,7 @@ namespace OpenChain
 variable {D : RegionDissection N} {Q : Plane} {pT : V2} (C : OpenChain D Q pT)
 
 theorem first_eq {x : AtV D Q} (hx : 0 < crs (C.F.p x) (C.F.q x)) (hp : Par (C.F.p x) pT) : x = C.c 1 :=
-  corner_start_unique C.F hx (C.hcrs 1 le_rfl (by have := C.hL2; omega)) (hp.trans C.hfirst.symm)
+  corner_start_unique C.F (hp.trans C.hfirst.symm)
 
 theorem last_eq {x : AtV D Q} (hq : Par (C.F.q x) (-pT.1, -pT.2)) : x = C.c (C.L - 1) := by
   by_contra hne

@@ -1,7 +1,7 @@
 import Erdos634.Draft.BeesonRF22B
 
 /-!
-# Beeson (arXiv 1206.1974 v7), Lemma 11.9 repair: the two distance equations (internal working notes, an earlier work stream)
+# Beeson (arXiv 1206.1974 v7), Lemma 11.9 repair: the two distance equations (internal notes, the build)
 
 NOTE, UNAUDITED.  Credit: Michael Beeson (arXiv 1206.1974 v7, Lemma 11.9), Rosu, Zhang, Laczkovich, Paliy.  Formalization debt, not progress on the /goal outcomes.
 

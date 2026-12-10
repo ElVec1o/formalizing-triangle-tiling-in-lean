@@ -1,4 +1,4 @@
--- Draft/FluxGRow3RPAnyLabel.lean — row 3 (internal working notes), Proposition RP for EVERY labelling.
+-- Draft/FluxGRow3RPAnyLabel.lean — row 3 (internal notes), Proposition RP for EVERY labelling.
 -- Imported directly by All.lean (stale "NOT imported" header corrected 2026-10-04).
 --
 -- Formalization debt on an already paper-level-PROVED result; not /goal progress; no target of

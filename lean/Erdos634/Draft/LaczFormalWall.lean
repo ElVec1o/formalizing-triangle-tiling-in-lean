@@ -5,7 +5,7 @@ import Erdos634.Draft.HalfAngle
 # The Wall Lemma, first layer: the one-sided vertex figure and the transversal non-straddling lemma
 
 Erdős #634, base-`β` band, rule `M(j)` at a β-wall.  Credit: the AI assistant (the Wall Lemma proposal,
-internal working notes, Idea 3), Beeson–Roșu (the tile, vertex figures), Beeson, Laczkovich
+`internal notes`, Idea 3), Beeson–Roșu (the tile, vertex figures), Beeson, Laczkovich
 (fan/chord covers), Paliy; `Erdos634.HalfAngle.half_angle_sum` (the one-sided angle sum) is used as it stands.
 UNAUDITED.  Axiom-clean; no `sorry`.
 
@@ -28,7 +28,7 @@ meeting a stretch of it lies wholly on one closed side:
   through that point would cross the wall) — the wall version of `ns_end_x`.
 
 NOT done here: the frame constructor (the structure `LFrame` carries the target corner fields `lam, mu, hq, hr`,
-and (I) is stated in them); see the report of work item `LEAN_WALL_2026-10-21`.
+and (I) is stated in them); see the report of work item `internal notes`.
 -/
 
 namespace Erdos634.LaczWall

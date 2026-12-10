@@ -3,7 +3,7 @@ import Erdos634.Draft.LaczFormalL24Geo
 /-!
 # Theorem 2.4, first triple: covering of the target `GBE` by the five pieces of Fig. 4
 
-NOTE, UNAUDITED.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94, Theorem 2.4, Fig. 4), Beeson, Beeson-Zhang, Zhang.
+NOTE, internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes); no outside check.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94, Theorem 2.4, Fig. 4), Beeson, Beeson-Zhang, Zhang.
 -/
 
 namespace Erdos634.LaczL24

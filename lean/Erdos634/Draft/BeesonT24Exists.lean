@@ -10,7 +10,7 @@ Beeson's choice: `M = lam a b c`, `p = a c rho`, an integer `rho` in an interval
 (`D = c (a^2+b^2)`), `rho = floor((lam a^3 (a+c) + a(b+1)) / D) + 1`, and `h - a >= ab` is `x' a + y b` by
 Mathlib's `Nat.exists_add_mul_eq_of_gcd_dvd_of_mul_pred_le`; `X = x' + 1 >= 1`, so the hypothesis `X >= 1` of
 `beeson_thm24` is met (Beeson allows `x = 0`; this is a harmless strengthening: `h >= ab + a`, and `r > 0` strict).
-Credit Beeson (arXiv 1206.2229), Beeson-Zhang, Zhang, Laczkovich.  UNAUDITED.
+Credit Beeson (arXiv 1206.2229), Beeson-Zhang, Zhang, Laczkovich.  Internal reading audit 2026-11-14, SOUND WITH GAPS (work items internal notes, fbg_Nov_part6_2026-11-14 and fbg_Nov_part16_2026-11-14); axioms from Oct logs (this file has its own `#print axioms`), not re-run 2026-11-14; no outside check.
 -/
 
 namespace Erdos634.BeesonT24Exists

@@ -1,10 +1,16 @@
-This repository is dual-licensed.
+This repository is dual-licensed, with one exception for third-party code.
 
-TEXT AND DATA — the contents of docs/ and this README — are licensed under the
+TEXT AND DATA: the contents of docs/, the index and this README are licensed under the
 Creative Commons Attribution 4.0 International License (CC BY 4.0).
 https://creativecommons.org/licenses/by/4.0/
 
-CODE — the contents of lean/ — are licensed under the MIT License:
+CODE: the contents of lean/ are licensed under the MIT License (below), EXCEPT the third-party
+files listed in THIRD_PARTY.md and NOTICE:
+
+  lean/Erdos634/Draft/Wk84BP_*.lean   (copied from github.com/mjbeeson/TriangleTilingPrimeLean)
+
+Those files are by Michael Beeson and are licensed under the Apache License, Version 2.0; a copy
+of that licence is lean/Erdos634/Draft/Wk84BP_LICENSE-Apache-2.0.txt. Nothing in this repository changes their licence.
 
 MIT License
 

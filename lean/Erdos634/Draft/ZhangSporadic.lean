@@ -17,7 +17,7 @@ Core constructions (reals `a b`, natural scale `k`, equilateral side `X = k a`, 
 The theorems `zhang_prop8/9/10` are stated for naturals `a b m` with `X = m a b` and
 `EquiConstr a b (m a b) (m² a b)`; the (2) halves are the (1) halves with `a`,`b` exchanged and
 the model replaced by its mirror (`Dis_swap`).  Credit Zhang (arXiv 2512.22696), Beeson,
-Beeson-Rosu, Laczkovich.  UNAUDITED.
+Beeson-Rosu, Laczkovich.  Internal reading audit 2026-11-14, SOUND WITH GAPS (work items internal notes, fbg_Nov_part9_2026-11-14 and fbg_Nov_part12_2026-11-14; read, no defect found; `zhang_prop8/9/10` are Props 8(1,2), 9(1,2), 10(1,2) of Zhang arXiv 2512.22696v4 with natural `m`); no outside check.
 -/
 
 namespace Erdos634.ZhangSporadic

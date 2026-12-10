@@ -1,4 +1,4 @@
--- Draft/RWSquarefree.lean — R-W with `Squarefree N` in place of `N.Prime` (work item ALLN, Erdős F2).
+-- Draft/RWSquarefree.lean — R-W with `Squarefree N` in place of `N.Prime` (work item internal notes, Erdős F2).
 -- Copy of RWStatementProof with the hypothesis replaced; new arithmetic core `w_arith_sqfree`.  UNAUDITED.
 -- Route: relabel target → Row14.setup → N e² = S²(2f²−e²) → `w_arith` (k = 1) → sides of the target
 -- (law of cosines) → scale by f²/c → SSS to `W₁(e,f)` → `rw_tiled`.

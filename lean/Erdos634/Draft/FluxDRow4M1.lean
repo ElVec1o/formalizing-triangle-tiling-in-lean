@@ -1,7 +1,7 @@
 -- Draft/FluxDRow4M1.lean — ROW 4 (γ = 2α tile on the base-α target) with `N.Prime` replaced by the
 -- weakest hypothesis the proof uses: `M1Div N` — no divisor m of N with 3 m² < N other than m = 1
 -- (forces `M = 1` in `Row4.P5`).  Holds for every prime N and for N = 15.  Copies of `prime_leg_words`,
--- `prime_reduced`, `not_prime` with only that hypothesis changed (work item ALLN, SCOPE_N15_L1 leaf G).
+-- `prime_reduced`, `not_prime` with only that hypothesis changed (work item internal notes, SCOPE_N15_L1 leaf G).
 -- CONDITIONAL AT THE GEOMETRIC LEVEL exactly as `Row4.not_prime` (no Lean witness tiling).  UNAUDITED.
 import Erdos634.Draft.FluxDRow4Bk
 

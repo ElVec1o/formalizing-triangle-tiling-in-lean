@@ -113,7 +113,7 @@ theorem side_walk_of_dissection (D : CongruentDissection N) (g : Plane →ᵃ[�
 expect the walk equation as an integer identity. `side_walk_of_dissection` gives it as a real one.
 This section bridges the two: given that the model's three side lengths and the wall's span are
 each equal to a specific integer's cast (the numeric instantiation of the base-β target — not
-proved here).  CORRECTION 2026-10-03 (internal working notes finding 1): an
+proved here).  CORRECTION 2026-10-03 (`internal working notes`, `internal audit` finding 1): an
 earlier version of this header said that no concrete real-coordinate realization of a base-β
 target exists in the project.  That is stale: `BaseBetaTarget.baseBetaTarget e f` is one (every
 member, scale `m = 1`), and `Tiling44Bridge`'s target IS the base-β member `(e,f) = (1,2)` at

@@ -3,7 +3,7 @@ import Erdos634.RegionDissection
 /-!
 # Laczkovich (Discrete Math 140 (1995) 79-94), Lemma 2.1, in the project's framework
 
-NOTE, UNAUDITED.  Credit: Laczkovich (Discrete Math. 140 (1995), Lemma 2.1), Beeson, Beeson-Zhang, Zhang.
+NOTE, internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes); no outside check.  Credit: Laczkovich (Discrete Math. 140 (1995), Lemma 2.1), Beeson, Beeson-Zhang, Zhang.
 
 Paper statement.  Let `Δ` be a rational triangle.  If a polygon `P` is dissected into finitely many
 rational triangles similar to `Δ`, then `P` is dissected into congruent triangles similar to `Δ`.

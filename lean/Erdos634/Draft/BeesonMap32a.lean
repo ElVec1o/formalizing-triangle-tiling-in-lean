@@ -2,7 +2,7 @@ import Erdos634.Draft.BeesonFan4L21Wit
 import Erdos634.MirrorGauge
 
 /-!
-# Beeson map, batch 32a (an earlier work stream): a reflected-orientation witness for `tile_vals` / `theorem3_free`
+# Beeson map, batch 32a (the build): a reflected-orientation witness for `tile_vals` / `theorem3_free`
 
 NOTE, UNAUDITED.  Credit: Michael Beeson (arXiv 1206.2229 v4, Lemma 21, Theorem 3), Beeson-Rosu, Zhang, Laczkovich, Paliy.
 Formalization debt, not progress on the /goal outcomes.

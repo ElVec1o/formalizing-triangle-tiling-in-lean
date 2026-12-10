@@ -3,7 +3,7 @@ import Mathlib
 /-!
 # B633EA: generic layer for the 2-isogeny descent on `E_{a,b} : y^2 = x^3 + a x^2 + b x` (Props 19-22 of Beeson-Laczkovich-Zhang)
 
-NOTE, UNAUDITED.  Credit: Beeson-Laczkovich-Zhang (the statements), the work item `E19_22_PROOFS_2026-10-26` (PROOFS.md: the elementary descent proofs), Fermat, Euler, Mordell, Cassels.
+NOTE, UNAUDITED.  Credit: Beeson-Laczkovich-Zhang (the statements), the work item `internal notes` (PROOFS.md: the elementary descent proofs), Fermat, Euler, Mordell, Cassels.
 Formalization debt, not progress on the /goal outcomes.  Pure number theory, no geometry.
 -/
 

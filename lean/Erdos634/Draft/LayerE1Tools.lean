@@ -1,5 +1,5 @@
 /-
-Draft/LayerE1Tools.lean -- BUILT 13 October 2026 (`code/a build script Erdos634.Draft.LayerE1Tools`: OK 27s, peakRSS 5437 MB; written
+Draft/LayerE1Tools.lean -- BUILT 13 October 2026 (`the build script Erdos634.Draft.LayerE1Tools`: OK 27s, peakRSS 5437 MB; written
 12 October 2026 while the Lean mutex was held by a certificate check; `#print axioms` at the foot: propext,
 Classical.choice, Quot.sound).
 

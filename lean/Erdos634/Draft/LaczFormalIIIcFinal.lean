@@ -4,7 +4,7 @@
 -- Route: every angle of A is pi/3 or 2pi/3 (`polygon_angle_2pi3`); the flux of the weight anchored at ANY side vanishes (`iiic_flux_zero`); the polygon is cyclically re-indexed (`rotP`,
 -- the flux does not depend on the indexing) so that Lemma 7.2 (`lemma72_three/four/five`: Phi = 3 d > 0) kills the triangle, the trapezoid (adjacent pi/3 angles) and the pentagon;
 -- alternating angles give a parallelogram (`quad_parallelogram`), the hexagon gives d_i = d_{i+3} (`lemma72_six` and Phi = 0).  Sum of angles gives M <= 6.
--- NOTE, UNAUDITED.  Non-vacuity of the hypotheses: NAMED only (irrational-alpha parallelogram of two congruent triangles with sin(pi/3-alpha) = 2 sin alpha; its conclusion is Concl1).
+-- NOTE, internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes: `poly3_kill`, `poly4_kill`, `poly5_kill`, `poly6_sym`, `rotP` lemmas); no outside check.  Non-vacuity of the hypotheses (Case IIIc, gamma = 2pi/3; the Case IVc witness `hexT` of `IVcHexWit` does not instantiate this file's theorem): NAMED only (irrational-alpha parallelogram of two congruent triangles with sin(pi/3-alpha) = 2 sin alpha; its conclusion is Concl1).
 -- Printed gap closed: the printed text says 'we may assume N=4 trapezoid has X0X1 || X2X3 and N=5 has its only acute angle at X1': this is the re-indexing `rotP` (Phi is index-free).
 -- Credit: Laczkovich (DCG 48 (2012), Sect. 7.3, Lemma 7.2), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalIIIcPhi

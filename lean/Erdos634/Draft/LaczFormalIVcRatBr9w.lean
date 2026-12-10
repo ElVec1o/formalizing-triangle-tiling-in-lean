@@ -1,7 +1,7 @@
 -- Draft/LaczFormalIVcRatBr9w.lean -- Laczkovich DCG 48 (2012), Sect. 8.3 (Subcase IVc, rational branch): NON-VACUITY of the bridge hypothesis bundle `BrHyp` (Br3c) and of `vwOf` (Br4b).
 --   Witness: the two-tile 30-60-90 parallelogram `vTiling` (tile (a,b,c) = (2,1,sqrt 3), alpha = pi/2, beta = pi/6, gamma = pi/3; M = 4, regular, a ~ b, c not ~ a).
 --   `vW_hint`: every c-edge (the shared diagonal) has an interior open-segment point (its midpoint (1, sqrt 3 / 2)); `brHyp_witness`: `BrHyp vTiling.C vTiling.P idx 1 0 1` for the idx of regularity;
---   `vwOf_witness`: the V/W tiling `vwOf` of the region exists.  CAVEAT: M = 4 and 2 tiles: it does NOT witness the hypotheses of `ivc_rat_final` (which has M >= 5); no tiling with M >= 5 and these data is exhibited.
+--   `vwOf_witness`: the V/W tiling `vwOf` of the region exists.  CAVEAT: M = 4 and 2 tiles: it does NOT witness the hypotheses of `ivc_rat_final` (which has M >= 5); no such tiling is exhibited in this file (a witness with M >= 5 now exists: `IVcRatWit3`; updated 2026-11-14).
 -- NOTE, UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Sect. 8.3), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalIVcRatBr8a
 import Erdos634.Draft.LaczFormalRG6IVcWit

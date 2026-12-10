@@ -125,7 +125,7 @@ theorem disc_not_square (N q : ℤ) (hN : 6 < N) : N ^ 2 + 14 * N + 1 ≠ q ^ 2 
     ⟨|q|, abs_nonneg q, by rw [h, sq_abs]⟩
   -- r < N + 7, since (N+7)^2 = N^2 + 14N + 49 exceeds r^2 = N^2 + 14N + 1
   have hlt : r < N + 7 := by nlinarith
-  -- for N ≥ 18 we would also have r > N + 6, leaving no integer space
+  -- for N ≥ 18 we would also have r > N + 6, leaving no integer room
   have hbig : N ≤ 17 := by
     by_contra hcon
     push_neg at hcon

@@ -1,7 +1,7 @@
 /-
 # Lemma S, Lemma C — steps 3–4: distribution relation and Möbius (inclusion–exclusion) sieve
 
-Source: internal working notes §3.1 steps 3–4.
+Source: `internal working notes` §3.1 steps 3–4.
 
 * Step 3 (distribution relation): for ω a Dirichlet character mod f and M = f·k,
   `Σ_{x mod M} ω(x)((x/M)) = B_{1,ω} := Σ_{y mod f} ω(y)((y/f))`   (`A_eq`).

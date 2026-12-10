@@ -4,7 +4,7 @@ import Erdos634.Draft.LaczFormal51Lemma1
 import Erdos634.BADFinal
 
 /-!
-# Beeson map, batch 32b (an earlier work stream): printed Theorem 3 from the printed hypotheses; printed Lemma 37 in one statement
+# Beeson map, batch 32b (the build): printed Theorem 3 from the printed hypotheses; printed Lemma 37 in one statement
 
 NOTE, UNAUDITED.  Credit: Michael Beeson (arXiv 1206.2229 v4, Lemma 17, Theorem 3; Lemma 37 with the idea attributed to
 N. Elkies and W. Jagy), Beeson-Zhang, Beeson-Rosu, Laczkovich (Lemma 1 input), Paliy.  Formalization debt, not progress on the /goal.

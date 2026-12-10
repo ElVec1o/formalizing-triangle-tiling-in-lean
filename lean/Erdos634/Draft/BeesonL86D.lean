@@ -10,7 +10,7 @@ every tile edge on that side is a `c` edge.
 Proof: otherwise (`adjacent_diff`) two adjacent side edges at a vertex `V` in the open side have different type; the side fan at `V` (`extFan_side`, `hvs_side`) has them as its end spokes (`end_lengths`),
 so `boundary_mismatch` yields consecutive tiles `y`, `z` with a `c`-length mismatch on their common ray; `link_of_mismatch_print_g` (with `boundary_hseg`, `leftMax_boundary`) produces a link `V -> R` of `LinkCPrint`
 starting at a boundary point, contradicting `no_boundary_start`.
-`boundary_analogue_of_inputs`: the hypotheses of `Lemma75iInputs'''` imply it (`kR = 1`, `IrrPi (mA 2)`, `NoRelation` from `noRelation_of_inputs`).
+There is no separate `boundary_analogue_of_inputs`: the reduction from the hypotheses of `Lemma75iInputs'''` (`kR = 1`, `IrrPi (mA 2)`, `NoRelation` from `noRelation_of_inputs`) is inlined in `BeesonL86E.lemma75iInputs'''_proved`.
 -/
 
 open Erdos634.Geometry Erdos634.Draft.LaczFormal.Graph Erdos634.Draft.BeesonL71 Erdos634.Draft.BeesonL83 Erdos634.Draft.BeesonFan

@@ -2,7 +2,7 @@
 -- cancellation `sum over interior edges of len(e) * f(dir e) = 0` for an odd direction weight f, under the single geometric hypothesis `EdgeDich`
 -- (a tile edge with one non-endpoint point off the interior of the region has NO point in the interior: true for a convex polygon, proved in
 -- LaczFormalFluxPolyBdy).  Port of Draft/FluxCore.lean, Draft/FluxInterior.lean (target-free versions); uses LaczFormalFluxPolyInt.
--- NOTE / UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Sect. 7.3/8.3), Beeson, Beeson-Zhang.
+-- NOTE / UNAUDITED (reading audit 2026-11-14, SOUND WITH GAPS, internal notes).  Credit: Laczkovich (DCG 48 (2012), Sect. 7.3/8.3), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalFluxPolyInt
 import Erdos634.Draft.FluxCore
 

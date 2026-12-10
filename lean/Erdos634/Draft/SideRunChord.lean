@@ -1,6 +1,6 @@
 /-
-Draft/SideRunChord.lean -- Stage 2b of the formalization of the side theorem of work item GAP3: the standing hypotheses of
-the run lemma and its local lemmas (internal working notes, sections 1-2).
+Draft/SideRunChord.lean -- Stage 2b of the formalization of the side theorem of work item internal notes: the standing hypotheses of
+the run lemma and its local lemmas (`internal working notes`, sections 1-2).
 
 * `Ctx D n α β γ L ax ay ε x`: a `Setup`, an orientation `ε = ±1`, and hypothesis (K1) at `P = (x, 0)` in the form
   `hK1`: no tile of the side `σ` has both `P` and `p(0,1)` as vertices (`hch`: the chords from `P` are interior);

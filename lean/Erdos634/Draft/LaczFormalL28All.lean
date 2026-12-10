@@ -2,7 +2,7 @@ import Erdos634.Draft.LaczFormalL28T4
 import Erdos634.Draft.LaczFormalL27Any
 
 /-!
-# Laczkovich Theorem 2.4: triples 2, 3, 4, 5 for EVERY rational `a₀ ∈ (0,1)` (both ranges of `N(a₀)`)
+# Laczkovich Theorem 2.4: all five triples (triple 1 via `LaczTransport.thm24_first_any`) for EVERY rational `a₀ ∈ (0,1)` (both ranges of `N(a₀)`)
 
 NOTE, UNAUDITED.  Credit: Laczkovich (Discrete Math. 140 (1995) 79-94, Theorem 2.4, Fig. 5), Beeson (arXiv 1206.2229,
 Theorem 24, Lemma 52), Beeson-Zhang, Zhang.
@@ -116,7 +116,8 @@ def Dissectable (R : RTri) (T' : Tri) : Prop :=
 /-- **Laczkovich Theorem 2.4 (all five triples of (1)), every rational tile with `sin(α/2)` rational.**  `R` is the tile
 `(α, β, γ)` of sides `(a₀ c, (1-a₀²) c, c)`, `0 < a₀ = 2 sin(α/2) < 1` rational (`3α + 2β = π`).  A triangle `T'` with angles
 (a) `(α, α, π-2α)` [apex `T'₁`], (b) `(α, α+β, α+β)` [apex `T'₂`], (c) `(β, β, 3α)`, (d) `(α, 2α, 2β)`, (e) `(β, 2α, α+β)`
-is `Dissectable`.  Both ranges `N(a₀) > 0`, `N(a₀) < 0` (`N(a₀) = 0` does not occur). -/
+is `Dissectable`.  Both ranges `N(a₀) > 0`, `N(a₀) < 0` (`N(a₀) = 0` does not occur).
+(The Lean conjunct order is (1), (4), (2), (3), (5) of the printed list (1).) -/
 theorem thm24_all_triples :
     (∀ T' : Tri, dist (T'.pts 1) (T'.pts 0) = dist (T'.pts 1) (T'.pts 2) →
       cornerAngle (T'.pts 1) (T'.pts 0) (T'.pts 2) = cornerAngle (R.Δ.pts 1) (R.Δ.pts 0) (R.Δ.pts 2) →

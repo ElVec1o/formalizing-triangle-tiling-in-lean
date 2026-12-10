@@ -1,6 +1,6 @@
 -- Draft/LaczFormalRGBdy5.lean -- S4 of PLAN_THM21: Laczkovich Lemma 9.1 (iii) along an edge: if the first or the last tile side of the walk along an edge of the polygon has length `a`, all
--- of them do, so the edge has length `k a` (`k` the number of tiles of the walk).  (`gamma = pi/2`.)
--- UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Lemma 9.1 (iii)), Beeson, Beeson-Zhang.
+-- of them do, so the edge has length `k a` (`k` the number of tiles of the walk).  (Under the parity hypothesis `HalfPar`, which `halfPar_of_pi2` derives from `gamma = pi/2` and regular counts; printed Laczkovich Lemma 9.1 is the `gamma = pi/2` case.)
+-- Internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes, items named there; consumed bodies listed in G-NOV8-1 not read); no outside check.  Credit: Laczkovich (DCG 48 (2012), Lemma 9.1 (iii)), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalRGBdy4
 
 open scoped Classical

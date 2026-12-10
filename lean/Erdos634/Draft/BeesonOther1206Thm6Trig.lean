@@ -5,7 +5,7 @@ import Erdos634.Draft.BeesonOOSWrap
 /-!
 # Beeson, Triangle tiling V (arXiv 1206.2228v2), Theorem 6: the trigonometric derivation of the area equations (15)-(17)
 
-NOTE / UNAUDITED.  2026-10-24 (internal working notes, row BO-V-T6).  Credit: Beeson (statement, printed proof, Lemma 18); Beeson-Rosu,
+NOTE / UNAUDITED.  2026-10-24 (internal notes, row BO-V-T6).  Credit: Beeson (statement, printed proof, Lemma 18); Beeson-Rosu,
 Zhang, Laczkovich, Herdt, Paliy for the surrounding project.  Formalization debt, not progress on the /goal outcomes.
 
 `BeesonOther1206Thm6.theorem6` started from the three area equations (15)-(17).  Here those are DERIVED, as printed, from

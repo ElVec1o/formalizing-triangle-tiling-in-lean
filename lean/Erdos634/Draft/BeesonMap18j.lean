@@ -13,7 +13,7 @@ angles among `alpha, beta, pi - alpha - beta` (with `3 alpha + 2 beta = pi`, `de
 directions differ by `n delta + eps pi`.  This is exactly the printed Lemma 19 hypothesis for similar tiles (tiles of
 different sizes allowed); the proof is that of `BeesonMap18h.lemma19_dirs` verbatim, which only used `angleAt`.
 `lemma19_dirs_of_congruent` recovers the congruent version.  Witness: `lemma19_sim_witness` (one equilateral tile,
-`alpha = pi/3`, `beta = 0`).  Target boundary edges are NOT covered (see NEXT_EASIEST_2026-10-24f.md).
+`alpha = pi/3`, `beta = 0`).  Target boundary edges are NOT covered (see internal notes).
 -/
 
 namespace Erdos634.Draft.BeesonMap18j

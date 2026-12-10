@@ -13,7 +13,7 @@ The two fields `vert` (every polygon vertex is a tile vertex: angle sum at a cor
 polygon minus finitely many points) are not proved in this file, but they ARE proved for every simple loop with proper corners
 in `L1990NC3A..K` (`L1990NC3I.vert_of_corner`, `L1990NC3D.loopRegion_goodP`; assembled in `L1990NC3J.polyHyp_of_simpleLoop`);
 STATUS updated 2026-10-24.  The final theorem, with no `PolyHyp` hypothesis, is `L1990NC3.laczkovich1990_thm1_simplePolygon`.
-Background: internal working notes.
+Background: `internal working notes`.
 -/
 
 namespace Erdos634.Laczkovich.L1990NC2

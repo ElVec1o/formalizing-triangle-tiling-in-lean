@@ -1,6 +1,6 @@
 -- Draft/LaczFormalFluxPolyBdy.lean -- FLUX-CANCELLATION for polygon targets, part 3: polygon-specific facts (sides carry c_j = 0, interior points have all c_j > 0,
 -- the edge dichotomy `EdgeDich`, edge-on-side classification, distinct sides share no tile edge).
--- NOTE / UNAUDITED.  Credit: Laczkovich (DCG 48 (2012), Sect. 7.3/8.3), Beeson, Beeson-Zhang.
+-- NOTE / internal reading audit 2026-11-14, SOUND WITH GAPS (work item internal notes); no outside check.  Credit: Laczkovich (DCG 48 (2012), Sect. 7.3/8.3), Beeson, Beeson-Zhang.
 import Erdos634.Draft.LaczFormalFluxPolyCore
 import Erdos634.Draft.LaczFormalThm21Loc
 
