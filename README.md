@@ -1,8 +1,8 @@
 # Formalizing triangle tiling in Lean
 
-Author: Vico Bonfioli. Version 4.0 ({{RELEASE_DATE}}).
+Author: Vico Bonfioli. Version 4.0 (2026-12-12).
 
-Archived on Zenodo: this version doi:{{DOI_V4}}; all versions (concept DOI) doi:10.5281/zenodo.23624586; previous
+Archived on Zenodo: this version: the DOI is added to this file after archiving (see the Zenodo record of version 4.0); all versions (concept DOI) doi:10.5281/zenodo.23624586; previous
 version 3.0 doi:10.5281/zenodo.23671483.
 
 A Lean 4 / Mathlib formalization of published results on tilings of polygons and triangles by congruent and by similar
@@ -74,7 +74,7 @@ each paper statement to its Lean declarations, and adds the work done since 3.0.
 Toolchain: `leanprover/lean4:v4.30.0`, Mathlib `v4.30.0` (commit `c5ea00351c28e24afc9f0f84379aa41082b1188f`) (`lean/lean-toolchain`, `lean/lake-manifest.json`).
 Each part has its own root module (`Erdos634.Release.Core`, `Erdos634.Release.Laczkovich`, `Erdos634.Release.BeesonRosuZhang`, `Erdos634.Release.Beeson`, `Erdos634.Release.ThirdPartyBeeson`, `Erdos634.Release.Erdos633`, in `lean/Erdos634/Release/`; the module list of each part, dependencies first, is in `lean/release/parts/`, and `lean/Erdos634.lean` imports all six roots). Build one part at a time. A parallel build of a large part can use
 more memory than an ordinary machine has; `lake build -j 2 <Part>` is a safer start. The two largest witness modules of 3.0, `G3CIso2673` and `G3CF1n3240` (recorded peak memory up to 14.7 GB in one Lean process), the modules that import them, and the modules that need search certificates beyond those of 3.0 are not in this repository; they form a separate optional part, to be archived on its own with a SHA-256 manifest. Twelve modules of 3.0 moved there: `ADMControl`, `BeesonMap20a`, `BeesonMap20c`, `BeesonMap23a` (the declarations of rows R-T19 to R-T22), `BeesonMapAxiomsB`, `G3CF1n3240`, `G3CF1nControl`, `G3CIso2673`, `G3CIsoControl`, `OtherSpectraFull`, `RSBWitness`, `RSGWire`; version 3.0 keeps them. 18 index entries name a declaration (main, witness or auxiliary) whose file is in the optional part and not in this repository: I-L12.2, I-L12.3, I-L12.4, I-L12.8, I-T12.10, I-T12.11, I-T12.12, R-T19 to R-T22, T-L39 to T-L43 and T-T25, and Z-T5.2.
-The release set was built from a clean clone: {{CLONE_BUILD_RESULT}}.
+The release set was built from a clean clone: yes, from a clean checkout on GitHub-hosted Linux runners (4 CPU, 16 GB RAM), module by module in the six parts (GitHub Actions run 48667974384, 10 to 11 December 2026): all modules built, no errors. The axiom check of each part then ran against those builds (run 48897010510): every declaration printed (Core 324, Laczkovich 100, BeesonRosuZhang 38, Beeson 165, Erdos633 21; ThirdPartyBeeson has no headline declaration) depends only on propext, Classical.choice and Quot.sound. The first check script of run 48667974384 mis-read declaration names ending in a prime and wrapped axiom lists; `ci/scripts/axioms_gate.sh` was corrected and re-run on the same builds, and the corrected script is the one in this release.
 
 ## Credit
 

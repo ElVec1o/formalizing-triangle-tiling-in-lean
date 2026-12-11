@@ -1,4 +1,4 @@
-# Release notes, version 4.0 ({{RELEASE_DATE}})
+# Release notes, version 4.0 (2026-12-12)
 
 Previous version: 3.0 (2026-10-26, doi:10.5281/zenodo.23671483). Everything below is kernel-checked and internally read
 only; nobody outside the project has checked it. Results in braces are filled in by the release build.
@@ -6,7 +6,7 @@ only; nobody outside the project has checked it. Results in braces are filled in
 ## 1. Layout
 
 * The library is split into parts that build separately: Core (2,360 modules), Laczkovich (1,660), BeesonRosuZhang (239), Beeson (237), ThirdPartyBeeson (102) and Erdos633 (34), 4,632 modules in all. Each part has a root module and its own import
-  closure; no part imports a module outside the release set ({{CLOSURE_CHECK_RESULT}}).
+  closure; no part imports a module outside the release set (checked on the staged tree before the build: 4,643 Lean files, 11,224 import lines, 0 unresolved `Erdos634.*` imports; every module then also built from a clean checkout in CI).
 * M. Beeson's Lean code that the library uses is shipped in its own files (`lean/Erdos634/Draft/Wk84BP_*.lean`), marked as his, under the Apache
   License 2.0, with `NOTICE` and `THIRD_PARTY.md` (see section 5).
 * The two largest witness modules of 3.0, `G3CIso2673` and `G3CF1n3240` (recorded peak memory up to 14.7 GB in one Lean process), the modules that import them, and the modules that need search certificates beyond those of 3.0 are not in this repository; they form a separate optional part, to be archived on its own with a SHA-256 manifest. Twelve modules of 3.0 moved there: `ADMControl`, `BeesonMap20a`, `BeesonMap20c`, `BeesonMap23a` (the declarations of rows R-T19 to R-T22), `BeesonMapAxiomsB`, `G3CF1n3240`, `G3CF1nControl`, `G3CIso2673`, `G3CIsoControl`, `OtherSpectraFull`, `RSBWitness`, `RSGWire`; version 3.0 keeps them. 18 index entries name a declaration (main, witness or auxiliary) whose file is in the optional part and not in this repository: I-L12.2, I-L12.3, I-L12.4, I-L12.8, I-T12.10, I-T12.11, I-T12.12, R-T19 to R-T22, T-L39 to T-L43 and T-T25, and Z-T5.2.
@@ -111,4 +111,4 @@ By paper (1,500 modules new since 3.0, plus the 12 part-root files and a new top
 * Every declaration in the index has an axiom print; for 64 of them (among them Theorems 6 and 25 of arXiv:1206.2229,
   Theorems 19 to 22 of arXiv:2607.23453 and Theorem 5.2 of arXiv:2604.01314) the hypotheses and conclusion are not
   extracted in the index. 18 entries name a declaration whose file is in the optional part, not in this repository.
-* The build from a clean clone: {{CLONE_BUILD_RESULT}}.
+* The build from a clean clone: yes, from a clean checkout on GitHub-hosted Linux runners (4 CPU, 16 GB RAM), module by module in the six parts (GitHub Actions run 48667974384, 10 to 11 December 2026): all modules built, no errors. The axiom check of each part then ran against those builds (run 48897010510): every declaration printed (Core 324, Laczkovich 100, BeesonRosuZhang 38, Beeson 165, Erdos633 21; ThirdPartyBeeson has no headline declaration) depends only on propext, Classical.choice and Quot.sound. The first check script of run 48667974384 mis-read declaration names ending in a prime and wrapped axiom lists; `ci/scripts/axioms_gate.sh` was corrected and re-run on the same builds, and the corrected script is the one in this release.
