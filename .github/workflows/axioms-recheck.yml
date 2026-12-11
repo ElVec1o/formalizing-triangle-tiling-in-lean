@@ -1,0 +1,48 @@
+# Re-runs only the axiom gate of the six parts against the build caches of the full run 48667974384
+# (rel-48667974384-lacz-2 and rel-48667974384-bfam, saved on branch ci-build). The first gate script mis-parsed
+# declaration names ending in a prime and wrapped axiom lists (see the commit that changes ci/scripts/axioms_gate.sh).
+name: axioms-recheck
+on:
+  push:
+    branches: [ci-build]
+env:
+  BUILD_RUN: "48667974384"
+jobs:
+  axioms:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { part: Core, key: lacz-2 }
+          - { part: Laczkovich, key: lacz-2 }
+          - { part: BeesonRosuZhang, key: bfam }
+          - { part: ThirdPartyBeeson, key: bfam }
+          - { part: Beeson, key: bfam }
+          - { part: Erdos633, key: bfam }
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    defaults:
+      run:
+        working-directory: lean
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o elan-init.sh
+          bash elan-init.sh -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - run: lake exe cache get
+      - uses: actions/cache/restore@v4
+        with:
+          path: |
+            lean/.lake/build
+            lean/.lake/release-progress
+          key: "rel-${{ env.BUILD_RUN }}-${{ matrix.key }}"
+          fail-on-cache-miss: true
+      - name: Build the part aggregate (all its modules are already built)
+        run: lake build Erdos634.Release.${{ matrix.part }}
+      - name: Axiom gate
+        run: bash ../ci/scripts/axioms_gate.sh ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "axioms-recheck-${{ matrix.part }}", path: "lean/axioms-${{ matrix.part }}.txt" }

@@ -7,8 +7,7 @@
 name: build-parts
 on:
   workflow_dispatch:
-  push:
-    branches: [ci-build]   # push the commit to test as branch ci-build to start a full build
+  # (the push trigger on ci-build was removed for the axioms-recheck run; start a full build with workflow_dispatch)
 jobs:
   core-1:
     uses: ./.github/workflows/build-chunk.yml
