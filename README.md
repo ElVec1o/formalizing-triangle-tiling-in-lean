@@ -1,8 +1,8 @@
 # Formalizing triangle tiling in Lean
 
-Author: Vico Bonfioli. Version 4.0 (2026-12-12).
+Author: Vico Bonfioli. Version 4.0.1 (2026-12-12). Version 4.0.1 differs from 4.0 only in the citation metadata (`CITATION.cff`, `README.md`, `docs/RELEASE_NOTES_v4.0.1.md`); every Lean file is byte-identical to version 4.0.
 
-Archived on Zenodo: this version: the DOI is added to this file after archiving (see the Zenodo record of version 4.0); all versions (concept DOI) doi:10.5281/zenodo.23624586; previous
+Archived on Zenodo: this version: the DOI is added to this file after archiving (see the Zenodo record of version 4.0.1; version 4.0 was not archived on Zenodo, because its `CITATION.cff` listed three licences and Zenodo accepts one); all versions (concept DOI) doi:10.5281/zenodo.23624586; previous
 version 3.0 doi:10.5281/zenodo.23671483.
 
 A Lean 4 / Mathlib formalization of published results on tilings of polygons and triangles by congruent and by similar
